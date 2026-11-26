@@ -4,7 +4,6 @@ startedAt: '2026-09-15'
 endedAt: '2026-09-25'
 isCurrent: false
 isArchived: false
-aggregate: false
 displayName: 'Freshprint'
 summary: 'A template-update review demo that identifies outdated working files and presents readable change summaries with Apply or Decline decisions.'
 role: 'Java / Angular Developer'
@@ -21,7 +20,6 @@ thumbnail:
 artwork:
   src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/freshprint/artwork.jpg'
   alt: 'Freshprint project artwork'
-images: []
 links:
   - label: 'GitHub repository'
     icon: 'bxl bx-github'

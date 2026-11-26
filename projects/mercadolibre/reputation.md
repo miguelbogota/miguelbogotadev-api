@@ -1,14 +1,8 @@
 ---
-id: 'mercadolibre-reputation'
-startedAt: '2023-08-16'
-endedAt: null
-isCurrent: true
-isArchived: false
-aggregate: true
-displayName: 'Mercado Libre (Reputation)'
+id: 'reputation'
+displayName: 'Reputation System Evolution'
 summary: 'The Mercado Libre Reputation System Evolution modernizes seller and buyer trust mechanisms through AI-powered workflows across multiple countries. The new system automates reputation processes, reduces fraud, and significantly improves the buyer experience when discovering new sellers and items.'
 role: 'Senior Software Engineer'
-companyName: 'Mercado Libre'
 industry: 'E-commerce & Fintech'
 tags:
   - 'Machine Learning'
@@ -21,26 +15,13 @@ tags:
   - 'Backend Systems'
   - 'Process Optimization'
   - 'Revenue Growth'
-thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/thumbnail.jpg'
-  alt: 'Mercado Libre (Reputation) project thumbnail'
-artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/artwork.jpg'
-  alt: 'Mercado Libre (Reputation) project artwork'
-images:
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/01.png'
-    alt: 'Mercado Libre Reputation - AI-powered Trust System'
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/02.png'
-    alt: 'Mercado Libre Reputation - Automated Trust Workflows'
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/03.gif'
-    alt: 'Mercado Libre Reputation - Global Trust Standards'
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/04.png'
-    alt: 'Mercado Libre Reputation - Data-Driven Insights'
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/05.png'
-    alt: 'Mercado Libre Reputation - Real-Time Monitoring'
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/06.gif'
-    alt: 'Mercado Libre Reputation - Mobile Optimization'
-links: []
+links:
+  - label: 'GitHub repository'
+    icon: 'bxl bx-github'
+    url: 'https://github.com/miguelbogota/miguelbogotadev-v1'
+  - label: 'Website'
+    icon: 'bx bx-arrow-out-up-right-square'
+    url: 'https://miguelbogotadev-v01.web.app'
 ---
 
 ## Challenge
@@ -54,3 +35,17 @@ Mercado Libre's reputation system was showing its age. Legacy implementations va
 ### Engineering a next-generation reputation system with AI workflows that accelerated country rollout and significantly increased seller program adoption and company revenue.
 
 I led the reputation team through a comprehensive modernization effort. We architected a new reputation system built on machine learning foundations, capable of analyzing transaction patterns, user behavior, and market signals to automatically assess seller trustworthiness. We created a phased migration plan that reduced risk—moving countries in waves, continuously validating that AI decisions matched or exceeded human judgment. The new system integrates sophisticated AI workflows that automate reputation scoring, fraud detection, and trust assessment. For buyers, this meant discovering new sellers with confidence. For sellers, it meant fair, transparent reputation mechanics that reward good behavior. The results were exceptional: significantly accelerated program takeoff in each country as sellers gained confidence in the system, and direct revenue impact through reduced fraud and increased transaction volumes. The reputation system is now a strategic asset that enhances trust across the entire Mercado Libre ecosystem.
+
+## Project images
+
+![Mercado Libre Reputation - AI-powered Trust System](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/01.png)
+
+![Mercado Libre Reputation - Automated Trust Workflows](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/02.png)
+
+![Mercado Libre Reputation - Global Trust Standards](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/03.gif)
+
+![Mercado Libre Reputation - Data-Driven Insights](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/04.png)
+
+![Mercado Libre Reputation - Real-Time Monitoring](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/05.png)
+
+![Mercado Libre Reputation - Mobile Optimization](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/06.gif)

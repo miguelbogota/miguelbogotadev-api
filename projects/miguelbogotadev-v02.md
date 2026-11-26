@@ -4,7 +4,6 @@ startedAt: '2023-06-15'
 endedAt: '2025-12-31'
 isCurrent: false
 isArchived: true
-aggregate: false
 displayName: 'Miguel Bogota Dev V2'
 summary: 'Miguel Bogota Dev V2 is the second iteration of the personal portfolio, built with Next.js for improved performance and server-side rendering capabilities. The portfolio integrates with the Miguel Bogota Dev API to fetch project and experience data, creating a dynamic, data-driven experience with modern fullstack architecture.'
 role: 'Full Stack Developer'
@@ -27,7 +26,6 @@ thumbnail:
 artwork:
   src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v02/artwork.jpg'
   alt: 'Miguel Bogota Dev V2 project artwork'
-images: []
 links:
   - label: 'GitHub repository'
     icon: 'bxl bx-github'

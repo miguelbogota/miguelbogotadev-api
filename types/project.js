@@ -38,11 +38,35 @@ const projectDate = (name) =>
       );
     }, `${name} must be a valid calendar date`);
 
-/**
- * Runtime contract for the YAML frontmatter in every project Markdown file.
- * Keep types/project.d.ts synchronized with this schema for API consumers.
- */
-export const projectMetadataSchema = z
+/** Shared contract for external resources linked by projects and initiatives. */
+const projectLinkSchema = z
+  .object({
+    label: requiredText('Link label'),
+    icon: requiredText('Link icon'),
+    url: z.url({ error: 'Link URL must be a valid URL' }),
+  })
+  .strict();
+
+/** Runtime contract for initiative Markdown frontmatter. */
+export const initiativeMetadataSchema = z
+  .object({
+    id: requiredText('Initiative id').regex(
+      /^[a-z0-9]+(?:-[a-z0-9]+)*$/,
+      'Initiative id must contain lowercase letters, numbers, and hyphens only',
+    ),
+    displayName: requiredText('displayName'),
+    summary: requiredText('summary'),
+    role: requiredText('role'),
+    industry: requiredText('industry'),
+    tags: z
+      .array(requiredText('Tag'), { error: 'tags must be an array of strings' })
+      .min(1, 'tags must contain at least one item'),
+    links: z.array(projectLinkSchema, { error: 'links must be an array' }),
+  })
+  .strict();
+
+/** Runtime contract for project and experience overview frontmatter. */
+export const projectFrontmatterSchema = z
   .object({
     id: requiredText('Project id').regex(
       /^[a-z0-9]+(?:-[a-z0-9]+)*$/,
@@ -52,7 +76,6 @@ export const projectMetadataSchema = z
     endedAt: projectDate('endedAt').nullable(),
     isCurrent: z.boolean({ error: 'isCurrent must be true or false' }),
     isArchived: z.boolean({ error: 'isArchived must be true or false' }),
-    aggregate: z.boolean({ error: 'aggregate must be true or false' }),
     displayName: requiredText('displayName'),
     summary: requiredText('summary'),
     role: requiredText('role'),
@@ -63,20 +86,7 @@ export const projectMetadataSchema = z
       .min(1, 'tags must contain at least one item'),
     thumbnail: projectMediaSchema,
     artwork: projectMediaSchema,
-    images: z.array(
-      projectMediaSchema,
-      { error: 'images must be an array' },
-    ),
-    links: z.array(
-      z
-        .object({
-          label: requiredText('Link label'),
-          icon: requiredText('Link icon'),
-          url: z.url({ error: 'Link URL must be a valid URL' }),
-        })
-        .strict(),
-      { error: 'links must be an array' },
-    ),
+    links: z.array(projectLinkSchema, { error: 'links must be an array' }),
   })
   .strict()
   .superRefine((project, context) => {
@@ -88,6 +98,16 @@ export const projectMetadataSchema = z
       });
     }
   });
+
+/** Runtime contract for metadata published in index.json. */
+export const projectMetadataSchema = projectFrontmatterSchema.extend({
+  initiatives: z.array(initiativeMetadataSchema),
+});
+
+/**
+ * Metadata published for an initiative preview.
+ * @typedef {z.infer<typeof initiativeMetadataSchema>} InitiativeMetadata
+ */
 
 /**
  * Metadata produced after successful frontmatter validation.

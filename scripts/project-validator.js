@@ -1,11 +1,14 @@
 import path from 'node:path';
-import { projectMetadataSchema } from '../types/project.js';
+import {
+  initiativeMetadataSchema,
+  projectFrontmatterSchema,
+} from '../types/project.js';
 
 /**
  * Returns a short name for the metadata field that failed validation.
  *
  * @param {import('zod').core.$ZodIssue} issue - One Zod validation issue.
- * @returns {string} A field path such as `summary` or `images.0.src`.
+ * @returns {string} A field path such as `summary` or `thumbnail.src`.
  */
 function getIssueField(issue) {
   return issue.path.length > 0 ? issue.path.join('.') : 'frontmatter';
@@ -18,8 +21,12 @@ function getIssueField(issue) {
  * validated values instead of the original unknown input. All validation errors
  * use a single, compact format: `filename: field - message`.
  *
- * @param {Array<{ filename: string, metadata: unknown, content: string }>} projects
- *   Project sources returned by readProjects.
+ * @param {Array<{
+ *   filename: string,
+ *   metadata: unknown,
+ *   content: string,
+ *   initiatives: Array<{ filename: string, metadata: unknown, content: string }>
+ * }>} projects - Project sources returned by readProjects.
  * @returns {Array<{
  *   filename: string,
  *   metadata: ProjectMetadata,
@@ -33,7 +40,7 @@ export function validateProjects(projects) {
   const errors = [];
 
   for (const project of projects) {
-    const result = projectMetadataSchema.safeParse(project.metadata);
+    const result = projectFrontmatterSchema.safeParse(project.metadata);
 
     if (!result.success) {
       for (const issue of result.error.issues) {
@@ -44,7 +51,10 @@ export function validateProjects(projects) {
       continue;
     }
 
-    const expectedId = path.basename(project.filename, '.md');
+    const expectedId =
+      path.basename(project.filename) === 'overview.md'
+        ? path.basename(path.dirname(project.filename))
+        : path.basename(project.filename, '.md');
     if (result.data.id !== expectedId) {
       errors.push(`${project.filename}: id - must match the filename`);
     }
@@ -58,7 +68,34 @@ export function validateProjects(projects) {
       projectIds.set(result.data.id, project.filename);
     }
 
-    validatedProjects.push({ ...project, metadata: result.data });
+    const initiatives = [];
+
+    for (const initiative of project.initiatives) {
+      const initiativeResult = initiativeMetadataSchema.safeParse(
+        initiative.metadata,
+      );
+
+      if (!initiativeResult.success) {
+        for (const issue of initiativeResult.error.issues) {
+          errors.push(
+            `${initiative.filename}: ${getIssueField(issue)} - ${issue.message}`,
+          );
+        }
+        continue;
+      }
+
+      const expectedInitiativeId = path.basename(initiative.filename, '.md');
+      if (initiativeResult.data.id !== expectedInitiativeId) {
+        errors.push(`${initiative.filename}: id - must match the filename`);
+      }
+
+      initiatives.push(initiativeResult.data);
+    }
+
+    validatedProjects.push({
+      ...project,
+      metadata: { ...result.data, initiatives },
+    });
   }
 
   if (errors.length > 0) {

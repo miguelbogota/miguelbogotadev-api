@@ -1,47 +1,48 @@
 # Miguel Bogota Dev API
 
-A centralized content repository that serves as the source of truth for my portfolio projects. Projects are authored as Markdown, validated at build time, and published as a lightweight JSON metadata index that multiple portfolio applications can consume.
+A Markdown content repository that publishes the project and professional-experience data used by my portfolio. Frontmatter is validated at build time and written to a lightweight `index.json`; long-form Markdown remains independently fetchable from GitHub Pages.
 
-## How it works
+## Content model
 
-Each project lives in `projects/<id>.md` and contains two parts:
+The API supports two authoring shapes.
 
-1. YAML frontmatter with the structured metadata used by portfolio cards, filters, and sorting.
-2. A Markdown body with the complete project story, available to project detail pages.
+### Standalone project
 
-Running the build reads every Markdown file, validates its frontmatter with Zod, applies the portfolio sorting rules, and generates `index.json`. The Markdown body is intentionally excluded from the generated index.
-
-```text
-projects/*.md
-      │
-      ├─ @11ty/gray-matter parses metadata and content
-      ├─ Zod validates project metadata
-      ├─ Existing portfolio sorting is applied
-      │
-      └─ index.json contains metadata for every project
-```
-
-## Setup
-
-Install the project dependencies:
-
-```bash
-npm install
-```
-
-The npm `prepare` script installs the Husky Git hook automatically.
-
-## Adding or editing a project
-
-Create or update a Markdown file inside `projects`. The filename must match its frontmatter `id`:
+A standalone project uses one Markdown file:
 
 ```text
-projects/mercadolibre-summary.md
-         └───────┬──────────┘
-                 id: mercadolibre-summary
+projects/
+└── example-project.md
 ```
 
-A project follows this format:
+Its frontmatter supplies the complete project preview. Its Markdown body supplies the long-form detail content.
+
+### Experience with initiatives
+
+A professional experience uses a folder:
+
+```text
+projects/
+└── example-company/
+    ├── overview.md
+    ├── first-initiative.md
+    └── second-initiative.md
+```
+
+`overview.md` is the main project source. Its filename is intentionally descriptive: it contains the experience-level story rather than acting as a technical index. Its `id` must match the directory name.
+
+Every sibling Markdown file is an initiative. The filename must match the initiative `id`. The build embeds initiative frontmatter in the parent project's `initiatives` array while leaving each Markdown body at its own published path.
+
+The portfolio presents the content in this order:
+
+1. Project or experience metadata and artwork.
+2. The main Markdown body from `overview.md`.
+3. A “selected initiatives” heading owned by the portfolio UI.
+4. Initiative previews and their independently loaded Markdown bodies.
+
+Initiatives deliberately have no dates. Project-level dates control portfolio sorting, while overlapping bodies of work remain independent of the project ordering.
+
+## Project frontmatter
 
 ```md
 ---
@@ -50,7 +51,6 @@ startedAt: '2026-01-01'
 endedAt: null
 isCurrent: true
 isArchived: false
-aggregate: false
 displayName: 'Example Project'
 summary: 'A short description used by project cards and previews.'
 role: 'Senior Software Engineer'
@@ -65,166 +65,118 @@ thumbnail:
 artwork:
   src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/example-project/artwork.jpg'
   alt: 'Example Project social artwork'
-images:
-  - src: 'https://example.com/project.png'
-    alt: 'Example project interface'
-links:
-  - label: 'Source code'
-    icon: 'bx bxl-github'
-    url: 'https://github.com/example/project'
+links: []
 ---
 
 ## Challenge
 
-Explain the problem, constraints, and context behind the project.
+Explain the problem and its constraints.
 
-## Solution
-
-Explain the implementation, architectural decisions, tradeoffs, and outcome.
+![Relevant interface](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/example-project/01.png)
 ```
 
-Use empty arrays when a project has no images or links:
+Required project fields:
 
-```yaml
-images: []
+- `id`: lowercase letters, numbers, and hyphens; matches the filename or experience directory.
+- `startedAt` and `endedAt`: experience or project dates in `YYYY-MM-DD` format.
+- `isCurrent`: whether this is the current professional experience.
+- `isArchived`: whether the entry should be treated as archived.
+- `displayName`, `summary`, `role`, `companyName`, and `industry`: project-level presentation data.
+- `tags`: non-empty project-level keywords.
+- `thumbnail`: required 1200×800 project-card image.
+- `artwork`: required 1200×630 social and detail-banner image.
+- `links`: external project resources, or an empty array.
+
+Images that support the case study belong in the Markdown body at the point where they add evidence. They are not duplicated in frontmatter or `index.json`. Published image URLs use:
+
+```text
+https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/<project-id>/<file>
+```
+
+## Initiative frontmatter
+
+```md
+---
+id: 'platform-redesign'
+displayName: 'Platform Redesign'
+summary: 'A short preview shown before the initiative is expanded.'
+role: 'Senior Software Engineer'
+industry: 'Developer Infrastructure'
+tags:
+  - 'System Architecture'
+  - 'React'
 links: []
+---
+
+## Challenge
+
+Explain this initiative independently.
 ```
 
-### Required metadata
+Initiatives keep `role` because a person's position can change during one company experience. They omit company, employment dates, current/archive state, thumbnail, and artwork because those belong to the parent experience.
 
-Every project must define the same metadata fields:
+## Build and validation
 
-- `id`: lowercase letters, numbers, and hyphens; must match the filename.
-- `startedAt`: start date using `YYYY-MM-DD`.
-- `endedAt`: end date using `YYYY-MM-DD`, or `null` for ongoing work.
-- `isCurrent`: whether the project belongs to the current professional experience.
-- `isArchived`: whether the project should be treated as archived.
-- `aggregate`: whether related projects should be grouped by their ID prefix.
-- `displayName`: user-facing project name.
-- `summary`: short preview shown before opening the full project.
-- `role`: role held during the project.
-- `companyName`: company or organization associated with the project.
-- `industry`: project industry or category.
-- `tags`: non-empty list of technologies and relevant keywords.
-- `thumbnail`: required 1200×800 card image with a valid `src` URL and accessible `alt` text.
-- `artwork`: required 1200×630 social and project-banner image with a valid `src` URL and accessible `alt` text.
-- `images`: project gallery entries containing a valid `src` URL and accessible `alt` text.
-- `links`: external resources containing a `label`, icon class, and valid URL.
-
-The runtime schema lives in `types/project.js`. The corresponding consumer declaration lives in `types/project.d.ts`.
-
-## Building the index
-
-Generate `index.json` with:
+Install dependencies and run the checks:
 
 ```bash
+npm install
+npm test
 npm run build
 ```
 
+The build:
+
+1. Reads standalone Markdown files and folder-based experiences.
+2. Requires `overview.md` in every project directory.
+3. Validates project and initiative frontmatter with Zod.
+4. Rejects IDs that do not match their filename or parent directory.
+5. Embeds initiative previews in the parent project metadata.
+6. Sorts projects by current status, ongoing status, and start date.
+7. Writes metadata only to `index.json`.
+
+The Husky pre-commit hook builds an isolated snapshot of staged source files and stages the resulting `index.json`. It refuses to overwrite unstaged changes to the generated index.
+
 ## Local portfolio preview
 
-Start the local API before starting the portfolio:
+Start the API before the portfolio:
 
 ```bash
 npm run dev
 ```
 
-The development server rebuilds the index when it starts and serves it from
-`http://127.0.0.1:4173`. It exposes only `index.json`, `projects`, and `assets`,
-and rewrites published asset URLs in its index response to their local
-equivalents. Restart it after changing project metadata. The portfolio
-automatically uses this server during development and keeps using GitHub Pages
-in production.
+The development server rebuilds the index and serves it from `http://127.0.0.1:4173`. It exposes only `index.json`, `projects`, and `assets`, and rewrites published asset origins in `index.json` to the local server.
 
-The build performs these steps in order:
+Published content is available through GitHub Pages:
 
-1. Reads every `projects/*.md` file.
-2. Separates YAML frontmatter from Markdown content.
-3. Calls `validateProjects()` before processing any metadata.
-4. Stops with simple `filename: field - message` errors when metadata is invalid.
-5. Sorts all validated projects using the existing portfolio ordering.
-6. Writes metadata only to `index.json`.
-
-The build also rejects duplicate IDs and IDs that do not match their Markdown filename.
-
-### Sorting behavior
-
-Projects are sorted using these rules:
-
-1. Projects with `aggregate: true` are grouped by the first segment of their ID.
-2. Groups containing a current project appear first.
-3. Groups containing ongoing work appear next.
-4. Groups are ordered by their latest start date.
-5. Ongoing projects appear first within a group.
-6. Remaining projects are ordered by start date, newest first.
-
-## Pre-commit workflow
-
-Husky runs `scripts/pre-commit.js` before every commit. The script builds an isolated snapshot of the staged project, script, and type files so partially staged work is handled correctly.
-
-The hook:
-
-- Refuses to overwrite unstaged changes in `index.json`.
-- Builds from staged Markdown and source files.
-- Validates projects before generating the index.
-- Copies the generated `index.json` back into the repository.
-- Stages `index.json` as part of the same commit.
-- Blocks the commit when parsing, validation, or generation fails.
-
-When manually running `npm run build`, remember to stage the updated `index.json` before committing.
-
-## Consuming the metadata
-
-Portfolio applications can load all project previews from the generated index:
-
-```js
-const response = await fetch(
-  'https://miguelbogota.github.io/miguelbogotadev-api/index.json',
-);
-
-const projects = await response.json();
+```text
+https://miguelbogota.github.io/miguelbogotadev-api/index.json
+https://miguelbogota.github.io/miguelbogotadev-api/projects/example-project.md
+https://miguelbogota.github.io/miguelbogotadev-api/projects/example-company/overview.md
+https://miguelbogota.github.io/miguelbogotadev-api/projects/example-company/first-initiative.md
 ```
 
-The index includes the full validated frontmatter for each project but does not include its Markdown body. A project source can be fetched separately when a detail page needs the long-form content:
-
-```js
-const response = await fetch(
-  'https://miguelbogota.github.io/miguelbogotadev-api/projects/mercadolibre-summary.md',
-);
-
-const markdown = await response.text();
-```
-
-## Project structure
+## Repository map
 
 ```text
 .
-├── .husky/
-│   └── pre-commit
 ├── projects/
-│   └── *.md
+│   ├── <standalone-project>.md
+│   └── <experience>/
+│       ├── overview.md
+│       └── <initiative>.md
 ├── assets/project-images/
 │   └── <project-id>/
-│       ├── thumbnail.png
-│       └── artwork.png
 ├── scripts/
 │   ├── build.js
-│   ├── constants.js
-│   ├── pre-commit.js
 │   ├── project-reader.js
-│   ├── server.js
-│   └── project-validator.js
+│   ├── project-validator.js
+│   ├── projects.test.js
+│   └── server.js
 ├── types/
 │   ├── project.d.ts
 │   └── project.js
-├── index.json
-└── package.json
+└── index.json
 ```
 
-## Main dependencies
-
-- [`@11ty/gray-matter`](https://github.com/11ty/gray-matter) parses YAML frontmatter and separates it from Markdown content.
-- [`zod`](https://zod.dev/) validates project metadata before it reaches the generated index.
-- [`husky`](https://typicode.github.io/husky/) keeps the generated index synchronized during commits.
-
-Publishing continues through the repository's existing GitHub Pages workflow. Once a change is published, portfolio applications can consume the updated index and Markdown project sources.
+Publishing continues through the repository's existing GitHub Pages workflow.

@@ -4,7 +4,6 @@ startedAt: '2021-01-11'
 endedAt: '2023-06-14'
 isCurrent: false
 isArchived: true
-aggregate: false
 displayName: 'Miguel Bogota Dev V1'
 summary: 'Miguel Bogota Dev V1 is the first iteration of a personal portfolio website designed to showcase professional work and projects. Built with Angular and Firebase, the platform emphasizes minimalist design principles and smooth visual interactions to create an engaging user experience.'
 role: 'Full Stack Developer'
@@ -26,9 +25,6 @@ thumbnail:
 artwork:
   src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v01/artwork.jpg'
   alt: 'Miguel Bogota Dev V1 project artwork'
-images:
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v01/01.png'
-    alt: 'Miguel Bogota Dev V1 - Minimalist Portfolio'
 links:
   - label: 'GitHub repository'
     icon: 'bxl bx-github'
@@ -49,3 +45,7 @@ Building a personal portfolio meant more than displaying projects—it needed to
 ### Creating a minimalist portfolio platform with Angular animations and state management to deliver a polished, modern portfolio experience.
 
 I built the first version of my portfolio with Angular as the frontend framework, leveraging its powerful animation system to craft smooth, purposeful transitions that enhance rather than distract. Firebase provided backend infrastructure for content management and hosting. Using Angular's built-in state management capabilities, I ensured the application remained responsive and performant. The design philosophy was ruthless minimalism—every visual element was intentional, every interaction meaningful. The result is a portfolio that showcases not just the work itself, but the attention to detail and technical craftsmanship behind its construction. This v1 served as a learning foundation for building professional portfolio presence online.
+
+## Project images
+
+![Miguel Bogota Dev V1 - Minimalist Portfolio](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v01/01.png)

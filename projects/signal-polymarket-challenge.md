@@ -4,7 +4,6 @@ startedAt: '2026-08-24'
 endedAt: '2026-09-24'
 isCurrent: false
 isArchived: false
-aggregate: false
 displayName: 'Signal — Polymarket Challenge'
 summary: 'An AI-assisted prediction-market prototype for discovering markets, reading streamed context, and tracking simulated positions.'
 role: 'Full Stack Developer'
@@ -24,7 +23,6 @@ thumbnail:
 artwork:
   src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/signal-polymarket-challenge/artwork.jpg'
   alt: 'Signal — Polymarket Challenge project artwork'
-images: []
 links:
   - label: 'GitHub repository'
     icon: 'bxl bx-github'

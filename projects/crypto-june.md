@@ -4,7 +4,6 @@ startedAt: '2022-04-25'
 endedAt: '2022-06-25'
 isCurrent: false
 isArchived: false
-aggregate: false
 displayName: 'Crypto June'
 summary: 'Crypto June is a cross-platform mobile application that enables users to monitor cryptocurrency prices and portfolio performance in real-time. Built entirely with React Native and Expo, the app delivers a native-quality experience on both iOS and Android, providing investors with instant access to their digital asset tracking.'
 role: 'React Native Cross-Platform Developer'
@@ -32,13 +31,6 @@ thumbnail:
 artwork:
   src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/crypto-june/artwork.jpg'
   alt: 'Crypto June project artwork'
-images:
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/crypto-june/01.png'
-    alt: 'Crypto June - Cryptocurrency Price Dashboard'
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/crypto-june/02.gif'
-    alt: 'Crypto June - Real-time Price Updates Animation'
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/crypto-june/03.png'
-    alt: 'Crypto June - Portfolio Management Screen'
 links:
   - label: 'GitHub repository'
     icon: 'bxl bx-github'
@@ -56,3 +48,11 @@ Building a cryptocurrency price tracker required solving multiple technical chal
 ### Architecting a cross-platform mobile app using React Native and Expo to deliver native performance with shared code across iOS and Android platforms.
 
 I built Crypto June as a complete learning project in mobile development, leveraging React Native and Expo to maximize code reuse while delivering native performance on both iOS and Android. The app integrates with the CoinGecko API for real-time cryptocurrency data, using SWR for intelligent caching and efficient data fetching. Redux and Redux Toolkit manage complex application state around user portfolios and price alerts. The UI layer uses RNUILib for a polished, native-feeling experience with smooth animations. By enforcing code quality with TypeScript, ESLint, and Prettier throughout development, I ensured the codebase remained professional and maintainable. The result demonstrates the feasibility of building production-quality fintech applications with React Native.
+
+## Project images
+
+![Crypto June - Cryptocurrency Price Dashboard](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/crypto-june/01.png)
+
+![Crypto June - Real-time Price Updates Animation](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/crypto-june/02.gif)
+
+![Crypto June - Portfolio Management Screen](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/crypto-june/03.png)

@@ -6,7 +6,7 @@
  * Process:
  * 1. Reads and validates every .md file in ./projects.
  * 2. Extracts YAML frontmatter and excludes the Markdown body.
- * 3. Sorts metadata by current status, company grouping, and start date.
+ * 3. Sorts metadata by current status and start date.
  * 4. Writes the aggregated metadata to ./index.json.
  *
  * Output Format:
@@ -61,17 +61,12 @@ try {
 }
 
 /**
- * Sorts projects by aggregation, current status, and dates.
+ * Sorts projects by current status and dates.
  *
  * Sorting priority:
- * 1. Projects are grouped by ID prefix only when aggregate === true.
- * 2. Groups containing isCurrent === true come first.
- * 3. Groups containing endedAt === null come next.
- * 4. Groups are sorted by their latest startedAt date.
- * 5. Within each group, endedAt === null always comes first.
- * 6. Remaining projects are sorted by startedAt descending.
- *
- * Projects without aggregate === true are treated individually.
+ * 1. Current experiences come first.
+ * 2. Ongoing projects come next.
+ * 3. Remaining projects are sorted by start date, newest first.
  * The original array is not modified.
  *
  * @param {import('../types/project.js').ProjectMetadata[]} projects
@@ -80,59 +75,15 @@ try {
  *   Projects in portfolio display order.
  */
 function sortProjects(projects) {
-  /** @type {Map<string, import('../types/project.js').ProjectMetadata[]>} */
-  const groups = new Map();
-
-  for (const project of projects) {
-    const groupId =
-      project.aggregate === true ? project.id.split('-')[0] : project.id;
-
-    // Prevent non-aggregated projects from sharing a group
-    // with aggregated projects that have the same ID.
-    const groupKey =
-      project.aggregate === true
-        ? `aggregate:${groupId}`
-        : `project:${groupId}`;
-
-    if (!groups.has(groupKey)) {
-      groups.set(groupKey, []);
-    }
-
-    groups.get(groupKey).push(project);
-  }
-
-  const grouped = Array.from(groups.values()).map((items) => {
-    const sorted = [...items].sort((a, b) => {
-      // Ongoing projects always come first.
-      if (a.endedAt === null && b.endedAt !== null) return -1;
-      if (b.endedAt === null && a.endedAt !== null) return 1;
-
-      // Otherwise, sort by most recent start date.
-      return b.startedAt.localeCompare(a.startedAt);
-    });
-
-    return {
-      items: sorted,
-      isCurrent: items.some((item) => item.isCurrent === true),
-      isOngoing: items.some((item) => item.endedAt === null),
-      startedAt: items.reduce(
-        (latest, item) => (item.startedAt > latest ? item.startedAt : latest),
-        items[0].startedAt,
-      ),
-    };
-  });
-
-  grouped.sort((a, b) => {
+  return [...projects].sort((a, b) => {
     if (a.isCurrent !== b.isCurrent) {
       return a.isCurrent ? -1 : 1;
     }
 
-    if (a.isOngoing !== b.isOngoing) {
-      return a.isOngoing ? -1 : 1;
+    if ((a.endedAt === null) !== (b.endedAt === null)) {
+      return a.endedAt === null ? -1 : 1;
     }
 
     return b.startedAt.localeCompare(a.startedAt);
   });
-
-  return grouped.flatMap((group) => group.items);
 }

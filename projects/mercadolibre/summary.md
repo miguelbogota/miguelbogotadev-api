@@ -1,14 +1,8 @@
 ---
-id: 'mercadolibre-summary'
-startedAt: '2025-08-16'
-endedAt: '2025-12-16'
-isCurrent: true
-isArchived: false
-aggregate: true
-displayName: 'Mercado Libre (Summary)'
+id: 'summary'
+displayName: 'Seller Summary Platform'
 summary: "Owned the end-to-end redesign of Mercado Libre's seller Summary platform, transforming a fixed dashboard into a personalized, card-based experience powered by server-driven UI. The architecture enabled independent teams to ship features safely while giving sellers control over how they viewed their business."
 role: 'Senior Software Engineer'
-companyName: 'Mercado Libre'
 industry: 'E-commerce & Fintech'
 tags:
   - 'Server-Driven UI'
@@ -21,17 +15,6 @@ tags:
   - 'System Architecture'
   - 'Cross-Team Platform'
   - 'A/B Testing'
-thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-summary/thumbnail.jpg'
-  alt: 'Mercado Libre (Summary) project thumbnail'
-artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-summary/artwork.jpg'
-  alt: 'Mercado Libre (Summary) project artwork'
-images:
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-summary/01.png'
-    alt: 'Mercado Libre Summary - Personalized Seller Dashboard'
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-summary/02.gif'
-    alt: 'Mercado Libre Summary - Server-Driven Card Architecture'
 links: []
 ---
 
@@ -90,3 +73,9 @@ Because Mercado Libre operates across multiple countries, we introduced the rede
 My ownership continued after the initial rollout. I supported production monitoring, investigated issues, improved performance, and helped the platform accommodate new features and provider teams.
 
 The central engineering challenge throughout the project was balancing flexibility, performance, and reliability while coordinating teams responsible for different parts of the seller experience. The final architecture gave sellers a configurable command center for their business, gave feature teams meaningful ownership, and gave Mercado Libre an extensible foundation for the next generation of personalized and AI-assisted seller experiences.
+
+## Project images
+
+![Mercado Libre Summary - Personalized Seller Dashboard](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-summary/01.png)
+
+![Mercado Libre Summary - Server-Driven Card Architecture](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-summary/02.gif)

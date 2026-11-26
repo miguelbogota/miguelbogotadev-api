@@ -4,7 +4,6 @@ startedAt: '2026-01-01'
 endedAt: null
 isCurrent: false
 isArchived: false
-aggregate: false
 displayName: 'Miguel Bogota Dev V3'
 summary: 'Miguel Bogota Dev V3 is the latest iteration of the personal portfolio, leveraging TanStack Start for cutting-edge fullstack framework capabilities. Deployed on Firebase App Hosting, the portfolio consumes data from the Miguel Bogota Dev API, representing the evolution toward modern, composable web architecture.'
 role: 'Full Stack Developer'
@@ -27,7 +26,6 @@ thumbnail:
 artwork:
   src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v03/artwork.jpg'
   alt: 'Miguel Bogota Dev V3 project artwork'
-images: []
 links:
   - label: 'GitHub repository'
     icon: 'bxl bx-github'

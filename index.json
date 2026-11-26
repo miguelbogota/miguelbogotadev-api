@@ -1,150 +1,108 @@
 [
   {
-    "id": "mercadolibre-reputation",
-    "startedAt": "2023-08-16",
+    "id": "mercadolibre",
+    "startedAt": "2022-08-16",
     "endedAt": null,
     "isCurrent": true,
     "isArchived": false,
-    "aggregate": true,
-    "displayName": "Mercado Libre (Reputation)",
-    "summary": "The Mercado Libre Reputation System Evolution modernizes seller and buyer trust mechanisms through AI-powered workflows across multiple countries. The new system automates reputation processes, reduces fraud, and significantly improves the buyer experience when discovering new sellers and items.",
+    "displayName": "Mercado Libre",
+    "summary": "Building seller-facing platforms at Latin American scale, from unified sales and reputation systems to a personalized, server-driven command center. My work combines product ownership, cross-team architecture, progressive delivery, and production reliability across business-critical experiences.",
     "role": "Senior Software Engineer",
     "companyName": "Mercado Libre",
     "industry": "E-commerce & Fintech",
     "tags": [
-      "Machine Learning",
-      "AI Workflows",
-      "Reputation Systems",
-      "Trust & Safety",
-      "Multi-country Scaling",
-      "Automation",
-      "Data Processing",
-      "Backend Systems",
-      "Process Optimization",
-      "Revenue Growth"
-    ],
-    "thumbnail": {
-      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/thumbnail.jpg",
-      "alt": "Mercado Libre (Reputation) project thumbnail"
-    },
-    "artwork": {
-      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/artwork.jpg",
-      "alt": "Mercado Libre (Reputation) project artwork"
-    },
-    "images": [
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/01.png",
-        "alt": "Mercado Libre Reputation - AI-powered Trust System"
-      },
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/02.png",
-        "alt": "Mercado Libre Reputation - Automated Trust Workflows"
-      },
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/03.gif",
-        "alt": "Mercado Libre Reputation - Global Trust Standards"
-      },
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/04.png",
-        "alt": "Mercado Libre Reputation - Data-Driven Insights"
-      },
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/05.png",
-        "alt": "Mercado Libre Reputation - Real-Time Monitoring"
-      },
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-reputation/06.gif",
-        "alt": "Mercado Libre Reputation - Mobile Optimization"
-      }
-    ],
-    "links": []
-  },
-  {
-    "id": "mercadolibre-summary",
-    "startedAt": "2025-08-16",
-    "endedAt": "2025-12-16",
-    "isCurrent": true,
-    "isArchived": false,
-    "aggregate": true,
-    "displayName": "Mercado Libre (Summary)",
-    "summary": "Owned the end-to-end redesign of Mercado Libre's seller Summary platform, transforming a fixed dashboard into a personalized, card-based experience powered by server-driven UI. The architecture enabled independent teams to ship features safely while giving sellers control over how they viewed their business.",
-    "role": "Senior Software Engineer",
-    "companyName": "Mercado Libre",
-    "industry": "E-commerce & Fintech",
-    "tags": [
+      "System Architecture",
+      "Platform Engineering",
       "Server-Driven UI",
-      "Personalized Dashboards",
-      "Go",
-      "Node.js",
       "React",
       "TypeScript",
-      "SSR",
-      "System Architecture",
-      "Cross-Team Platform",
-      "A/B Testing"
+      "Go",
+      "Node.js",
+      "Machine Learning",
+      "Cross-Team Collaboration",
+      "Progressive Delivery"
     ],
     "thumbnail": {
       "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-summary/thumbnail.jpg",
-      "alt": "Mercado Libre (Summary) project thumbnail"
+      "alt": "Mercado Libre seller platform experience preview"
     },
     "artwork": {
       "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-summary/artwork.jpg",
-      "alt": "Mercado Libre (Summary) project artwork"
+      "alt": "Mercado Libre seller platform experience artwork"
     },
-    "images": [
+    "links": [],
+    "initiatives": [
       {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-summary/01.png",
-        "alt": "Mercado Libre Summary - Personalized Seller Dashboard"
+        "id": "reputation",
+        "displayName": "Reputation System Evolution",
+        "summary": "The Mercado Libre Reputation System Evolution modernizes seller and buyer trust mechanisms through AI-powered workflows across multiple countries. The new system automates reputation processes, reduces fraud, and significantly improves the buyer experience when discovering new sellers and items.",
+        "role": "Senior Software Engineer",
+        "industry": "E-commerce & Fintech",
+        "tags": [
+          "Machine Learning",
+          "AI Workflows",
+          "Reputation Systems",
+          "Trust & Safety",
+          "Multi-country Scaling",
+          "Automation",
+          "Data Processing",
+          "Backend Systems",
+          "Process Optimization",
+          "Revenue Growth"
+        ],
+        "links": [
+          {
+            "label": "GitHub repository",
+            "icon": "bxl bx-github",
+            "url": "https://github.com/miguelbogota/miguelbogotadev-v1"
+          },
+          {
+            "label": "Website",
+            "icon": "bx bx-arrow-out-up-right-square",
+            "url": "https://miguelbogotadev-v01.web.app"
+          }
+        ]
       },
       {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-summary/02.gif",
-        "alt": "Mercado Libre Summary - Server-Driven Card Architecture"
-      }
-    ],
-    "links": []
-  },
-  {
-    "id": "mercadolibre-sales",
-    "startedAt": "2022-08-16",
-    "endedAt": "2023-06-14",
-    "isCurrent": true,
-    "isArchived": false,
-    "aggregate": true,
-    "displayName": "Mercado Libre (Sales)",
-    "summary": "Unified Mercado Libre and Mercado Pago sales into one seamless seller experience, replacing a fragmented journey with a single page for marketplace orders and payment activity. The integration delivered a high-impact product change through a deliberately simple, maintainable implementation.",
-    "role": "Senior Software Engineer",
-    "companyName": "Mercado Libre",
-    "industry": "E-commerce & Fintech",
-    "tags": [
-      "Platform Integration",
-      "React",
-      "Cross-Platform Integration",
-      "Shared Architecture",
-      "Seller Experience",
-      "Cross-platform Data",
-      "Simple Architecture",
-      "Cross-Team Collaboration",
-      "Product Transformation"
-    ],
-    "thumbnail": {
-      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-sales/thumbnail.jpg",
-      "alt": "Mercado Libre (Sales) project thumbnail"
-    },
-    "artwork": {
-      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-sales/artwork.jpg",
-      "alt": "Mercado Libre (Sales) project artwork"
-    },
-    "images": [
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-sales/01.png",
-        "alt": "Mercado Libre Sales - Unified Seller Dashboard"
+        "id": "sales",
+        "displayName": "Unified Sales Experience",
+        "summary": "Unified Mercado Libre and Mercado Pago sales into one seamless seller experience, replacing a fragmented journey with a single page for marketplace orders and payment activity. The integration delivered a high-impact product change through a deliberately simple, maintainable implementation.",
+        "role": "Senior Software Engineer",
+        "industry": "E-commerce & Fintech",
+        "tags": [
+          "Platform Integration",
+          "React",
+          "Cross-Platform Integration",
+          "Shared Architecture",
+          "Seller Experience",
+          "Cross-platform Data",
+          "Simple Architecture",
+          "Cross-Team Collaboration",
+          "Product Transformation"
+        ],
+        "links": []
       },
       {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-sales/02.gif",
-        "alt": "Mercado Libre Sales - Unified Seller Experience"
+        "id": "summary",
+        "displayName": "Seller Summary Platform",
+        "summary": "Owned the end-to-end redesign of Mercado Libre's seller Summary platform, transforming a fixed dashboard into a personalized, card-based experience powered by server-driven UI. The architecture enabled independent teams to ship features safely while giving sellers control over how they viewed their business.",
+        "role": "Senior Software Engineer",
+        "industry": "E-commerce & Fintech",
+        "tags": [
+          "Server-Driven UI",
+          "Personalized Dashboards",
+          "Go",
+          "Node.js",
+          "React",
+          "TypeScript",
+          "SSR",
+          "System Architecture",
+          "Cross-Team Platform",
+          "A/B Testing"
+        ],
+        "links": []
       }
-    ],
-    "links": []
+    ]
   },
   {
     "id": "miguelbogotadev-v03",
@@ -152,7 +110,6 @@
     "endedAt": null,
     "isCurrent": false,
     "isArchived": false,
-    "aggregate": false,
     "displayName": "Miguel Bogota Dev V3",
     "summary": "Miguel Bogota Dev V3 is the latest iteration of the personal portfolio, leveraging TanStack Start for cutting-edge fullstack framework capabilities. Deployed on Firebase App Hosting, the portfolio consumes data from the Miguel Bogota Dev API, representing the evolution toward modern, composable web architecture.",
     "role": "Full Stack Developer",
@@ -178,7 +135,6 @@
       "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v03/artwork.jpg",
       "alt": "Miguel Bogota Dev V3 project artwork"
     },
-    "images": [],
     "links": [
       {
         "label": "GitHub repository",
@@ -190,7 +146,8 @@
         "icon": "bx bx-arrow-out-up-right-square",
         "url": "https://miguelbogotadev-v03--miguelbogotadev.us-east4.hosted.app"
       }
-    ]
+    ],
+    "initiatives": []
   },
   {
     "id": "miguelbogotadev-api",
@@ -198,7 +155,6 @@
     "endedAt": null,
     "isCurrent": false,
     "isArchived": false,
-    "aggregate": false,
     "displayName": "Miguel Bogota Dev API",
     "summary": "Miguel Bogota Dev API is a centralized data repository built with Next.js that serves as a single source of truth for portfolio, project, and experience data. The API provides structured endpoints for retrieving comprehensive information about professional work, enabling seamless integration across multiple portfolio frontends and applications.",
     "role": "Next.js Full Stack Developer",
@@ -226,12 +182,6 @@
       "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-api/artwork.jpg",
       "alt": "Miguel Bogota Dev API project artwork"
     },
-    "images": [
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-api/01.png",
-        "alt": "Miguel Bogota Dev API - Data Infrastructure"
-      }
-    ],
     "links": [
       {
         "label": "GitHub repository",
@@ -243,7 +193,8 @@
         "icon": "bx bx-arrow-out-up-right-square",
         "url": "https://miguelbogota.github.io/miguelbogotadev-api"
       }
-    ]
+    ],
+    "initiatives": []
   },
   {
     "id": "freshprint",
@@ -251,7 +202,6 @@
     "endedAt": "2026-09-25",
     "isCurrent": false,
     "isArchived": false,
-    "aggregate": false,
     "displayName": "Freshprint",
     "summary": "A template-update review demo that identifies outdated working files and presents readable change summaries with Apply or Decline decisions.",
     "role": "Java / Angular Developer",
@@ -271,14 +221,14 @@
       "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/freshprint/artwork.jpg",
       "alt": "Freshprint project artwork"
     },
-    "images": [],
     "links": [
       {
         "label": "GitHub repository",
         "icon": "bxl bx-github",
         "url": "https://github.com/miguelbogota/freshprint"
       }
-    ]
+    ],
+    "initiatives": []
   },
   {
     "id": "signal-polymarket-challenge",
@@ -286,7 +236,6 @@
     "endedAt": "2026-09-24",
     "isCurrent": false,
     "isArchived": false,
-    "aggregate": false,
     "displayName": "Signal — Polymarket Challenge",
     "summary": "An AI-assisted prediction-market prototype for discovering markets, reading streamed context, and tracking simulated positions.",
     "role": "Full Stack Developer",
@@ -309,7 +258,6 @@
       "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/signal-polymarket-challenge/artwork.jpg",
       "alt": "Signal — Polymarket Challenge project artwork"
     },
-    "images": [],
     "links": [
       {
         "label": "GitHub repository",
@@ -321,7 +269,8 @@
         "icon": "bx bx-arrow-out-up-right-square",
         "url": "https://signal-polymarket-challenge.vercel.app"
       }
-    ]
+    ],
+    "initiatives": []
   },
   {
     "id": "line53-platform",
@@ -329,7 +278,6 @@
     "endedAt": "2026-11-01",
     "isCurrent": false,
     "isArchived": false,
-    "aggregate": false,
     "displayName": "LINE53 Platform",
     "summary": "A backend platform for an alternative-fashion marketplace, organized into product, order, and payment service modules with shared authentication.",
     "role": "Backend Developer",
@@ -354,14 +302,14 @@
       "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/line53-platform/artwork.jpg",
       "alt": "LINE53 Platform project artwork"
     },
-    "images": [],
     "links": [
       {
         "label": "GitHub repository",
         "icon": "bxl bx-github",
         "url": "https://github.com/miguelbogota/line53-platform"
       }
-    ]
+    ],
+    "initiatives": []
   },
   {
     "id": "brownie-n-friends",
@@ -369,7 +317,6 @@
     "endedAt": "2026-07-30",
     "isCurrent": false,
     "isArchived": false,
-    "aggregate": false,
     "displayName": "Brownie N' Friends",
     "summary": "A browser party game with swipeable cards, challenges, mini-games, rules, and secret missions for groups of friends.",
     "role": "Frontend Developer",
@@ -391,7 +338,6 @@
       "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/brownie-n-friends/artwork.jpg",
       "alt": "Brownie N' Friends project artwork"
     },
-    "images": [],
     "links": [
       {
         "label": "GitHub repository",
@@ -403,7 +349,8 @@
         "icon": "bx bx-arrow-out-up-right-square",
         "url": "https://brownie-n-friends.web.app"
       }
-    ]
+    ],
+    "initiatives": []
   },
   {
     "id": "girlfriend-as-a-service",
@@ -411,7 +358,6 @@
     "endedAt": "2026-06-12",
     "isCurrent": false,
     "isArchived": false,
-    "aggregate": false,
     "displayName": "Girlfriend as a Service",
     "summary": "A playful date-invitation app with personalized links, multilingual copy, GIF reactions, and a configurable WhatsApp contact.",
     "role": "Frontend Developer",
@@ -431,7 +377,6 @@
       "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/girlfriend-as-a-service/artwork.jpg",
       "alt": "Girlfriend as a Service project artwork"
     },
-    "images": [],
     "links": [
       {
         "label": "GitHub repository",
@@ -443,7 +388,8 @@
         "icon": "bx bx-arrow-out-up-right-square",
         "url": "https://girlfriend-as-a-service.web.app"
       }
-    ]
+    ],
+    "initiatives": []
   },
   {
     "id": "meow-clothing-studio",
@@ -451,7 +397,6 @@
     "endedAt": "2026-05-23",
     "isCurrent": false,
     "isArchived": false,
-    "aggregate": false,
     "displayName": "Meow Clothing Studio",
     "summary": "A clothing storefront that separates product discovery and checkout into independent Next.js applications with shared UI and cart functionality.",
     "role": "Frontend Developer",
@@ -474,7 +419,6 @@
       "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/meow-clothing-studio/artwork.jpg",
       "alt": "Meow Clothing Studio project artwork"
     },
-    "images": [],
     "links": [
       {
         "label": "GitHub repository",
@@ -486,7 +430,8 @@
         "icon": "bx bx-arrow-out-up-right-square",
         "url": "https://meow-clothing-studio-marketplace.vercel.app"
       }
-    ]
+    ],
+    "initiatives": []
   },
   {
     "id": "miguelbogotadev-v02",
@@ -494,7 +439,6 @@
     "endedAt": "2025-12-31",
     "isCurrent": false,
     "isArchived": true,
-    "aggregate": false,
     "displayName": "Miguel Bogota Dev V2",
     "summary": "Miguel Bogota Dev V2 is the second iteration of the personal portfolio, built with Next.js for improved performance and server-side rendering capabilities. The portfolio integrates with the Miguel Bogota Dev API to fetch project and experience data, creating a dynamic, data-driven experience with modern fullstack architecture.",
     "role": "Full Stack Developer",
@@ -520,7 +464,6 @@
       "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v02/artwork.jpg",
       "alt": "Miguel Bogota Dev V2 project artwork"
     },
-    "images": [],
     "links": [
       {
         "label": "GitHub repository",
@@ -532,7 +475,8 @@
         "icon": "bx bx-arrow-out-up-right-square",
         "url": "https://miguelbogotadev-v2.web.app"
       }
-    ]
+    ],
+    "initiatives": []
   },
   {
     "id": "crypto-june",
@@ -540,7 +484,6 @@
     "endedAt": "2022-06-25",
     "isCurrent": false,
     "isArchived": false,
-    "aggregate": false,
     "displayName": "Crypto June",
     "summary": "Crypto June is a cross-platform mobile application that enables users to monitor cryptocurrency prices and portfolio performance in real-time. Built entirely with React Native and Expo, the app delivers a native-quality experience on both iOS and Android, providing investors with instant access to their digital asset tracking.",
     "role": "React Native Cross-Platform Developer",
@@ -571,209 +514,14 @@
       "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/crypto-june/artwork.jpg",
       "alt": "Crypto June project artwork"
     },
-    "images": [
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/crypto-june/01.png",
-        "alt": "Crypto June - Cryptocurrency Price Dashboard"
-      },
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/crypto-june/02.gif",
-        "alt": "Crypto June - Real-time Price Updates Animation"
-      },
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/crypto-june/03.png",
-        "alt": "Crypto June - Portfolio Management Screen"
-      }
-    ],
     "links": [
       {
         "label": "GitHub repository",
         "icon": "bxl bx-github",
         "url": "https://github.com/miguelbogota/crypto-june"
       }
-    ]
-  },
-  {
-    "id": "nvc-galtex",
-    "startedAt": "2021-08-01",
-    "endedAt": "2022-08-15",
-    "isCurrent": false,
-    "isArchived": false,
-    "aggregate": true,
-    "displayName": "Galtex",
-    "summary": "Galtex is an enterprise order management platform redesigned for security, efficiency, and performance. As a critical internal application at Newton Vision Corporation, the platform serves as the backbone for order processing operations with a focus on user accessibility and system reliability.",
-    "role": "Senior Developer & Quality Analyst",
-    "companyName": "Newton Vision Corporation",
-    "industry": "Enterprise Software",
-    "tags": [
-      "TypeScript",
-      "React",
-      "React Native",
-      "Cross-platform Development",
-      "Redux",
-      "Redux Sagas",
-      "Performance Optimization",
-      "Accessibility",
-      "Security",
-      "ESLint",
-      "Prettier",
-      "Babel",
-      "Team Leadership"
     ],
-    "thumbnail": {
-      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-galtex/thumbnail.jpg",
-      "alt": "Galtex project thumbnail"
-    },
-    "artwork": {
-      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-galtex/artwork.jpg",
-      "alt": "Galtex project artwork"
-    },
-    "images": [
-      {
-        "src": "https://images.unsplash.com/photo-1613288092085-eb081fde1509?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=1267&q=80",
-        "alt": "Galtex - Enterprise Order Management Platform"
-      }
-    ],
-    "links": []
-  },
-  {
-    "id": "nvc-aosp",
-    "startedAt": "2020-11-02",
-    "endedAt": "2021-08-01",
-    "isCurrent": false,
-    "isArchived": false,
-    "aggregate": true,
-    "displayName": "AOSP",
-    "summary": "AOSP is a comprehensive business transformation platform developed for AmeriCasa by Newton Vision Corporation. As a quality-focused developer, I played a key role in establishing development standards and leading the team to deliver an enterprise Angular application with significant business impact.",
-    "role": "Front End Developer & Quality Analyst",
-    "companyName": "Newton Vision Corporation",
-    "industry": "Enterprise Software & Consulting",
-    "tags": [
-      "Angular",
-      "TypeScript",
-      "Front-end Development",
-      "Quality Assurance",
-      "GitHub Project Management",
-      "SEO Optimization",
-      "Web Accessibility",
-      "Performance Optimization",
-      "ESLint",
-      "Prettier",
-      "Babel",
-      "Team Leadership"
-    ],
-    "thumbnail": {
-      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-aosp/thumbnail.jpg",
-      "alt": "AOSP project thumbnail"
-    },
-    "artwork": {
-      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-aosp/artwork.jpg",
-      "alt": "AOSP project artwork"
-    },
-    "images": [
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-aosp/01.png",
-        "alt": "AOSP - Enterprise Business Transformation Platform"
-      }
-    ],
-    "links": []
-  },
-  {
-    "id": "nvc-movies",
-    "startedAt": "2020-09-12",
-    "endedAt": "2020-09-29",
-    "isCurrent": false,
-    "isArchived": true,
-    "aggregate": true,
-    "displayName": "NVC Movies",
-    "summary": "NVC Movies is a comprehensive movie discovery and curation platform that aggregates detailed film information and enables users to discover, explore, and rank movies based on personalized preferences. The platform combines rich data visualization with an intuitive rating system.",
-    "role": "Full Stack Developer",
-    "companyName": "Personal Project",
-    "industry": "Entertainment & Media",
-    "tags": [
-      "Angular",
-      "TypeScript",
-      "Movie Database Integration",
-      "Data Visualization",
-      "Rating Systems",
-      "ESLint",
-      "Prettier",
-      "Babel",
-      "Web Performance"
-    ],
-    "thumbnail": {
-      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-movies/thumbnail.jpg",
-      "alt": "NVC Movies project thumbnail"
-    },
-    "artwork": {
-      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-movies/artwork.jpg",
-      "alt": "NVC Movies project artwork"
-    },
-    "images": [
-      {
-        "src": "https://images.unsplash.com/photo-1512070679279-8988d32161be?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=678&q=80",
-        "alt": "NVC Movies - Movie Discovery Platform"
-      }
-    ],
-    "links": [
-      {
-        "label": "GitHub repository",
-        "icon": "bxl bx-github",
-        "url": "https://github.com/miguelbogota/nvc-movies"
-      },
-      {
-        "label": "Website",
-        "icon": "bx bx-arrow-out-up-right-square",
-        "url": "https://nvc-moviesm.web.app"
-      }
-    ]
-  },
-  {
-    "id": "nvc-aosp-dealers",
-    "startedAt": "2020-05-21",
-    "endedAt": "2020-11-01",
-    "isCurrent": false,
-    "isArchived": false,
-    "aggregate": true,
-    "displayName": "AOSP Dealers",
-    "summary": "AOSP Dealers is a greenfield platform built for AmeriCasa dealer operations, designed to streamline workflow and maximize operational efficiency. Developed from scratch as a next-generation tool, it replaced legacy systems with modern Angular architecture.",
-    "role": "Front End Angular Developer",
-    "companyName": "Newton Vision Corporation",
-    "industry": "Enterprise Software & Consulting",
-    "tags": [
-      "Angular",
-      "TypeScript",
-      "Reactive Forms",
-      "Angular Reactive Forms",
-      "Form Management",
-      "Data-driven UI",
-      "Performance Optimization",
-      "Dealer Operations",
-      "Workflow Optimization",
-      "ESLint",
-      "Prettier",
-      "Babel",
-      "Greenfield Development"
-    ],
-    "thumbnail": {
-      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-aosp-dealers/thumbnail.jpg",
-      "alt": "AOSP Dealers project thumbnail"
-    },
-    "artwork": {
-      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-aosp-dealers/artwork.jpg",
-      "alt": "AOSP Dealers project artwork"
-    },
-    "images": [
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-aosp-dealers/01.png",
-        "alt": "AOSP Dealers - Dealer Operations Dashboard"
-      },
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-aosp-dealers/02.png",
-        "alt": "AOSP Dealers - Workflow Management Interface"
-      }
-    ],
-    "links": []
+    "initiatives": []
   },
   {
     "id": "miguelbogotadev-v01",
@@ -781,7 +529,6 @@
     "endedAt": "2023-06-14",
     "isCurrent": false,
     "isArchived": true,
-    "aggregate": false,
     "displayName": "Miguel Bogota Dev V1",
     "summary": "Miguel Bogota Dev V1 is the first iteration of a personal portfolio website designed to showcase professional work and projects. Built with Angular and Firebase, the platform emphasizes minimalist design principles and smooth visual interactions to create an engaging user experience.",
     "role": "Full Stack Developer",
@@ -806,12 +553,6 @@
       "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v01/artwork.jpg",
       "alt": "Miguel Bogota Dev V1 project artwork"
     },
-    "images": [
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v01/01.png",
-        "alt": "Miguel Bogota Dev V1 - Minimalist Portfolio"
-      }
-    ],
     "links": [
       {
         "label": "GitHub repository",
@@ -823,7 +564,8 @@
         "icon": "bx bx-arrow-out-up-right-square",
         "url": "https://miguelbogotadev-v01.web.app"
       }
-    ]
+    ],
+    "initiatives": []
   },
   {
     "id": "clothing-park",
@@ -831,7 +573,6 @@
     "endedAt": "2021-01-25",
     "isCurrent": false,
     "isArchived": true,
-    "aggregate": false,
     "displayName": "Clothing Park",
     "summary": "Clothing park is a personal project which help me to improve technologies like React, Redux, Firebase and good practices. With an effort to keep my skill sharp I took the initiative to create something different and new while improving some of my low areas.",
     "role": "React Full Stack Developer",
@@ -858,20 +599,6 @@
       "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/clothing-park/artwork.jpg",
       "alt": "Clothing Park project artwork"
     },
-    "images": [
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/clothing-park/01.png",
-        "alt": "Clothing Park - Home Page"
-      },
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/clothing-park/02.png",
-        "alt": "Clothing Park - Shop Page"
-      },
-      {
-        "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/clothing-park/03.png",
-        "alt": "Clothing Park - Checkout Page"
-      }
-    ],
     "links": [
       {
         "label": "GitHub repository",
@@ -883,7 +610,52 @@
         "icon": "bx bx-arrow-out-up-right-square",
         "url": "https://clothing-park.web.app"
       }
-    ]
+    ],
+    "initiatives": []
+  },
+  {
+    "id": "nvc-movies",
+    "startedAt": "2020-09-12",
+    "endedAt": "2020-09-29",
+    "isCurrent": false,
+    "isArchived": true,
+    "displayName": "NVC Movies",
+    "summary": "NVC Movies is a comprehensive movie discovery and curation platform that aggregates detailed film information and enables users to discover, explore, and rank movies based on personalized preferences. The platform combines rich data visualization with an intuitive rating system.",
+    "role": "Full Stack Developer",
+    "companyName": "Personal Project",
+    "industry": "Entertainment & Media",
+    "tags": [
+      "Angular",
+      "TypeScript",
+      "Movie Database Integration",
+      "Data Visualization",
+      "Rating Systems",
+      "ESLint",
+      "Prettier",
+      "Babel",
+      "Web Performance"
+    ],
+    "thumbnail": {
+      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-movies/thumbnail.jpg",
+      "alt": "NVC Movies project thumbnail"
+    },
+    "artwork": {
+      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-movies/artwork.jpg",
+      "alt": "NVC Movies project artwork"
+    },
+    "links": [
+      {
+        "label": "GitHub repository",
+        "icon": "bxl bx-github",
+        "url": "https://github.com/miguelbogota/nvc-movies"
+      },
+      {
+        "label": "Website",
+        "icon": "bx bx-arrow-out-up-right-square",
+        "url": "https://nvc-moviesm.web.app"
+      }
+    ],
+    "initiatives": []
   },
   {
     "id": "rey-writer",
@@ -891,7 +663,6 @@
     "endedAt": "2020-09-11",
     "isCurrent": false,
     "isArchived": true,
-    "aggregate": false,
     "displayName": "Rey Writer",
     "summary": "Rey Writer is a sophisticated personal blogging platform designed to showcase compelling narratives and literary content with an emphasis on visual elegance and readability. The platform combines a responsive frontend experience with robust backend infrastructure to deliver stories in a minimalist, distraction-free environment.",
     "role": "Full Stack Developer",
@@ -915,21 +686,111 @@
       "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/rey-writer/artwork.jpg",
       "alt": "Rey Writer project artwork"
     },
-    "images": [
-      {
-        "src": "https://images.unsplash.com/photo-1477013743164-ffc3a5e556da?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
-        "alt": "Rey Writer - Minimalist Blog Homepage"
-      },
-      {
-        "src": "https://images.unsplash.com/photo-1569322977266-acff659212fd?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
-        "alt": "Rey Writer - Article Reading Experience"
-      },
-      {
-        "src": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=1352&q=80",
-        "alt": "Rey Writer - Content Management Interface"
-      }
+    "links": [],
+    "initiatives": []
+  },
+  {
+    "id": "nvc",
+    "startedAt": "2020-05-21",
+    "endedAt": "2022-08-15",
+    "isCurrent": false,
+    "isArchived": false,
+    "displayName": "Newton Vision Corporation",
+    "summary": "Progressed from quality-focused frontend development to leading enterprise application initiatives across Angular, React, and React Native. I established delivery standards, modernized operational platforms, and connected engineering quality with measurable improvements in performance, accessibility, and business workflows.",
+    "role": "Front End Developer → Senior Developer & Quality Analyst",
+    "companyName": "Newton Vision Corporation",
+    "industry": "Enterprise Software & Consulting",
+    "tags": [
+      "Angular",
+      "React",
+      "React Native",
+      "TypeScript",
+      "Quality Engineering",
+      "Accessibility",
+      "Performance Optimization",
+      "Team Leadership",
+      "Enterprise Software",
+      "Cross-platform Development"
     ],
-    "links": []
+    "thumbnail": {
+      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-galtex/thumbnail.jpg",
+      "alt": "Newton Vision Corporation enterprise software experience preview"
+    },
+    "artwork": {
+      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-galtex/artwork.jpg",
+      "alt": "Newton Vision Corporation enterprise software experience artwork"
+    },
+    "links": [],
+    "initiatives": [
+      {
+        "id": "aosp-dealers",
+        "displayName": "AOSP Dealers",
+        "summary": "AOSP Dealers is a greenfield platform built for AmeriCasa dealer operations, designed to streamline workflow and maximize operational efficiency. Developed from scratch as a next-generation tool, it replaced legacy systems with modern Angular architecture.",
+        "role": "Front End Angular Developer",
+        "industry": "Enterprise Software & Consulting",
+        "tags": [
+          "Angular",
+          "TypeScript",
+          "Reactive Forms",
+          "Angular Reactive Forms",
+          "Form Management",
+          "Data-driven UI",
+          "Performance Optimization",
+          "Dealer Operations",
+          "Workflow Optimization",
+          "ESLint",
+          "Prettier",
+          "Babel",
+          "Greenfield Development"
+        ],
+        "links": []
+      },
+      {
+        "id": "aosp",
+        "displayName": "AOSP Platform",
+        "summary": "AOSP is a comprehensive business transformation platform developed for AmeriCasa by Newton Vision Corporation. As a quality-focused developer, I played a key role in establishing development standards and leading the team to deliver an enterprise Angular application with significant business impact.",
+        "role": "Front End Developer & Quality Analyst",
+        "industry": "Enterprise Software & Consulting",
+        "tags": [
+          "Angular",
+          "TypeScript",
+          "Front-end Development",
+          "Quality Assurance",
+          "GitHub Project Management",
+          "SEO Optimization",
+          "Web Accessibility",
+          "Performance Optimization",
+          "ESLint",
+          "Prettier",
+          "Babel",
+          "Team Leadership"
+        ],
+        "links": []
+      },
+      {
+        "id": "galtex",
+        "displayName": "Galtex Order Management",
+        "summary": "Galtex is an enterprise order management platform redesigned for security, efficiency, and performance. As a critical internal application at Newton Vision Corporation, the platform serves as the backbone for order processing operations with a focus on user accessibility and system reliability.",
+        "role": "Senior Developer & Quality Analyst",
+        "industry": "Enterprise Software",
+        "tags": [
+          "TypeScript",
+          "React",
+          "React Native",
+          "Cross-platform Development",
+          "Redux",
+          "Redux Sagas",
+          "Performance Optimization",
+          "Accessibility",
+          "Security",
+          "ESLint",
+          "Prettier",
+          "Babel",
+          "Team Leadership"
+        ],
+        "links": []
+      }
+    ]
   },
   {
     "id": "on-watch-us",
@@ -937,7 +798,6 @@
     "endedAt": "2020-05-20",
     "isCurrent": false,
     "isArchived": false,
-    "aggregate": false,
     "displayName": "On Watch Us",
     "summary": "On Watch Us is a critical maritime navigation platform that enables pilots to guide vessels safely through complex port operations in Galveston, Texas. The platform streamlines communication between maritime professionals and port authorities, reducing coordination time and enhancing safety protocols.",
     "role": "Node.js & Flutter Senior Developer",
@@ -962,12 +822,7 @@
       "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/on-watch-us/artwork.jpg",
       "alt": "On Watch Us project artwork"
     },
-    "images": [
-      {
-        "src": "https://images.unsplash.com/photo-1502945015378-0e284ca1a5be?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80",
-        "alt": "On Watch Us - Maritime Navigation Platform"
-      }
-    ],
-    "links": []
+    "links": [],
+    "initiatives": []
   }
 ]

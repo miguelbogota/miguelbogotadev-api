@@ -4,7 +4,6 @@ startedAt: '2026-04-23'
 endedAt: '2026-05-23'
 isCurrent: false
 isArchived: false
-aggregate: false
 displayName: 'Meow Clothing Studio'
 summary: 'A clothing storefront that separates product discovery and checkout into independent Next.js applications with shared UI and cart functionality.'
 role: 'Frontend Developer'
@@ -24,7 +23,6 @@ thumbnail:
 artwork:
   src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/meow-clothing-studio/artwork.jpg'
   alt: 'Meow Clothing Studio project artwork'
-images: []
 links:
   - label: 'GitHub repository'
     icon: 'bxl bx-github'

@@ -4,7 +4,6 @@ startedAt: '2020-10-21'
 endedAt: '2021-01-25'
 isCurrent: false
 isArchived: true
-aggregate: false
 displayName: 'Clothing Park'
 summary: 'Clothing park is a personal project which help me to improve technologies like React, Redux, Firebase and good practices. With an effort to keep my skill sharp I took the initiative to create something different and new while improving some of my low areas.'
 role: 'React Full Stack Developer'
@@ -28,13 +27,6 @@ thumbnail:
 artwork:
   src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/clothing-park/artwork.jpg'
   alt: 'Clothing Park project artwork'
-images:
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/clothing-park/01.png'
-    alt: 'Clothing Park - Home Page'
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/clothing-park/02.png'
-    alt: 'Clothing Park - Shop Page'
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/clothing-park/03.png'
-    alt: 'Clothing Park - Checkout Page'
 links:
   - label: 'GitHub repository'
     icon: 'bxl bx-github'
@@ -55,3 +47,11 @@ Learning React fundamentals was just the beginning. The real challenge emerged w
 ### Building a complete e-commerce platform from concept to deployment, using it as a learning laboratory for advanced React patterns and full-stack development.
 
 I created Clothing Park as a deliberate learning exercise. By implementing Redux for centralized state management and Redux Sagas for complex async workflows, I gained hands-on experience with industry-standard patterns. The full-stack development—React frontend, Node.js backend, PostgreSQL database, and Stripe integration—forced me to understand not just individual tools, but how they work together. Enforcing TypeScript, ESLint, and Prettier from the start ensured I built professional coding habits early. The result was a production-ready application that transformed theoretical knowledge into practical expertise.
+
+## Project images
+
+![Clothing Park - Home Page](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/clothing-park/01.png)
+
+![Clothing Park - Shop Page](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/clothing-park/02.png)
+
+![Clothing Park - Checkout Page](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/clothing-park/03.png)

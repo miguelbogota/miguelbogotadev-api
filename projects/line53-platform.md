@@ -4,7 +4,6 @@ startedAt: '2026-08-18'
 endedAt: '2026-11-01'
 isCurrent: false
 isArchived: false
-aggregate: false
 displayName: 'LINE53 Platform'
 summary: 'A backend platform for an alternative-fashion marketplace, organized into product, order, and payment service modules with shared authentication.'
 role: 'Backend Developer'
@@ -26,7 +25,6 @@ thumbnail:
 artwork:
   src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/line53-platform/artwork.jpg'
   alt: 'LINE53 Platform project artwork'
-images: []
 links:
   - label: 'GitHub repository'
     icon: 'bxl bx-github'

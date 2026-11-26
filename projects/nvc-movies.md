@@ -4,7 +4,6 @@ startedAt: '2020-09-12'
 endedAt: '2020-09-29'
 isCurrent: false
 isArchived: true
-aggregate: true
 displayName: 'NVC Movies'
 summary: 'NVC Movies is a comprehensive movie discovery and curation platform that aggregates detailed film information and enables users to discover, explore, and rank movies based on personalized preferences. The platform combines rich data visualization with an intuitive rating system.'
 role: 'Full Stack Developer'
@@ -26,9 +25,6 @@ thumbnail:
 artwork:
   src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-movies/artwork.jpg'
   alt: 'NVC Movies project artwork'
-images:
-  - src: 'https://images.unsplash.com/photo-1512070679279-8988d32161be?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=678&q=80'
-    alt: 'NVC Movies - Movie Discovery Platform'
 links:
   - label: 'GitHub repository'
     icon: 'bxl bx-github'
@@ -49,3 +45,7 @@ Creating a movie application meant interfacing with external APIs, handling larg
 ### Developing a full-stack movie platform with Angular for dynamic front-end interactivity and Firebase for serverless backend support.
 
 NVC Movies was architected with Angular to leverage its powerful data binding and component architecture for creating responsive interfaces. I integrated movie database APIs to populate rich film information—titles, descriptions, ratings, and imagery. The application features a custom ranking system that allows users to create personalized movie lists, with all data persisting through Firebase. Code quality was maintained throughout with ESLint and Prettier enforcing consistent standards. The result is a polished application that demonstrates end-to-end full-stack development capabilities, from API integration to user interface design.
+
+## Project images
+
+![NVC Movies - Movie Discovery Platform](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-movies/artwork.jpg)

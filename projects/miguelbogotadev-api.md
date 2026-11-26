@@ -4,7 +4,6 @@ startedAt: '2022-05-03'
 endedAt: null
 isCurrent: false
 isArchived: false
-aggregate: false
 displayName: 'Miguel Bogota Dev API'
 summary: 'Miguel Bogota Dev API is a centralized data repository built with Next.js that serves as a single source of truth for portfolio, project, and experience data. The API provides structured endpoints for retrieving comprehensive information about professional work, enabling seamless integration across multiple portfolio frontends and applications.'
 role: 'Next.js Full Stack Developer'
@@ -29,9 +28,6 @@ thumbnail:
 artwork:
   src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-api/artwork.jpg'
   alt: 'Miguel Bogota Dev API project artwork'
-images:
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-api/01.png'
-    alt: 'Miguel Bogota Dev API - Data Infrastructure'
 links:
   - label: 'GitHub repository'
     icon: 'bxl bx-github'
@@ -52,3 +48,7 @@ Managing portfolio data across multiple sites and applications creates inconsist
 ### Building a Next.js-backed API infrastructure that centralizes all portfolio and experience data in a unified, maintainable repository.
 
 I architected Miguel Bogota Dev API as a Next.js application combining the benefits of server-side rendering with powerful API capabilities. The API exposes clean, well-documented endpoints that deliver structured data about projects, work experience, and portfolio information. By establishing a single source of truth, any portfolio frontend—whether v1, v2, or future versions—can reliably consume the same data without duplication or synchronization issues. The codebase is maintained with TypeScript, ESLint, and Prettier ensuring production-grade quality. Deployed on Vercel for reliable, fast global distribution. This infrastructure project demonstrates architectural thinking and the importance of building scalable backend systems that enable frontend flexibility.
+
+## Project images
+
+![Miguel Bogota Dev API - Data Infrastructure](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-api/01.png)

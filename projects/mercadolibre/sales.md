@@ -1,14 +1,8 @@
 ---
-id: 'mercadolibre-sales'
-startedAt: '2022-08-16'
-endedAt: '2023-06-14'
-isCurrent: true
-isArchived: false
-aggregate: true
-displayName: 'Mercado Libre (Sales)'
+id: 'sales'
+displayName: 'Unified Sales Experience'
 summary: 'Unified Mercado Libre and Mercado Pago sales into one seamless seller experience, replacing a fragmented journey with a single page for marketplace orders and payment activity. The integration delivered a high-impact product change through a deliberately simple, maintainable implementation.'
 role: 'Senior Software Engineer'
-companyName: 'Mercado Libre'
 industry: 'E-commerce & Fintech'
 tags:
   - 'Platform Integration'
@@ -20,17 +14,6 @@ tags:
   - 'Simple Architecture'
   - 'Cross-Team Collaboration'
   - 'Product Transformation'
-thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-sales/thumbnail.jpg'
-  alt: 'Mercado Libre (Sales) project thumbnail'
-artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-sales/artwork.jpg'
-  alt: 'Mercado Libre (Sales) project artwork'
-images:
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-sales/01.png'
-    alt: 'Mercado Libre Sales - Unified Seller Dashboard'
-  - src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-sales/02.gif'
-    alt: 'Mercado Libre Sales - Unified Seller Experience'
 links: []
 ---
 
@@ -45,3 +28,9 @@ Sellers experienced Mercado Libre and Mercado Pago as parts of the same business
 ### Successfully merged two flagship ecosystems into a unified sales page, delivering a major seller-experience leap with a lean technical solution.
 
 As a senior engineer on the sales team, I drove the work required to connect Mercado Libre and Mercado Pago as one seller-facing experience. I collaborated with engineers and product stakeholders across both platforms to understand the existing sales journeys, identify the information sellers needed in one place, and define integration boundaries that respected the responsibilities of each system. Rather than approaching the project as a complete merger of two large products, we focused on the seller's workflow and implemented the smallest architecture capable of delivering a unified result. Mercado Libre continued to own its marketplace domain and Mercado Pago continued to own its payment domain, while the sales experience brought the relevant information together behind a single, consistent interface. This separation was important: it allowed each platform to evolve independently and avoided duplicating domain logic simply to create the appearance of integration. My contribution centered on turning the cross-platform requirements into a practical implementation, coordinating the shared work, and keeping the resulting code understandable. The design deliberately minimized additional layers and abstractions. Where the product needed integration, we created an explicit connection; where the platforms could remain independent, we preserved that independence. This made the technical solution easier to reason about and reduced the long-term cost of a feature that crossed major organizational boundaries. The completed experience fundamentally changed how sellers interacted with the ecosystem. Instead of switching applications and reconciling information themselves, they could review their marketplace sales and related Mercado Pago activity from one page. The complexity of two flagship platforms was absorbed by the product, not passed on to the user. What made the project especially meaningful was the contrast between its product impact and its technical simplicity: we delivered a substantial improvement to a critical seller workflow without building an unnecessarily complicated system. The integration removed a persistent source of friction, strengthened the connection between Mercado Libre and Mercado Pago, and created a clean foundation for future cross-platform seller experiences.
+
+## Project images
+
+![Mercado Libre Sales - Unified Seller Dashboard](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-sales/01.png)
+
+![Mercado Libre Sales - Unified Seller Experience](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-sales/02.gif)

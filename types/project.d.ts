@@ -6,6 +6,34 @@ type ProjectMedia = {
   alt: string;
 };
 
+/** External resource associated with a project or initiative. */
+type ProjectLink = {
+  /** Display text and accessible name for the link. */
+  label: string;
+  /** Boxicons class names for the external resource. */
+  icon: string;
+  /** URL to the external resource. */
+  url: string;
+};
+
+/** A focused body of work completed within a larger experience. */
+type ProjectInitiative = {
+  /** Identifier matching the initiative Markdown filename. */
+  id: string;
+  /** User-facing initiative title. */
+  displayName: string;
+  /** Short preview shown before expanding the initiative. */
+  summary: string;
+  /** Position held while contributing to the initiative. */
+  role: string;
+  /** Initiative industry or product domain. */
+  industry: string;
+  /** Technologies and relevant keywords. */
+  tags: string[];
+  /** External resources specific to the initiative. */
+  links: ProjectLink[];
+};
+
 /**
  * Represents a portfolio project with comprehensive details about
  * its scope, implementation, and resources.
@@ -23,8 +51,6 @@ type Project = {
   isCurrent: boolean;
   /** Indicates if the project is archived. */
   isArchived: boolean;
-  /** Indicates if the project is an aggregate of multiple related projects. */
-  aggregate: boolean;
   /** Project title. */
   displayName: string;
   /** Brief overview of what the project does. */
@@ -41,17 +67,10 @@ type Project = {
   thumbnail: ProjectMedia;
   /** Wide 1200:630 artwork used by social previews and project details. */
   artwork: ProjectMedia;
-  /** Project showcase images. */
-  images: ProjectMedia[];
   /** External resources related to the project. */
-  links: {
-    /** Display text and accessible name for the link. */
-    label: string;
-    /** Boxicons class names for the external resource. */
-    icon: string;
-    /** URL to the external resource. */
-    url: string;
-  }[];
+  links: ProjectLink[];
+  /** Initiative previews loaded from the project's folder. */
+  initiatives: ProjectInitiative[];
 };
 
 /** Metadata emitted for each project in index.json. */

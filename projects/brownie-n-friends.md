@@ -4,7 +4,6 @@ startedAt: '2026-07-08'
 endedAt: '2026-07-30'
 isCurrent: false
 isArchived: false
-aggregate: false
 displayName: "Brownie N' Friends"
 summary: 'A browser party game with swipeable cards, challenges, mini-games, rules, and secret missions for groups of friends.'
 role: 'Frontend Developer'
@@ -23,7 +22,6 @@ thumbnail:
 artwork:
   src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/brownie-n-friends/artwork.jpg'
   alt: 'Brownie N'' Friends project artwork'
-images: []
 links:
   - label: 'GitHub repository'
     icon: 'bxl bx-github'
