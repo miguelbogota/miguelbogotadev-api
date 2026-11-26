@@ -26,16 +26,20 @@ links:
     url: 'https://github.com/miguelbogota/freshprint'
 ---
 
-## Challenge
+## The expensive part was opening the file
 
-### Helping users understand template changes without opening every working file.
+Freshprint explores a workflow where working files are created from templates that continue to evolve. The obvious way to review an update is to open every file, compare versions, and reconstruct what changed. That works until opening one engagement is already expensive and the reviewer has dozens of them waiting.
 
-Reviewing template updates can be slow when each engagement takes significant time to open. The exercise explores how to identify pending versions and explain changes before asking a user to make a decision.
+The better question was: **can the system explain the update before the user opens the file?**
 
-## Solution
+## Build the explanation first
 
-### Separating version analysis from a focused review interface.
+The Java layer walks the template history from the working file's current version to the newest version. Instead of returning a pile of unrelated diffs, it produces one accumulated review contract: the versions involved, the meaningful changes, and the information needed to apply or decline the update.
 
-I built Java logic for accumulated version checks and readable diff summaries alongside an Angular review screen with fixture data and Apply/Decline interactions. The default branch contains separate frontend and backend excerpts; the architecture documents a proposed metadata index, while an alternative branch explores an integrated implementation.
+Angular receives that contract and focuses on the decision. It does not reproduce version traversal or infer backend rules. The interface can therefore remain small—read the summary, inspect the change, choose Apply or Decline—while the analysis evolves independently.
 
-The key design decision was to calculate the complete upgrade path before presenting a decision. The Java layer compares the working file's version with the template history and produces one consolidated change summary; Angular then renders that stable review contract instead of reproducing version logic in the browser. This keeps a potentially expensive analysis concern away from the interaction layer.
+## A deliberately visible seam
+
+The repository keeps the frontend and backend excerpts separate on the default branch and documents the metadata index that would connect them. An alternative branch explores the integrated flow. That separation is useful in a demo because it makes the most important architectural decision easy to inspect: version analysis is a backend responsibility; review is an interaction responsibility.
+
+Freshprint is less about a diff screen than it is about moving expensive work out of the user's critical path.

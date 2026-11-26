@@ -29,16 +29,18 @@ links:
     url: 'https://girlfriend-as-a-service.web.app'
 ---
 
-## Challenge
+## One deployment, many very specific invitations
 
-### Making a small invitation feel personal and easy to share.
+Girlfriend as a Service is a playful date invitation disguised as a tiny configurable product. A shared link carries the recipient's name, preferred language, and WhatsApp destination, allowing the same static application to feel personal without creating a page or database record for every invitation.
 
-The experience needs to adapt to the recipient and language without creating a separate page for every invitation. A lightweight setup also makes it practical to host and share as a static application.
+## The URL is the configuration
 
-## Solution
+React reads a small allowlisted set of query parameters and converts them into presentation state. Copy comes from a translation map covering English, Spanish, Italian, and French, with a predictable English fallback when a language is missing. The confirmation action opens the configured WhatsApp conversation; no contact details are stored by the application.
 
-### Using URL-based personalization in a lightweight React application.
+This makes the link portable and the hosting model extremely simple. Vite produces a static bundle and Firebase Hosting serves it. There is no administration surface, authentication flow, or backend to secure for a moment that should remain lightweight.
 
-I built a React and Vite app that reads the recipient name, WhatsApp number, and language from query parameters. It supports English, Spanish, Italian, and French with an English fallback, includes GIF reactions for the No interaction, and is configured for Firebase Hosting.
+## A little resistance makes the joke work
 
-The entire experience is encoded as shareable state: one static deployment can produce many personalized invitations without storing recipient data or adding an administration screen. A small translation map and deterministic parameter fallback keep that flexibility understandable, private, and inexpensive to host.
+The **Yes** path is direct. The **No** path responds with changing GIF reactions, turning rejection into part of the interaction instead of a dead end. The humor sits on top of a restrained implementation: explicit fallbacks, no persistent personal data, and a configuration model anyone can understand by reading the URL.
+
+It is a small project, but it is a good example of choosing the least infrastructure that still delivers the intended experience.

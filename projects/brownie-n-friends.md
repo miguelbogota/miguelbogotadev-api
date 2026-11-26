@@ -31,16 +31,20 @@ links:
     url: 'https://brownie-n-friends.web.app'
 ---
 
-## Challenge
+## A party game should disappear into the party
 
-### Keeping a group party game easy to follow between turns.
+Brownie N' Friends started with a simple product rule: nobody should need to learn an interface before the game becomes fun. The screen only needs to identify the current player, present the next card, and make the next action obvious enough that the phone can be passed across the room.
 
-The game needs to present varied prompts without a complicated setup or interrupting the group. Tracking players and recovering the current turn after a refresh are part of keeping the experience simple.
+The content is divided into challenges, mini-games, temporary rules, and secret missions. They all use the same card contract, which means adding a new category does not require rebuilding the interaction. The variation lives in the prompts; the mechanics stay predictable.
 
-## Solution
+## Local-first by design
 
-### Creating a card-driven React experience with persistent game progress.
+There is no account, lobby server, or database. React owns the interaction, a small game controller advances the turn, and browser storage remembers the player count and current position. If the page refreshes in the middle of a session, the group can continue instead of restarting.
 
-I built a React and TypeScript interface around reusable cards and swipe interactions, with separate prompt collections for challenges, games, rules, and secret missions. Local storage saves the player count and current player so a session can resume, while colocated Vitest and Testing Library tests cover interface behavior.
+That architecture is intentionally modest. A backend would create more setup, more failure modes, and no meaningful benefit for a game designed around one shared device.
 
-The architecture stays intentionally local-first. Prompt collections are static domain data, the game controller owns turn progression, and persistence is a small adapter around browser storage. That separation keeps the playful interface easy to extend without turning a party game into an unnecessary backend project.
+## What made the implementation interesting
+
+Swipe gestures had to feel playful without becoming the only way to operate the game. The same actions remain available through clear controls, while the card transition gives the experience its physical rhythm. Vitest and Testing Library protect turn progression, persistence, and the interface states that matter when the device changes hands quickly.
+
+The result is a small product with a useful constraint: the engineering stays out of the way so the people in the room remain the interesting part.

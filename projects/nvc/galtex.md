@@ -21,16 +21,20 @@ tags:
 links: []
 ---
 
-## Challenge
+## Modernizing the system employees could not avoid
 
-### Modernizing a legacy order management system while leading a team to achieve measurable improvements in security, accessibility, and performance.
+Galtex sat in the middle of daily order operations. Replacing it meant improving security, accessibility, and performance without losing the workflows employees already depended on.
 
-The original order management system had become a bottleneck for operations. It lacked modern security standards, failed to meet accessibility requirements, and struggled under performance demands. As a senior developer and quality analyst, I faced the challenge of not just rebuilding the platform, but doing so while mentoring a team through a complete architectural overhaul. This required technical expertise, strategic thinking, and leadership to drive consensus and maintain quality standards throughout the transformation.
+I led the modernization across React for web and React Native for mobile. The two clients shared typed order concepts and predictable Redux transitions, but they did not pretend a desktop operations screen and a mobile workflow should have identical navigation.
 
-## Solution
+## One domain, device-specific interfaces
 
-### Leading the development of a modernized cross-platform order management system achieving 33% performance improvement and accessibility compliance.
+Redux Sagas isolated long-running requests, retries, and failure paths from view components. That made async behavior inspectable and gave both clients a consistent way to represent an order moving through the system. Each interface could then adapt controls and information density to its device.
 
-I led the Galtex modernization initiative, architecting a new solution built with TypeScript, React for web, and React Native for mobile—enabling employees to access order management from any device. I implemented Redux and Redux Sagas for predictable state management and complex async workflows. The team enforced strict code quality standards with ESLint and Prettier from day one. Through careful optimization and performance profiling, we achieved a 33% performance improvement while simultaneously implementing comprehensive accessibility features. The security-first approach included encrypted communications, role-based access controls, and audit logging. The result transformed Galtex from a legacy system into a modern, performant platform that enabled employees to work more efficiently while maintaining enterprise-grade security and accessibility standards.
+## Security and accessibility in the architecture
 
-Web and mobile shared the order-management language without forcing the interfaces to be identical. Typed domain models and predictable Redux transitions aligned business behavior, while each client could adapt navigation and interaction to its device. Sagas isolated long-running service workflows from view components, making failures and retries explicit in a system used throughout daily operations.
+Role-based access, encrypted communication, and audit trails were part of the new system boundary. Accessibility shaped components and interaction patterns from the beginning rather than arriving after the interface was complete.
+
+Performance profiling guided the work instead of intuition. The rebuilt platform achieved a 33% performance improvement while giving employees a cross-platform path through the same operational domain.
+
+The modernization also required team leadership: establishing standards, reviewing architectural changes, and helping engineers move from legacy assumptions to a model they could continue operating after the migration was finished.

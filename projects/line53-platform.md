@@ -31,16 +31,25 @@ links:
     url: 'https://github.com/miguelbogota/line53-platform'
 ---
 
-## Challenge
+## A marketplace split by business responsibility
 
-### Organizing marketplace capabilities across services with consistent access control.
+LINE53 is a backend platform for an alternative-fashion marketplace. I used it to explore a question that appears in much larger systems: what should services share, and what should remain independently owned?
 
-An alternative-fashion marketplace needs clear boundaries for its catalog, orders, and payments while keeping authentication and role permissions consistent. The project explores those service boundaries in a shared TypeScript workspace.
+The platform separates product, order, and payment capabilities instead of building one application around database tables. Product data has relational constraints and uses Express, Prisma, and PostgreSQL. Orders use Fastify and MongoDB so their document shape can evolve around the lifecycle of a purchase. Payment integration remains behind its own boundary rather than leaking provider behavior into the catalog or order model.
 
-## Solution
+## What the monorepo actually shares
 
-### Building a modular service foundation with shared authentication and tooling.
+Turborepo coordinates builds and development, but the shared packages are intentionally narrow:
 
-I organized the platform as a Turborepo monorepo with reusable authentication and configuration packages. The product service uses Express and Prisma with PostgreSQL, while the order service uses Fastify and MongoDB. Shared Better Auth integration and role permissions provide a common access-control foundation across the services.
+- authentication integration and session contracts;
+- role and permission primitives;
+- TypeScript and linting configuration;
+- infrastructure used consistently by every service.
 
-Those technology choices follow the domains rather than forcing every service into the same shape. Relational product data benefits from Prisma and PostgreSQL, while the order boundary can evolve its document model independently. Shared packages carry authentication and engineering conventions—not business logic—so each service remains deployable and understandable on its own.
+Business rules do not move into a generic shared package merely because two services can import it. Each domain remains responsible for its own decisions and can be deployed or replaced without untangling a central library.
+
+## Consistent access without a central monolith
+
+Better Auth provides one identity foundation, while services enforce permissions at their own boundaries. That distinction matters: authentication can be consistent without moving every authorization decision into one service.
+
+LINE53 is intentionally a foundation rather than a finished storefront. Its value is in the seams—the places where data ownership, access control, and service evolution have been made explicit before product complexity arrives.

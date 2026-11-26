@@ -24,27 +24,31 @@ links:
     url: 'https://miguelbogotadev-v01.web.app'
 ---
 
-## Challenge
+## Trust had accumulated country-specific history
 
-### Migrating legacy reputation systems across multiple countries while introducing AI-driven automation to reduce manual processes and improve trust.
+Mercado Libre's reputation system had evolved differently across countries. That history created inconsistent seller experiences and made manual trust evaluation a bottleneck. Modernizing it meant migrating sellers and historical reputation data without interrupting the marketplace, standardizing the parts of the model that should be shared, and preserving the market-specific rules that still mattered.
 
-Mercado Libre's reputation system was showing its age. Legacy implementations varied across countries, creating inconsistent seller experiences and making manual trust evaluation a bottleneck. The challenge was three-fold: migrate sellers and their historical reputation data from the old system without disruption, standardize reputation logic across countries with different regulatory and market requirements, and introduce AI workflows to dramatically reduce manual intervention. All of this required careful planning, phased rollouts, and close coordination with sellers and marketplace trust teams.
+## Modernization without a flag day
 
-## Solution
+I led the reputation team through a phased modernization. Countries moved in controlled waves, historical data was validated before each transition, and automated decisions were compared with the existing process before the new path gained more responsibility. Machine-learning signals helped assess transaction patterns, seller behavior, and marketplace risk, while explicit operational paths remained available for cases that required human judgment.
 
-### Engineering a next-generation reputation system with AI workflows that accelerated country rollout and significantly increased seller program adoption and company revenue.
+The product goal was understandable on both sides of the marketplace: buyers needed useful trust signals when discovering unfamiliar sellers, and sellers needed reputation mechanics they could understand and influence through good behavior.
 
-I led the reputation team through a comprehensive modernization effort. We architected a new reputation system built on machine learning foundations, capable of analyzing transaction patterns, user behavior, and market signals to automatically assess seller trustworthiness. We created a phased migration plan that reduced risk—moving countries in waves, continuously validating that AI decisions matched or exceeded human judgment. The new system integrates sophisticated AI workflows that automate reputation scoring, fraud detection, and trust assessment. For buyers, this meant discovering new sellers with confidence. For sellers, it meant fair, transparent reputation mechanics that reward good behavior. The results were exceptional: significantly accelerated program takeoff in each country as sellers gained confidence in the system, and direct revenue impact through reduced fraud and increased transaction volumes. The reputation system is now a strategic asset that enhances trust across the entire Mercado Libre ecosystem.
+## Turn the model into something a buyer can use
 
-The buyer-facing reputation treatment translated those internal signals into information people could use while deciding whether to purchase from a seller.
+The buyer-facing reputation treatment translated internal signals into information people could use while deciding whether to purchase from a seller.
 
 ![Mercado Libre Reputation - AI-powered Trust System](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/reputation-01.png)
+
+## Automate the repeatable, preserve the exception
 
 Behind that interface, automated workflows reduced repeated manual decisions while preserving explicit paths for cases that still required human judgment.
 
 ![Mercado Libre Reputation - Automated Trust Workflows](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/reputation-02.png)
 
-We rolled the model out progressively, treating each country as a validation stage rather than assuming one market's behavior would transfer unchanged.
+## Every country was a new validation stage
+
+We treated each rollout as evidence rather than assuming one market's behavior would transfer unchanged.
 
 ![Mercado Libre Reputation - Global Trust Standards](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/reputation-03.gif)
 
@@ -56,6 +60,10 @@ Real-time monitoring completed the rollout loop: release, observe, compare resul
 
 ![Mercado Libre Reputation - Real-Time Monitoring](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/reputation-05.png)
 
+## One trust language across the journey
+
 The same reputation language remained understandable on compact screens, where sellers and buyers often encounter it in the middle of a transaction.
 
 ![Mercado Libre Reputation - Mobile Optimization](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/reputation-06.gif)
+
+The result was not simply a new score. It was a migration model, an operational system, and a clearer product language for trust that could expand across countries without hiding uncertainty from the teams responsible for it.

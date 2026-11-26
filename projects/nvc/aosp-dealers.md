@@ -21,22 +21,20 @@ tags:
 links: []
 ---
 
-## Challenge
+## Start with the dealer's next action
 
-### Building a modern dealer operations platform from scratch that improves workflow efficiency and reduces operational friction.
+AOSP Dealers replaced outdated operational workflows with a greenfield Angular application. Starting from zero was useful only if the new product avoided reproducing the old system's structure behind a newer interface.
 
-Dealers were operating with outdated systems that introduced friction into their daily workflows. The challenge was architecting a brand new platform that not only modernized the technology stack, but fundamentally improved operational efficiency. This meant understanding dealer workflows deeply, anticipating pain points, and designing a UI that made complex operations intuitive. Performance was critical—dealers needed instant feedback and responsiveness.
-
-## Solution
-
-### Architecting a greenfield dealer platform with Angular Reactive Forms, achieving 10% performance improvement in AmeriCasa operations.
-
-I led the frontend development of AOSP Dealers as a complete greenfield project. By starting fresh, I had the opportunity to implement modern Angular patterns from day one, including sophisticated form management with Angular Reactive Forms for handling complex dealer workflows. The data-driven UI ensured information was presented contextually and intuitively. Through careful performance optimization, the platform delivered 10% efficiency gains for AmeriCasa dealers—measurable time savings in their daily operations. The codebase was built on solid foundations with TypeScript, ESLint, and Prettier enforcing quality throughout. The result is a platform that dealers actively prefer using, a testament to thoughtful engineering and user-focused development.
-
-The main operations view organized dealer work around the next actionable task rather than mirroring the structure of the underlying data. Typed form models and reusable field groups kept complex workflows consistent as requirements expanded.
+I organized the experience around what a dealer needed to do next. Angular Reactive Forms modeled long, conditional workflows as typed groups with explicit validation and progress. Reusable field sections kept repeated business rules consistent without turning every screen into one universal form component.
 
 ![AOSP Dealers - Dealer Operations Dashboard](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc/aosp-dealers-01.png)
 
-The workflow interface made validation and progress visible in context, reducing the need for dealers to recover from errors after submitting long forms.
+## Validation where the decision happens
+
+The workflow interface made requirements, progress, and errors visible in context. Dealers could correct information while they still understood the step instead of recovering from a large failed submission at the end.
 
 ![AOSP Dealers - Workflow Management Interface](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc/aosp-dealers-02.png)
+
+## Performance as operational time
+
+Performance work focused on the interactions repeated throughout a dealer's day: form initialization, conditional updates, and movement between workflow stages. The resulting platform improved operational efficiency by 10%. More importantly, the codebase began with TypeScript, linting, formatting, and repeatable patterns already in place, giving the team a foundation that could grow without another rescue rewrite.

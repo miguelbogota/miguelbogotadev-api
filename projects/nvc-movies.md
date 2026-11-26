@@ -34,16 +34,18 @@ links:
     url: 'https://nvc-moviesm.web.app'
 ---
 
-## Challenge
+## A public catalog and a private opinion
 
-### Building a scalable movie discovery platform that aggregates diverse data sources while providing an engaging user experience for browsing and ranking films.
+NVC Movies combines two very different kinds of information. Movie details, artwork, and ratings come from an external catalog. Personal rankings belong to the user. Treating them as one dataset would either duplicate a large public catalog or make personal lists dependent on the availability of a third-party API.
 
-Creating a movie application meant interfacing with external APIs, handling large datasets efficiently, and designing an interface that makes sense of hundreds of films. The challenge involved architecting a frontend that could gracefully handle data loading, searching, filtering, and maintaining user rankings without becoming cluttered or overwhelming. This was an opportunity to strengthen full-stack fundamentals while exploring Angular's capabilities for complex data manipulation.
+Angular services normalize the external responses into a stable model for browsing, search, and filtering. Components consume that model without knowing the provider's response shape. Firebase stores only the smaller durable layer: the films a user selected and the order in which they ranked them.
 
-## Solution
+## Discovery stays temporary
 
-### Developing a full-stack movie platform with Angular for dynamic front-end interactivity and Firebase for serverless backend support.
+Catalog results can be refreshed, filtered, or discarded because the provider remains their source of truth. Loading and empty states are handled as part of discovery instead of being mixed into ranking logic.
 
-NVC Movies was architected with Angular to leverage its powerful data binding and component architecture for creating responsive interfaces. I integrated movie database APIs to populate rich film information—titles, descriptions, ratings, and imagery. The application features a custom ranking system that allows users to create personalized movie lists, with all data persisting through Firebase. Code quality was maintained throughout with ESLint and Prettier enforcing consistent standards. The result is a polished application that demonstrates end-to-end full-stack development capabilities, from API integration to user interface design.
+## Rankings survive the catalog
 
-The application separates the external movie catalog from user-owned rankings. Angular services normalize provider responses for browsing and search, while Firebase stores the smaller, durable set of decisions a user makes. That boundary avoids copying an entire public catalog into application storage and keeps personalized state independent from upstream refreshes.
+The custom ranking flow turns browsing into an owned list. Firebase persistence means the user's ordering is available across sessions, while catalog metadata can continue to refresh around it. If a provider field changes, the personal decision does not disappear.
+
+The project was an early full-stack exercise, but the boundary remains useful: cache and normalize what belongs to someone else; persist only what the product truly owns.

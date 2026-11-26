@@ -28,18 +28,18 @@ artwork:
 links: []
 ---
 
-## Challenge
+## Software used between the vessel and the port
 
-### Giving maritime pilots and port authorities one dependable coordination flow across devices and changing network conditions.
+On Watch Us supported maritime pilots coordinating vessel guidance in Galveston. The environment shaped every technical decision: people were moving, connectivity could change, and operational information had to remain understandable without the comfort of a desktop workflow.
 
-Maritime operations demand precision, speed, and reliability that cannot tolerate failure. The challenge was architecting a system where pilots could communicate vessel guidance information with port authorities instantaneously, across diverse devices and network conditions. This required not just elegant code, but systems thinking—understanding how cross-platform mobile applications and backend services must integrate to support mission-critical operations where mistakes can have serious consequences.
+## One mobile product across two platforms
 
-## Solution
+I led the Flutter client and the Node.js/Conduit backend. Flutter kept iOS and Android behavior aligned while still allowing the interface to respond to mobile constraints. The backend remained authoritative for guidance data and communication workflows that could not safely exist only on one device.
 
-### Leading a cross-platform mobile experience backed by explicit service boundaries for vessel guidance and port communication.
+Screens, application state, and network access had explicit boundaries. A changing API did not need to reshape every widget, and presentation changes did not redefine service ownership. Object-oriented domain models gave the mobile and backend layers a shared operational language without forcing them into the same implementation.
 
-As lead senior developer, I owned both the Flutter client and the Node.js/Conduit backend, translating operational requirements into consistent iOS and Android behavior. The shared mobile codebase kept the two platforms aligned, while the service layer remained authoritative for guidance data and communication workflows that could not safely live only on a device.
+## Reliability before sophistication
 
-The architecture separated screens, application state, and network access so transport concerns did not spread through the interface. That boundary also kept the system adaptable: mobile interactions could evolve without redefining backend ownership, and service workflows could become more capable without platform-specific rewrites.
+The most important paths were designed to remain clear under imperfect conditions. Network work stayed outside presentation components, failures became visible states, and the service boundary provided one place to evolve validation and communication rules.
 
-Reliability was a product feature rather than a final hardening step. The result was a coherent operational flow that absorbed technical complexity behind the scenes and helped maritime professionals coordinate vessel movements with less friction.
+This was also a leadership project. I coordinated decisions across the mobile and backend layers rather than optimizing one side in isolation. The result simplified the flow between maritime professionals and port operations while keeping the system maintainable as those workflows evolved.

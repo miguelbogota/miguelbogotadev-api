@@ -32,16 +32,20 @@ links:
     url: 'https://meow-clothing-studio-marketplace.vercel.app'
 ---
 
-## Challenge
+## Two applications, one shopping session
 
-### Keeping shopping and checkout consistent across independent applications.
+Meow Clothing Studio separates marketplace discovery from checkout into independent Next.js applications. The split is visible in the repository and deployment model, but it should not be visible to someone adding a shirt and continuing to payment.
 
-Splitting a storefront into microfrontends introduces shared navigation and cart-state concerns. The challenge was to preserve a continuous browsing and checkout experience while allowing each application to have a focused responsibility.
+## The cart is the contract
 
-## Solution
+The shared cart package defines item identity, quantities, persistence, and change events. It does not own pages or navigation. Marketplace can focus on filtering, product details, and selection; checkout can focus on review, validation, and completion.
 
-### Sharing cart behavior and UI through a Turborepo workspace.
+Local storage gives both applications a durable handoff without adding a backend merely to demonstrate the boundary. Storage events synchronize changes across tabs, while custom events update the current document immediately. That combination avoids polling and keeps the cart indicator accurate wherever the change originated.
 
-I built marketplace and checkout applications with Next.js and TypeScript, supported by shared component and cart packages. The cart persists in local storage and uses storage events and custom events to update the interface across application boundaries and tabs. Product filtering, detail pages, quantity controls, and checkout forms complete the shopping flow.
+## Independence without visual drift
 
-The workspace treats the cart contract as the seam between applications. Each microfrontend owns its routes and deployment surface, while the shared package defines how cart items are read, changed, and announced. This avoids a central runtime dependency and still makes navigation from discovery to checkout feel continuous.
+A shared UI package carries the small set of primitives that should remain consistent. Each application still owns its routes and product-specific composition. Turborepo coordinates the workspace and makes those package relationships explicit without requiring the applications to deploy together.
+
+## What this project tests
+
+Microfrontends are easy to describe as separate builds. The harder part is deciding what remains continuous. Meow Clothing Studio tests that decision with something users immediately understand: a cart should survive the boundary, the interface should acknowledge changes, and checkout should feel like the next step—not another website.

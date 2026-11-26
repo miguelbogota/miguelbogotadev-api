@@ -37,26 +37,26 @@ links:
     url: 'https://github.com/miguelbogota/crypto-june'
 ---
 
-## Challenge
+## Market data changes faster than the interface should
 
-### Engineering a performant cryptocurrency tracking app that delivers real-time price updates across iOS and Android while maintaining smooth UI performance.
+Crypto June is a React Native exploration of real-time cryptocurrency tracking across iOS and Android. The central design problem was not fetching prices; it was preventing frequently changing remote data from turning the entire application into frequently changing local state.
 
-Building a cryptocurrency price tracker required solving multiple technical challenges simultaneously. The app needed to fetch real-time data from external APIs, display updates instantly without draining battery or bandwidth, and maintain a smooth, responsive interface across different device capabilities. As the sole developer, I also needed to master both iOS and Android deployment while ensuring the codebase remained maintainable for future enhancements.
-
-## Solution
-
-### Architecting a cross-platform mobile app using React Native and Expo to deliver native performance with shared code across iOS and Android platforms.
-
-I built Crypto June as a complete learning project in mobile development, leveraging React Native and Expo to maximize code reuse while delivering native performance on both iOS and Android. The app integrates with the CoinGecko API for real-time cryptocurrency data, using SWR for intelligent caching and efficient data fetching. Redux and Redux Toolkit manage complex application state around user portfolios and price alerts. The UI layer uses RNUILib for a polished, native-feeling experience with smooth animations. By enforcing code quality with TypeScript, ESLint, and Prettier throughout development, I ensured the codebase remained professional and maintainable. The result demonstrates the feasibility of building production-quality fintech applications with React Native.
-
-The dashboard turns CoinGecko responses into a mobile-first market overview. SWR owns remote-data freshness and request deduplication, keeping API state separate from the portfolio state managed by Redux Toolkit.
+The dashboard converts CoinGecko responses into a mobile-first market overview. SWR owns request deduplication, freshness, and cached remote data. Redux Toolkit owns the user's portfolio and application decisions. Keeping those two kinds of state separate made updates easier to reason about and avoided copying every API response into a global store.
 
 ![Crypto June - Cryptocurrency Price Dashboard](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/crypto-june/01.png)
 
-Price movement needed to feel live without forcing the entire screen through unnecessary render cycles. Focused subscriptions and cached requests keep updates localized to the data that changed.
+## Making “live” feel calm
+
+Price movement needed to appear current without forcing the complete screen through unnecessary render cycles or continuously spending bandwidth. Focused subscriptions and cached requests keep updates close to the values that changed, while the rest of the interface remains stable.
 
 ![Crypto June - Real-time Price Updates Animation](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/crypto-june/02.gif)
 
-The portfolio view brings those layers together: normalized holdings remain predictable locally while current valuations come from the remote market cache.
+## Where personal and public data meet
+
+The portfolio view combines normalized holdings from local application state with current valuations from the market cache. A holding does not become invalid because CoinGecko is temporarily unavailable, and a price refresh does not rewrite the user's portfolio.
 
 ![Crypto June - Portfolio Management Screen](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/crypto-june/03.png)
+
+## Why React Native was the right experiment
+
+Expo and React Native gave me one TypeScript codebase while still requiring attention to mobile navigation, device constraints, and native-feeling feedback. RNUILib provided the visual primitives, but the important work was architectural: separating remote state, owned state, and presentation so the app could remain responsive while the market moved underneath it.

@@ -35,16 +35,18 @@ links:
     url: 'https://miguelbogotadev-v2.web.app'
 ---
 
-## Challenge
+## The redesign was really a separation
 
-### Modernizing the portfolio architecture with server-side rendering while establishing a clean separation between data management and presentation layers.
+V2 moved the portfolio to Next.js, but the durable change was not the framework. It was extracting project content from the interface that happened to render it.
 
-Version 1 worked well, but modern web standards demanded better performance, SEO, and scalability. The challenge was migrating from a purely client-side Angular app to a Next.js fullstack architecture that leveraged server-side rendering for superior performance. Additionally, integrating with the newly created Miguel Bogota Dev API meant establishing reliable client-server communication patterns and handling data fetching efficiently.
+The Miguel Bogota Dev API became the source of truth for work history and project details. Next.js owned routing, server rendering, and page composition. Firebase Hosting and Cloud Functions supported deployment where server behavior was needed. TypeScript connected the layers with explicit contracts.
 
-## Solution
+## What server rendering changed
 
-### Building a modernized portfolio with Next.js, Firebase Cloud Functions, and API integration for superior performance and data management.
+The first version depended on the browser before it could present the complete experience. V2 could resolve routes and meaningful content on the server, improving direct project links and giving search and social surfaces a useful document before hydration.
 
-I rebuilt the portfolio with Next.js to unlock server-side rendering benefits and improved performance metrics. The application consumes data from the Miguel Bogota Dev API, creating a clean separation between content management and presentation. Firebase Hosting provides the frontend infrastructure, while Cloud Functions handle serverless backend operations. This architecture enables dynamic content updates without redeploying the entire application. TypeScript enforces type safety throughout the stack. The experience demonstrated the power of modern fullstack frameworks and the importance of scalable data architectures. V2 served as a bridge between v1's foundation and the modern frameworks that would follow.
+Data fetching became an application boundary rather than component-specific behavior. Pages asked for portfolio data; they did not know how that content was authored or published.
 
-The most durable decision was moving portfolio content out of the presentation repository. Next.js owned routing, rendering, and page composition; the API owned project data. That boundary made a visual redesign possible without another content migration and established the publishing model later portfolio versions continued to use.
+## A bridge, not a final architecture
+
+V2 proved that the same content could support a different product without being copied into it. It also made deployment constraints more visible: a full-stack framework and Firebase's hosting model did not always align cleanly. That tension motivated the next experiment, but the content boundary survived. In that sense, V2 did exactly what a good intermediate architecture should do—it made the next change cheaper.

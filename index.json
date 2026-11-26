@@ -34,6 +34,26 @@
     "contentLayout": "overview",
     "initiatives": [
       {
+        "id": "incident-intelligence",
+        "displayName": "Incident Intelligence & Guarded Recovery",
+        "summary": "Proposed, designed, implemented, and deployed an AI-assisted on-call system that correlates incident alerts with recent service telemetry, explains likely failure paths, and executes a small set of audited, reversible mitigation actions within strict infrastructure limits.",
+        "role": "Senior Software Engineer",
+        "industry": "E-commerce & Fintech",
+        "tags": [
+          "Incident Response",
+          "Agentic Workflows",
+          "AI Operations",
+          "Microservices",
+          "Java",
+          "Go",
+          "Redis",
+          "Observability",
+          "Infrastructure Automation",
+          "Guardrails"
+        ],
+        "links": []
+      },
+      {
         "id": "reputation",
         "displayName": "Reputation System Evolution",
         "summary": "The Mercado Libre Reputation System Evolution modernizes seller and buyer trust mechanisms through AI-powered workflows across multiple countries. The new system automates reputation processes, reduces fraud, and significantly improves the buyer experience when discovering new sellers and items.",

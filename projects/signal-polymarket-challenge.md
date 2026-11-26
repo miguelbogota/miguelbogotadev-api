@@ -32,16 +32,22 @@ links:
     url: 'https://signal-polymarket-challenge.vercel.app'
 ---
 
-## Challenge
+## Prediction markets need context before they need another chart
 
-### Making unfamiliar prediction markets easier to explore and understand.
+Signal is an AI-assisted Polymarket prototype built around the moment between discovering a market and deciding what it means. Trending and searchable markets provide the entry point, but the product becomes useful in the detail view, where streamed context helps explain the event, uncertainty, and arguments surrounding it.
 
-The challenge was to connect market discovery, detail views, AI context, and portfolio feedback in one coherent demo while keeping external API failures and simulation boundaries clear.
+## A request path designed for partial answers
 
-## Solution
+Next.js owns the server boundary. A market adapter normalizes Gamma-shaped data, while a separate OpenRouter service streams generated context to the client. The interface can begin rendering before the complete response exists, which makes the analysis feel responsive without exposing provider credentials or model-specific transport details.
 
-### Combining market discovery with streamed AI context and simulated placements.
+Recommendations use a short-lived cache. Prediction markets move quickly enough that permanent AI summaries would become misleading, but repeated identical requests should not pay the same latency and model cost every time.
 
-I built a Next.js application with searchable and trending markets, detail pages, and a demo portfolio. Separate services handle Gamma-shaped market data, OpenRouter streaming, short-lived recommendation caching, and simulated placements. Local market fixtures provide a fallback, while demo authentication and in-memory positions keep the prototype's scope explicit.
+## Useful even when a provider is not
 
-The server boundary protects provider details and turns streamed model output into a narrow interface the client can render incrementally. Market discovery remains useful when an upstream service is unavailable because the adapter can fall back to local fixtures. Simulated positions are deliberately isolated from real trading, making the product promise clear while still demonstrating the complete decision loop.
+Local market fixtures provide a deliberate fallback for discovery and demonstration. External failure does not turn the whole application into an error screen, and the adapter boundary means fallback data follows the same contract as remote data.
+
+## A complete loop without pretending to trade
+
+Demo authentication and in-memory positions support a simulated portfolio. A visitor can discover a market, inspect context, place a fictional position, and see how that decision changes the portfolio. The boundary is explicit: Signal demonstrates the decision experience, not a real-money execution system.
+
+That constraint made the prototype stronger. It allowed me to focus on streamed AI interaction, resilient market data, and clear product feedback without implying financial infrastructure the project does not contain.

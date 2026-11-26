@@ -34,18 +34,18 @@ links:
     url: 'https://miguelbogotadev-v01.web.app'
 ---
 
-## Challenge
+## The first version was a design constraint
 
-### Designing a minimalist portfolio that demonstrates technical skills through elegant interactions and clean visual presentation.
+My first portfolio was built around subtraction. I wanted the work, typography, and transitions to carry the experience without decorative UI competing for attention. Angular gave me a structured component model and an animation system capable of making navigation feel intentional instead of abrupt.
 
-Building a personal portfolio meant more than displaying projects—it needed to be a testament to design sensibility and technical capability. The challenge was creating an interface so minimal and purposeful that every visual element served a function. Angular animations needed to feel natural, state management had to be invisible to the user, and the overall experience had to feel modern and professional despite the constraints of Firebase's basic backend structure.
+## Motion as navigation
 
-## Solution
+Transitions explained where content entered, what changed, and what the visitor could do next. They were not loading-screen entertainment. State remained behind the interaction so the interface could feel direct even when multiple sections and project views were coordinating underneath it.
 
-### Creating a minimalist portfolio platform with Angular animations and state management to deliver a polished, modern portfolio experience.
-
-I built the first version of my portfolio with Angular as the frontend framework, leveraging its powerful animation system to craft smooth, purposeful transitions that enhance rather than distract. Firebase provided backend infrastructure for content management and hosting. Using Angular's built-in state management capabilities, I ensured the application remained responsive and performant. The design philosophy was ruthless minimalism—every visual element was intentional, every interaction meaningful. The result is a portfolio that showcases not just the work itself, but the attention to detail and technical craftsmanship behind its construction. This v1 served as a learning foundation for building professional portfolio presence online.
-
-The final interface used typography, whitespace, and controlled motion as the visual system. That restraint made the portfolio itself evidence of frontend judgment rather than a decorative wrapper around project links.
+Firebase provided hosting and the original content infrastructure, allowing the project to stay focused on presentation rather than server operations.
 
 ![Miguel Bogota Dev V1 - Minimalist Portfolio](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v01/01.png)
+
+## What this version established
+
+V1 created the visual instincts that continued into later versions: generous whitespace, a limited palette, strong typography, and interaction that supports the story. It also exposed the first architectural limitation. Content and presentation were too closely connected, so every redesign risked becoming a content migration. Solving that problem became the purpose of the next version.

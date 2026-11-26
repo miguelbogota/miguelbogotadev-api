@@ -33,6 +33,6 @@ links: []
 
 At Mercado Libre, I work on high-traffic products that help sellers understand, operate, and grow their businesses. My responsibilities extend beyond implementing individual features: I translate product needs into durable technical systems, coordinate work across teams and domains, guide delivery from architecture through rollout, and continue supporting the resulting platforms in production.
 
-The work spans multiple seller journeys, including sales, reputation, and the business summary experience. Each initiative has different product constraints, but they share the same engineering priorities: absorb organizational and technical complexity inside the platform, preserve clear ownership, release changes safely across countries, and give sellers a coherent experience regardless of the systems behind it.
+The work spans seller journeys and the systems that keep them reliable, including sales, reputation, the business summary experience, and AI-assisted incident response. Each initiative has different product constraints, but they share the same engineering priorities: absorb organizational and technical complexity inside the platform, preserve clear ownership, release changes safely across countries, and give people a coherent experience regardless of the systems behind it.
 
-These selected initiatives show the range of that work—from deliberately simple cross-platform integration to extensible server-driven architecture and AI-assisted trust systems.
+These selected initiatives show the range of that work—from deliberately simple cross-platform integration to extensible server-driven architecture, AI-assisted trust systems, and guarded operational automation.

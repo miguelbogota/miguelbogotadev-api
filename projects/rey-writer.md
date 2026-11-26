@@ -27,16 +27,20 @@ artwork:
 links: []
 ---
 
-## Challenge
+## Writing and reading are different products
 
-### Creating a distraction-free publishing platform that balances aesthetic minimalism with feature-rich content management while maintaining exceptional performance.
+Rey Writer is a publishing platform built around a separation that many content tools blur: authors need controls, drafts, and synchronized state; readers need typography, hierarchy, and almost nothing else.
 
-Building a blog platform required more than just displaying text—it demanded a thoughtful approach to content hierarchy, visual presentation, and user experience. The challenge was designing an interface so intuitive and minimal that readers focus solely on the content, while ensuring the backend could handle dynamic content management, fast page loads, and scalable infrastructure without unnecessary complexity.
+## The authoring side
 
-## Solution
+Angular manages the editable document state and the interface used to create and organize content. Services isolate Firebase persistence from components, so autosave and synchronization can evolve without turning the editor into a collection of database calls.
 
-### Architecting a full-stack publishing platform with Angular for a responsive, performant frontend and Firebase for scalable backend infrastructure.
+Firebase removes the need to operate a custom content backend while still providing durable, synchronized documents. The stored model remains concerned with content and publishing state rather than the exact component tree used by the editor.
 
-Rey Writer was built with Angular to create a flexible, component-driven architecture capable of handling complex content rendering and state management. By leveraging Firebase, I established a serverless backend that eliminated infrastructure overhead while providing real-time data synchronization. The minimalist design philosophy was enforced through careful attention to typography, spacing, and visual hierarchy. Code quality tools like ESLint and Prettier ensured consistency across the codebase. The result is a platform that feels lightweight and focused—exactly what serious writers need to share their stories with the world.
+## The reading side
 
-The publishing flow separates editable document state from the reader-facing rendering path. Firebase handles persistence and synchronization, Angular services translate stored documents into view models, and focused components keep authoring controls out of the reading experience. The architecture supports richer editorial tools without making published pages feel like an administration interface.
+Published documents pass through a focused view model before rendering. Authoring controls never leak into the reader-facing composition. Typography, spacing, and content width carry the design, giving long-form writing enough structure without wrapping every paragraph in interface chrome.
+
+## Why the separation matters
+
+The platform can add richer editorial tools without making published pages heavier. It can also revise the reading experience without migrating stored documents. Rey Writer demonstrates a full-stack principle through a visual one: the cleanest reading interface often depends on a very explicit boundary behind it.

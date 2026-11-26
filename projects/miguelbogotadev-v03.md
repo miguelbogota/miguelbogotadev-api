@@ -35,16 +35,18 @@ links:
     url: 'https://miguelbogotadev-v03--miguelbogotadev.us-east4.hosted.app'
 ---
 
-## Challenge
+## A production portfolio that doubled as a framework evaluation
 
-### Exploring next-generation fullstack frameworks that blur the lines between client and server while maintaining a unified development experience.
+V3 began as an experiment with TanStack Start: file-based routing, server functions, and a development model where client and server code could live much closer together. The portfolio was a useful test because it already had real content, direct project routes, interactive state, SEO requirements, and a deployment target in Firebase App Hosting.
 
-As the web platform evolved, new frameworks emerged offering unprecedented developer experience through better abstraction of client-server boundaries. The challenge was evaluating TanStack Start as a next-generation fullstack framework—understanding its server function capabilities, file-based routing, and how to effectively structure a portfolio application using these new paradigms. This required rethinking architectural patterns and embracing a more integrated approach to fullstack development.
+## The boundary I refused to blur
 
-## Solution
+Server functions could simplify application orchestration, but they did not become the content system. The Miguel Bogota Dev API remained independent. That meant the framework could change without moving project history, media, or long-form writing again.
 
-### Architecting a modern portfolio with TanStack Start and Firebase App Hosting, demonstrating cutting-edge fullstack development patterns.
+Inside the application, TypeScript carried contracts across server and browser behavior. Routes could load metadata close to where it was used, while interactive sections hydrated only where the experience required them.
 
-V3 represents the current evolution of the portfolio, built with TanStack Start to explore modern fullstack framework capabilities. Server functions handle backend logic seamlessly, enabling isomorphic code that runs on both client and server as appropriate. The application continues to integrate with the Miguel Bogota Dev API for data management, maintaining the separation of concerns established in v2. Firebase App Hosting provides a modern deployment platform optimized for fullstack applications. TypeScript throughout ensures type safety across the entire application. This version serves as both a functional portfolio and an experimental ground for evaluating emerging web technologies. The progression from v1 to v3 demonstrates the rapid evolution of web development tools and the importance of staying current with modern practices.
+## What the experiment revealed
 
-The experiment also clarified where framework convenience should stop. Public portfolio content remained behind a dedicated data boundary, while server functions handled application-specific orchestration. That separation made it possible to evaluate a new rendering model without coupling the source content to a short-lived framework decision.
+TanStack Start offered an attractive unified model, but the hosting integration introduced enough friction to matter. The lesson was not that the framework was wrong; it was that architecture includes the deployment platform. A clean local abstraction is not complete until builds, caching, rendering, and production operations agree with it.
+
+The migration that followed preserved the product and content boundaries while changing the rendering foundation. V3 therefore represents something more useful than a technology showcase: it is the point where framework curiosity became an evidence-based platform decision.

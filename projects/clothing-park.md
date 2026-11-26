@@ -36,26 +36,26 @@ links:
     url: 'https://clothing-park.web.app'
 ---
 
-## Challenge
+## The project where React stopped being theoretical
 
-### Mastering advanced state management patterns while building a production-grade application without prior hands-on experience.
+Clothing Park began as a deliberate attempt to move past isolated tutorials. I wanted one product where catalog browsing, authentication, cart state, asynchronous workflows, persistence, and payment processing had to work together instead of appearing in separate examples.
 
-Learning React fundamentals was just the beginning. The real challenge emerged when tackling Redux architecture, Redux Sagas for side effects, and integrating third-party services like Stripe for payment processing. Managing complex application state across multiple components, handling asynchronous operations, and maintaining code quality standards felt overwhelming. I needed a practical project to bridge theory and implementation.
-
-## Solution
-
-### Building a complete e-commerce platform from concept to deployment, using it as a learning laboratory for advanced React patterns and full-stack development.
-
-I created Clothing Park as a deliberate learning exercise. By implementing Redux for centralized state management and Redux Sagas for complex async workflows, I gained hands-on experience with industry-standard patterns. The full-stack development—React frontend, Node.js backend, PostgreSQL database, and Stripe integration—forced me to understand not just individual tools, but how they work together. Enforcing TypeScript, ESLint, and Prettier from the start ensured I built professional coding habits early. The result was a production-ready application that transformed theoretical knowledge into practical expertise.
-
-The storefront established the first architectural boundary: product discovery remained a responsive React concern, while Redux owned the durable shopping state shared across routes.
+The storefront was the first boundary. React handled discovery and navigation, while Redux owned the shopping state that needed to survive route changes and remain consistent across the interface.
 
 ![Clothing Park - Home Page](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/clothing-park/01.png)
 
-The catalog extended that model with filtering and selection flows without coupling presentation components to the asynchronous work behind them.
+## State that had somewhere to go
+
+The catalog extended that model with filtering and selection without coupling presentational components to request timing. Actions described what happened; reducers kept transitions predictable; Redux Sagas coordinated the work that crossed network and payment boundaries.
 
 ![Clothing Park - Shop Page](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/clothing-park/02.png)
 
-Checkout completed the vertical slice. Redux Sagas coordinated the payment workflow, the Node.js service protected the Stripe boundary, and PostgreSQL provided a reliable system of record beyond browser state.
+## Following one order through the stack
+
+Checkout completed the vertical slice. The browser never owned payment secrets. A Node.js service protected the Stripe boundary, PostgreSQL kept the durable order state, and the saga expressed the sequence from cart confirmation through payment response and final UI feedback.
 
 ![Clothing Park - Checkout Page](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/clothing-park/03.png)
+
+## What I took forward
+
+The most valuable outcome was not another store demo. It was learning where state belongs, why side effects need an explicit boundary, and how frontend decisions change once a real backend and external payment provider are involved. TypeScript, ESLint, and Prettier were part of the project from the beginning, turning code quality from a cleanup step into a development habit.
