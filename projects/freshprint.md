@@ -37,3 +37,5 @@ Reviewing template updates can be slow when each engagement takes significant ti
 ### Separating version analysis from a focused review interface.
 
 I built Java logic for accumulated version checks and readable diff summaries alongside an Angular review screen with fixture data and Apply/Decline interactions. The default branch contains separate frontend and backend excerpts; the architecture documents a proposed metadata index, while an alternative branch explores an integrated implementation.
+
+The key design decision was to calculate the complete upgrade path before presenting a decision. The Java layer compares the working file's version with the template history and produces one consolidated change summary; Angular then renders that stable review contract instead of reproducing version logic in the browser. This keeps a potentially expensive analysis concern away from the interaction layer.

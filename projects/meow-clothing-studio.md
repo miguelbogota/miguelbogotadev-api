@@ -43,3 +43,5 @@ Splitting a storefront into microfrontends introduces shared navigation and cart
 ### Sharing cart behavior and UI through a Turborepo workspace.
 
 I built marketplace and checkout applications with Next.js and TypeScript, supported by shared component and cart packages. The cart persists in local storage and uses storage events and custom events to update the interface across application boundaries and tabs. Product filtering, detail pages, quantity controls, and checkout forms complete the shopping flow.
+
+The workspace treats the cart contract as the seam between applications. Each microfrontend owns its routes and deployment surface, while the shared package defines how cart items are read, changed, and announced. This avoids a central runtime dependency and still makes navigation from discovery to checkout feel continuous.

@@ -101,6 +101,7 @@ export const projectFrontmatterSchema = z
 
 /** Runtime contract for metadata published in index.json. */
 export const projectMetadataSchema = projectFrontmatterSchema.extend({
+  contentLayout: z.enum(['standalone', 'overview']),
   initiatives: z.array(initiativeMetadataSchema),
 });
 

@@ -1,182 +1,105 @@
 # Miguel Bogota Dev API
 
-A Markdown content repository that publishes the project and professional-experience data used by my portfolio. Frontmatter is validated at build time and written to a lightweight `index.json`; long-form Markdown remains independently fetchable from GitHub Pages.
+This repository is the content source for my portfolio. It keeps project metadata, professional experience, long-form case studies, and their images in one place so every portfolio version can consume the same information without duplicating it.
 
-## Content model
+Content is written in Markdown with YAML frontmatter. The build validates that content, collects the preview metadata into `index.json`, and leaves each Markdown body available as an independent document. GitHub Pages publishes the generated index, Markdown files, and assets as a small static API. There is no database or runtime content-management system to maintain; Git is the editorial workflow and the repository is the source of truth.
 
-The API supports two authoring shapes.
+A project can be represented by one Markdown file. A professional experience can contain an overview and multiple initiatives, allowing one company entry to tell a complete story without turning every piece of work into a separate portfolio card.
 
-### Standalone project
+## Development
 
-A standalone project uses one Markdown file:
-
-```text
-projects/
-└── example-project.md
-```
-
-Its frontmatter supplies the complete project preview. Its Markdown body supplies the long-form detail content.
-
-### Experience with initiatives
-
-A professional experience uses a folder:
-
-```text
-projects/
-└── example-company/
-    ├── overview.md
-    ├── first-initiative.md
-    └── second-initiative.md
-```
-
-`overview.md` is the main project source. Its filename is intentionally descriptive: it contains the experience-level story rather than acting as a technical index. Its `id` must match the directory name.
-
-Every sibling Markdown file is an initiative. The filename must match the initiative `id`. The build embeds initiative frontmatter in the parent project's `initiatives` array while leaving each Markdown body at its own published path.
-
-The portfolio presents the content in this order:
-
-1. Project or experience metadata and artwork.
-2. The main Markdown body from `overview.md`.
-3. A “selected initiatives” heading owned by the portfolio UI.
-4. Initiative previews and their independently loaded Markdown bodies.
-
-Initiatives deliberately have no dates. Project-level dates control portfolio sorting, while overlapping bodies of work remain independent of the project ordering.
-
-## Project frontmatter
-
-```md
----
-id: 'example-project'
-startedAt: '2026-01-01'
-endedAt: null
-isCurrent: true
-isArchived: false
-displayName: 'Example Project'
-summary: 'A short description used by project cards and previews.'
-role: 'Senior Software Engineer'
-companyName: 'Personal Project'
-industry: 'Software Development'
-tags:
-  - 'React'
-  - 'TypeScript'
-thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/example-project/thumbnail.jpg'
-  alt: 'Example Project card preview'
-artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/example-project/artwork.jpg'
-  alt: 'Example Project social artwork'
-links: []
----
-
-## Challenge
-
-Explain the problem and its constraints.
-
-![Relevant interface](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/example-project/01.png)
-```
-
-Required project fields:
-
-- `id`: lowercase letters, numbers, and hyphens; matches the filename or experience directory.
-- `startedAt` and `endedAt`: experience or project dates in `YYYY-MM-DD` format.
-- `isCurrent`: whether this is the current professional experience.
-- `isArchived`: whether the entry should be treated as archived.
-- `displayName`, `summary`, `role`, `companyName`, and `industry`: project-level presentation data.
-- `tags`: non-empty project-level keywords.
-- `thumbnail`: required 1200×800 project-card image.
-- `artwork`: required 1200×630 social and detail-banner image.
-- `links`: external project resources, or an empty array.
-
-Images that support the case study belong in the Markdown body at the point where they add evidence. They are not duplicated in frontmatter or `index.json`. Published image URLs use:
-
-```text
-https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/<project-id>/<file>
-```
-
-## Initiative frontmatter
-
-```md
----
-id: 'platform-redesign'
-displayName: 'Platform Redesign'
-summary: 'A short preview shown before the initiative is expanded.'
-role: 'Senior Software Engineer'
-industry: 'Developer Infrastructure'
-tags:
-  - 'System Architecture'
-  - 'React'
-links: []
----
-
-## Challenge
-
-Explain this initiative independently.
-```
-
-Initiatives keep `role` because a person's position can change during one company experience. They omit company, employment dates, current/archive state, thumbnail, and artwork because those belong to the parent experience.
-
-## Build and validation
-
-Install dependencies and run the checks:
+Install the dependencies:
 
 ```bash
 npm install
-npm test
-npm run build
 ```
 
-The build:
-
-1. Reads standalone Markdown files and folder-based experiences.
-2. Requires `overview.md` in every project directory.
-3. Validates project and initiative frontmatter with Zod.
-4. Rejects IDs that do not match their filename or parent directory.
-5. Embeds initiative previews in the parent project metadata.
-6. Sorts projects by current status, ongoing status, and start date.
-7. Writes metadata only to `index.json`.
-
-The Husky pre-commit hook builds an isolated snapshot of staged source files and stages the resulting `index.json`. It refuses to overwrite unstaged changes to the generated index.
-
-## Local portfolio preview
-
-Start the API before the portfolio:
+Run the local content server:
 
 ```bash
 npm run dev
 ```
 
-The development server rebuilds the index and serves it from `http://127.0.0.1:4173`. It exposes only `index.json`, `projects`, and `assets`, and rewrites published asset origins in `index.json` to the local server.
+The server rebuilds the content and publishes it at `http://127.0.0.1:4173`. It also rewrites the generated asset URLs so a portfolio running locally can consume the local API.
 
-Published content is available through GitHub Pages:
+Available scripts:
 
-```text
-https://miguelbogota.github.io/miguelbogotadev-api/index.json
-https://miguelbogota.github.io/miguelbogotadev-api/projects/example-project.md
-https://miguelbogota.github.io/miguelbogotadev-api/projects/example-company/overview.md
-https://miguelbogota.github.io/miguelbogotadev-api/projects/example-company/first-initiative.md
+| Command         | Purpose                                           |
+| --------------- | ------------------------------------------------- |
+| `npm run dev`   | Build and serve the API locally.                  |
+| `npm run build` | Validate the content and regenerate `index.json`. |
+| `npm test`      | Run the content and build tests.                  |
+
+Run the build and tests before committing:
+
+```bash
+npm run build
+npm test
 ```
 
-## Repository map
+## Constraints
+
+### Projects and experiences
+
+- A personal or standalone project is one file: `projects/<project-id>.md`.
+- A company or professional experience is one folder: `projects/<experience-id>/`.
+- An experience folder must contain `overview.md`. This file owns the company-level metadata, dates, thumbnail, artwork, and main story.
+- The build derives `contentLayout`: standalone files publish `standalone`, while folders with `overview.md` publish `overview`. Do not add this field to frontmatter.
+- Every other Markdown file in an experience folder is an initiative. Its filename must match its `id`.
+- Initiatives own their summary, role, industry, tags, links, and detailed Markdown. They do not repeat company dates, thumbnail, artwork, or current/archive state.
+- Initiative dates are intentionally omitted because initiatives can overlap. The dates in `overview.md` control portfolio sorting.
+- Keep IDs, standalone filenames, experience folder names, and initiative filenames aligned. Use lowercase letters, numbers, and hyphens.
+- Place supporting images beside the paragraph they explain. Do not collect unrelated images at the end of a case study.
+- Do not edit `index.json` manually. It is generated by `npm run build`.
+
+The expected structures are:
 
 ```text
-.
-├── projects/
-│   ├── <standalone-project>.md
-│   └── <experience>/
-│       ├── overview.md
-│       └── <initiative>.md
-├── assets/project-images/
-│   └── <project-id>/
-├── scripts/
-│   ├── build.js
-│   ├── project-reader.js
-│   ├── project-validator.js
-│   ├── projects.test.js
-│   └── server.js
-├── types/
-│   ├── project.d.ts
-│   └── project.js
-└── index.json
+projects/
+├── personal-project.md
+└── company-experience/
+    ├── overview.md
+    ├── first-initiative.md
+    └── second-initiative.md
 ```
 
-Publishing continues through the repository's existing GitHub Pages workflow.
+### Images
+
+- Every project or experience owns one folder at `assets/project-images/<project-id>/`.
+- The image folder name must match the standalone project ID or experience folder name.
+- All initiatives inside one experience share the parent experience image folder. Use descriptive filenames such as `reputation-01.png` to avoid collisions.
+- Every project or experience has exactly one `thumbnail.jpg` and one `artwork.jpg`.
+- Use a centered **cover crop** for thumbnails and artwork. Fill the complete canvas; never add padding, letterboxing, or black bands.
+
+| Image                       | Dimensions                  | Usage                                                                            |
+| --------------------------- | --------------------------- | -------------------------------------------------------------------------------- |
+| `thumbnail.jpg`             | **1200×800**                | Project cards and previews.                                                      |
+| `artwork.jpg`               | **1200×630**                | Social previews and the project banner.                                          |
+| Markdown still image or GIf | **1200px wide**, any height | Evidence inside a project or initiative story. Preserve its natural composition. |
+
+Published assets use this URL shape:
+
+```text
+https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/<project-id>/<file>
+```
+
+Keep the main subject near the center of thumbnails and artwork because portfolio cards, social platforms, and responsive banners can crop their edges differently.
+
+### Find me around the web
+
+<p>
+  <a href="https://miguelbogota.dev" target="_blank">
+    <img height="26" src="https://raw.githubusercontent.com/miguelbogota/miguelbogota/b0faa877d7b3ed4bb4e41b66ef922e59d2717f7e/images/web.svg" alt="Personal website" />
+  </a>&nbsp;&nbsp;
+  <a href="https://github.com/miguelbogota" target="_blank">
+    <img height="26" src="https://raw.githubusercontent.com/miguelbogota/miguelbogota/b0faa877d7b3ed4bb4e41b66ef922e59d2717f7e/images/github.svg" alt="GitHub" />
+  </a>&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/miguelbogota" target="_blank">
+    <img height="26" src="https://raw.githubusercontent.com/miguelbogota/miguelbogota/b0faa877d7b3ed4bb4e41b66ef922e59d2717f7e/images/linkedin.svg" alt="LinkedIn" />
+  </a>&nbsp;&nbsp;
+  <a href="https://instagram.com/migue_bogota" target="_blank">
+    <img height="26" src="https://raw.githubusercontent.com/miguelbogota/miguelbogota/b0faa877d7b3ed4bb4e41b66ef922e59d2717f7e/images/instagram.svg" alt="Instagram" />
+  </a>&nbsp;&nbsp;
+</p>
+
+Feel free to explore the repositories or reach out if something resonates.

@@ -23,14 +23,15 @@
       "Progressive Delivery"
     ],
     "thumbnail": {
-      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-summary/thumbnail.jpg",
+      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/thumbnail.jpg",
       "alt": "Mercado Libre seller platform experience preview"
     },
     "artwork": {
-      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-summary/artwork.jpg",
+      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/artwork.jpg",
       "alt": "Mercado Libre seller platform experience artwork"
     },
     "links": [],
+    "contentLayout": "overview",
     "initiatives": [
       {
         "id": "reputation",
@@ -147,6 +148,7 @@
         "url": "https://miguelbogotadev-v03--miguelbogotadev.us-east4.hosted.app"
       }
     ],
+    "contentLayout": "standalone",
     "initiatives": []
   },
   {
@@ -194,6 +196,7 @@
         "url": "https://miguelbogota.github.io/miguelbogotadev-api"
       }
     ],
+    "contentLayout": "standalone",
     "initiatives": []
   },
   {
@@ -228,6 +231,7 @@
         "url": "https://github.com/miguelbogota/freshprint"
       }
     ],
+    "contentLayout": "standalone",
     "initiatives": []
   },
   {
@@ -270,6 +274,7 @@
         "url": "https://signal-polymarket-challenge.vercel.app"
       }
     ],
+    "contentLayout": "standalone",
     "initiatives": []
   },
   {
@@ -309,6 +314,7 @@
         "url": "https://github.com/miguelbogota/line53-platform"
       }
     ],
+    "contentLayout": "standalone",
     "initiatives": []
   },
   {
@@ -350,6 +356,7 @@
         "url": "https://brownie-n-friends.web.app"
       }
     ],
+    "contentLayout": "standalone",
     "initiatives": []
   },
   {
@@ -389,6 +396,7 @@
         "url": "https://girlfriend-as-a-service.web.app"
       }
     ],
+    "contentLayout": "standalone",
     "initiatives": []
   },
   {
@@ -431,6 +439,7 @@
         "url": "https://meow-clothing-studio-marketplace.vercel.app"
       }
     ],
+    "contentLayout": "standalone",
     "initiatives": []
   },
   {
@@ -476,6 +485,7 @@
         "url": "https://miguelbogotadev-v2.web.app"
       }
     ],
+    "contentLayout": "standalone",
     "initiatives": []
   },
   {
@@ -521,6 +531,7 @@
         "url": "https://github.com/miguelbogota/crypto-june"
       }
     ],
+    "contentLayout": "standalone",
     "initiatives": []
   },
   {
@@ -565,6 +576,7 @@
         "url": "https://miguelbogotadev-v01.web.app"
       }
     ],
+    "contentLayout": "standalone",
     "initiatives": []
   },
   {
@@ -611,6 +623,7 @@
         "url": "https://clothing-park.web.app"
       }
     ],
+    "contentLayout": "standalone",
     "initiatives": []
   },
   {
@@ -655,6 +668,7 @@
         "url": "https://nvc-moviesm.web.app"
       }
     ],
+    "contentLayout": "standalone",
     "initiatives": []
   },
   {
@@ -687,6 +701,7 @@
       "alt": "Rey Writer project artwork"
     },
     "links": [],
+    "contentLayout": "standalone",
     "initiatives": []
   },
   {
@@ -713,14 +728,15 @@
       "Cross-platform Development"
     ],
     "thumbnail": {
-      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-galtex/thumbnail.jpg",
+      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc/thumbnail.jpg",
       "alt": "Newton Vision Corporation enterprise software experience preview"
     },
     "artwork": {
-      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-galtex/artwork.jpg",
+      "src": "https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc/artwork.jpg",
       "alt": "Newton Vision Corporation enterprise software experience artwork"
     },
     "links": [],
+    "contentLayout": "overview",
     "initiatives": [
       {
         "id": "aosp-dealers",
@@ -799,7 +815,7 @@
     "isCurrent": false,
     "isArchived": false,
     "displayName": "On Watch Us",
-    "summary": "On Watch Us is a critical maritime navigation platform that enables pilots to guide vessels safely through complex port operations in Galveston, Texas. The platform streamlines communication between maritime professionals and port authorities, reducing coordination time and enhancing safety protocols.",
+    "summary": "Led full-stack delivery of a maritime coordination platform that helped pilots guide vessels through complex port operations in Galveston, connecting a cross-platform mobile experience to authoritative backend workflows.",
     "role": "Node.js & Flutter Senior Developer",
     "companyName": "On Watch Us",
     "industry": "Maritime & Logistics",
@@ -823,6 +839,7 @@
       "alt": "On Watch Us project artwork"
     },
     "links": [],
+    "contentLayout": "overview",
     "initiatives": []
   }
 ]

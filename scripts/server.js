@@ -12,11 +12,11 @@ import http from 'node:http';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import './build.js';
+import { rewritePublishedUrls } from './url-rewriter.js';
 
 const PORT = 4173;
 const HOST = '127.0.0.1';
 const LOCAL_API_URL = `http://${HOST}:${PORT}`;
-const PUBLISHED_API_URL = 'https://miguelbogota.github.io/miguelbogotadev-api';
 const repositoryDirectory = path.resolve(
   path.dirname(fileURLToPath(import.meta.url)),
   '..',
@@ -116,15 +116,15 @@ function handleRequest(request, response) {
     return;
   }
 
-  if (pathname === '/index.json') {
-    const index = fs.readFileSync(filePath, 'utf8').replaceAll(PUBLISHED_API_URL, LOCAL_API_URL);
+  if (pathname === '/index.json' || path.extname(filePath).toLowerCase() === '.md') {
+    const content = rewritePublishedUrls(fs.readFileSync(filePath, 'utf8'), LOCAL_API_URL);
 
     response.writeHead(200, {
       'Access-Control-Allow-Origin': '*',
       'Cache-Control': 'no-store',
-      'Content-Type': 'application/json; charset=utf-8',
+      'Content-Type': contentTypes.get(path.extname(filePath).toLowerCase()) ?? 'text/plain',
     });
-    response.end(request.method === 'HEAD' ? undefined : index);
+    response.end(request.method === 'HEAD' ? undefined : content);
     return;
   }
 

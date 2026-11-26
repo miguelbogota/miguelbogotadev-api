@@ -32,6 +32,6 @@ Starting as a quality analyst, I identified inefficiencies in the development pr
 
 I started as a quality analyst, implementing rigorous GitHub project management and code quality standards that elevated the entire team's output. My dedication earned a promotion to senior developer, where I led the team in architecting the AOSP platform with Angular. The frontend was built with scalability and user experience as primary concerns. I championed SEO optimization and web accessibility improvements on the landing page, resulting in better customer reviews and a 5% sales increase. Through consistent application of code quality tools like ESLint and Prettier, I ensured the codebase remained clean and maintainable. The project demonstrated how technical excellence and quality-first processes directly drive business outcomes.
 
-## Project images
+The public experience made those engineering standards visible: a faster, accessible entry point that communicated the product clearly and gave prospective customers a more dependable first interaction with AmeriCasa.
 
-![AOSP - Enterprise Business Transformation Platform](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-aosp/01.png)
+![AOSP - Enterprise Business Transformation Platform](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc/aosp-01.png)

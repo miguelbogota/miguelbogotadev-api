@@ -33,8 +33,10 @@ Dealers were operating with outdated systems that introduced friction into their
 
 I led the frontend development of AOSP Dealers as a complete greenfield project. By starting fresh, I had the opportunity to implement modern Angular patterns from day one, including sophisticated form management with Angular Reactive Forms for handling complex dealer workflows. The data-driven UI ensured information was presented contextually and intuitively. Through careful performance optimization, the platform delivered 10% efficiency gains for AmeriCasa dealers—measurable time savings in their daily operations. The codebase was built on solid foundations with TypeScript, ESLint, and Prettier enforcing quality throughout. The result is a platform that dealers actively prefer using, a testament to thoughtful engineering and user-focused development.
 
-## Project images
+The main operations view organized dealer work around the next actionable task rather than mirroring the structure of the underlying data. Typed form models and reusable field groups kept complex workflows consistent as requirements expanded.
 
-![AOSP Dealers - Dealer Operations Dashboard](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-aosp-dealers/01.png)
+![AOSP Dealers - Dealer Operations Dashboard](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc/aosp-dealers-01.png)
 
-![AOSP Dealers - Workflow Management Interface](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-aosp-dealers/02.png)
+The workflow interface made validation and progress visible in context, reducing the need for dealers to recover from errors after submitting long forms.
+
+![AOSP Dealers - Workflow Management Interface](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc/aosp-dealers-02.png)

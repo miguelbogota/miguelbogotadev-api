@@ -49,6 +49,6 @@ Managing portfolio data across multiple sites and applications creates inconsist
 
 I architected Miguel Bogota Dev API as a Next.js application combining the benefits of server-side rendering with powerful API capabilities. The API exposes clean, well-documented endpoints that deliver structured data about projects, work experience, and portfolio information. By establishing a single source of truth, any portfolio frontend—whether v1, v2, or future versions—can reliably consume the same data without duplication or synchronization issues. The codebase is maintained with TypeScript, ESLint, and Prettier ensuring production-grade quality. Deployed on Vercel for reliable, fast global distribution. This infrastructure project demonstrates architectural thinking and the importance of building scalable backend systems that enable frontend flexibility.
 
-## Project images
+The repository acts as a publishing pipeline rather than a traditional runtime backend: authored content is transformed during the build, then deployed as static JSON and media. That keeps the public contract fast and inexpensive while preserving a single editable source of truth.
 
 ![Miguel Bogota Dev API - Data Infrastructure](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-api/01.png)

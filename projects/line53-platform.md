@@ -42,3 +42,5 @@ An alternative-fashion marketplace needs clear boundaries for its catalog, order
 ### Building a modular service foundation with shared authentication and tooling.
 
 I organized the platform as a Turborepo monorepo with reusable authentication and configuration packages. The product service uses Express and Prisma with PostgreSQL, while the order service uses Fastify and MongoDB. Shared Better Auth integration and role permissions provide a common access-control foundation across the services.
+
+Those technology choices follow the domains rather than forcing every service into the same shape. Relational product data benefits from Prisma and PostgreSQL, while the order boundary can evolve its document model independently. Shared packages carry authentication and engineering conventions—not business logic—so each service remains deployable and understandable on its own.

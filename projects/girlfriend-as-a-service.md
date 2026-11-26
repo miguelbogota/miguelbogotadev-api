@@ -40,3 +40,5 @@ The experience needs to adapt to the recipient and language without creating a s
 ### Using URL-based personalization in a lightweight React application.
 
 I built a React and Vite app that reads the recipient name, WhatsApp number, and language from query parameters. It supports English, Spanish, Italian, and French with an English fallback, includes GIF reactions for the No interaction, and is configured for Firebase Hosting.
+
+The entire experience is encoded as shareable state: one static deployment can produce many personalized invitations without storing recipient data or adding an administration screen. A small translation map and deterministic parameter fallback keep that flexibility understandable, private, and inexpensive to host.

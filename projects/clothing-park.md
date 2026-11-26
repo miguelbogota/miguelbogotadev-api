@@ -48,10 +48,14 @@ Learning React fundamentals was just the beginning. The real challenge emerged w
 
 I created Clothing Park as a deliberate learning exercise. By implementing Redux for centralized state management and Redux Sagas for complex async workflows, I gained hands-on experience with industry-standard patterns. The full-stack development—React frontend, Node.js backend, PostgreSQL database, and Stripe integration—forced me to understand not just individual tools, but how they work together. Enforcing TypeScript, ESLint, and Prettier from the start ensured I built professional coding habits early. The result was a production-ready application that transformed theoretical knowledge into practical expertise.
 
-## Project images
+The storefront established the first architectural boundary: product discovery remained a responsive React concern, while Redux owned the durable shopping state shared across routes.
 
 ![Clothing Park - Home Page](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/clothing-park/01.png)
 
+The catalog extended that model with filtering and selection flows without coupling presentation components to the asynchronous work behind them.
+
 ![Clothing Park - Shop Page](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/clothing-park/02.png)
+
+Checkout completed the vertical slice. Redux Sagas coordinated the payment workflow, the Node.js service protected the Stripe boundary, and PostgreSQL provided a reliable system of record beyond browser state.
 
 ![Clothing Park - Checkout Page](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/clothing-park/03.png)

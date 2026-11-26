@@ -36,6 +36,7 @@ export function readProject(filePath, projectsDirectory = path.dirname(filePath)
  *   filename: string,
  *   metadata: unknown,
  *   content: string,
+ *   contentLayout: 'standalone' | 'overview',
  *   initiatives: Array<{ filename: string, metadata: unknown, content: string }>
  * }>} Parsed project and experience sources.
  * @throws {Error} When the directory is missing, empty, or a file cannot be read.
@@ -54,7 +55,11 @@ export function readProjects(directory) {
     const entryPath = path.join(directory, entry.name);
 
     if (entry.isFile() && entry.name.endsWith('.md')) {
-      projects.push({ ...readProject(entryPath, directory), initiatives: [] });
+      projects.push({
+        ...readProject(entryPath, directory),
+        contentLayout: 'standalone',
+        initiatives: [],
+      });
       continue;
     }
 
@@ -75,7 +80,11 @@ export function readProjects(directory) {
       readProject(path.join(entryPath, filename), directory),
     );
 
-    projects.push({ ...readProject(overviewPath, directory), initiatives });
+    projects.push({
+      ...readProject(overviewPath, directory),
+      contentLayout: 'overview',
+      initiatives,
+    });
   }
 
   if (projects.length === 0) {

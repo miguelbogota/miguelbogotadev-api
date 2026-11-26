@@ -42,3 +42,5 @@ The game needs to present varied prompts without a complicated setup or interrup
 ### Creating a card-driven React experience with persistent game progress.
 
 I built a React and TypeScript interface around reusable cards and swipe interactions, with separate prompt collections for challenges, games, rules, and secret missions. Local storage saves the player count and current player so a session can resume, while colocated Vitest and Testing Library tests cover interface behavior.
+
+The architecture stays intentionally local-first. Prompt collections are static domain data, the game controller owns turn progression, and persistence is a small adapter around browser storage. That separation keeps the playful interface easy to extend without turning a party game into an unnecessary backend project.

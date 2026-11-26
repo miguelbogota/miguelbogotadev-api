@@ -49,10 +49,14 @@ Building a cryptocurrency price tracker required solving multiple technical chal
 
 I built Crypto June as a complete learning project in mobile development, leveraging React Native and Expo to maximize code reuse while delivering native performance on both iOS and Android. The app integrates with the CoinGecko API for real-time cryptocurrency data, using SWR for intelligent caching and efficient data fetching. Redux and Redux Toolkit manage complex application state around user portfolios and price alerts. The UI layer uses RNUILib for a polished, native-feeling experience with smooth animations. By enforcing code quality with TypeScript, ESLint, and Prettier throughout development, I ensured the codebase remained professional and maintainable. The result demonstrates the feasibility of building production-quality fintech applications with React Native.
 
-## Project images
+The dashboard turns CoinGecko responses into a mobile-first market overview. SWR owns remote-data freshness and request deduplication, keeping API state separate from the portfolio state managed by Redux Toolkit.
 
 ![Crypto June - Cryptocurrency Price Dashboard](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/crypto-june/01.png)
 
+Price movement needed to feel live without forcing the entire screen through unnecessary render cycles. Focused subscriptions and cached requests keep updates localized to the data that changed.
+
 ![Crypto June - Real-time Price Updates Animation](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/crypto-june/02.gif)
+
+The portfolio view brings those layers together: normalized holdings remain predictable locally while current valuations come from the remote market cache.
 
 ![Crypto June - Portfolio Management Screen](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/crypto-june/03.png)

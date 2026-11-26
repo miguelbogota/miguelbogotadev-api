@@ -33,6 +33,4 @@ The original order management system had become a bottleneck for operations. It 
 
 I led the Galtex modernization initiative, architecting a new solution built with TypeScript, React for web, and React Native for mobile—enabling employees to access order management from any device. I implemented Redux and Redux Sagas for predictable state management and complex async workflows. The team enforced strict code quality standards with ESLint and Prettier from day one. Through careful optimization and performance profiling, we achieved a 33% performance improvement while simultaneously implementing comprehensive accessibility features. The security-first approach included encrypted communications, role-based access controls, and audit logging. The result transformed Galtex from a legacy system into a modern, performant platform that enabled employees to work more efficiently while maintaining enterprise-grade security and accessibility standards.
 
-## Project images
-
-![Galtex - Enterprise Order Management Platform](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-galtex/artwork.jpg)
+Web and mobile shared the order-management language without forcing the interfaces to be identical. Typed domain models and predictable Redux transitions aligned business behavior, while each client could adapt navigation and interaction to its device. Sagas isolated long-running service workflows from view components, making failures and retries explicit in a system used throughout daily operations.

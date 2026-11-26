@@ -46,6 +46,6 @@ Building a personal portfolio meant more than displaying projects—it needed to
 
 I built the first version of my portfolio with Angular as the frontend framework, leveraging its powerful animation system to craft smooth, purposeful transitions that enhance rather than distract. Firebase provided backend infrastructure for content management and hosting. Using Angular's built-in state management capabilities, I ensured the application remained responsive and performant. The design philosophy was ruthless minimalism—every visual element was intentional, every interaction meaningful. The result is a portfolio that showcases not just the work itself, but the attention to detail and technical craftsmanship behind its construction. This v1 served as a learning foundation for building professional portfolio presence online.
 
-## Project images
+The final interface used typography, whitespace, and controlled motion as the visual system. That restraint made the portfolio itself evidence of frontend judgment rather than a decorative wrapper around project links.
 
 ![Miguel Bogota Dev V1 - Minimalist Portfolio](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v01/01.png)

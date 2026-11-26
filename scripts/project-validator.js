@@ -25,6 +25,7 @@ function getIssueField(issue) {
  *   filename: string,
  *   metadata: unknown,
  *   content: string,
+ *   contentLayout: 'standalone' | 'overview',
  *   initiatives: Array<{ filename: string, metadata: unknown, content: string }>
  * }>} projects - Project sources returned by readProjects.
  * @returns {Array<{
@@ -94,7 +95,11 @@ export function validateProjects(projects) {
 
     validatedProjects.push({
       ...project,
-      metadata: { ...result.data, initiatives },
+      metadata: {
+        ...result.data,
+        contentLayout: project.contentLayout,
+        initiatives,
+      },
     });
   }
 

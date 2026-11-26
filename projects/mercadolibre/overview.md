@@ -21,10 +21,10 @@ tags:
   - 'Cross-Team Collaboration'
   - 'Progressive Delivery'
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-summary/thumbnail.jpg'
+  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/thumbnail.jpg'
   alt: 'Mercado Libre seller platform experience preview'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre-summary/artwork.jpg'
+  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/artwork.jpg'
   alt: 'Mercado Libre seller platform experience artwork'
 links: []
 ---

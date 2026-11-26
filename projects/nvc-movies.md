@@ -46,6 +46,4 @@ Creating a movie application meant interfacing with external APIs, handling larg
 
 NVC Movies was architected with Angular to leverage its powerful data binding and component architecture for creating responsive interfaces. I integrated movie database APIs to populate rich film information—titles, descriptions, ratings, and imagery. The application features a custom ranking system that allows users to create personalized movie lists, with all data persisting through Firebase. Code quality was maintained throughout with ESLint and Prettier enforcing consistent standards. The result is a polished application that demonstrates end-to-end full-stack development capabilities, from API integration to user interface design.
 
-## Project images
-
-![NVC Movies - Movie Discovery Platform](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-movies/artwork.jpg)
+The application separates the external movie catalog from user-owned rankings. Angular services normalize provider responses for browsing and search, while Firebase stores the smaller, durable set of decisions a user makes. That boundary avoids copying an entire public catalog into application storage and keeps personalized state independent from upstream refreshes.

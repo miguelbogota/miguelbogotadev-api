@@ -21,10 +21,10 @@ tags:
   - 'Enterprise Software'
   - 'Cross-platform Development'
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-galtex/thumbnail.jpg'
+  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc/thumbnail.jpg'
   alt: 'Newton Vision Corporation enterprise software experience preview'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-galtex/artwork.jpg'
+  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc/artwork.jpg'
   alt: 'Newton Vision Corporation enterprise software experience artwork'
 links: []
 ---
