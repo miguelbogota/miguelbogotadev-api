@@ -4,6 +4,7 @@ startedAt: '2026-05-25'
 endedAt: '2026-06-12'
 isCurrent: false
 isArchived: false
+type: 'personal'
 displayName: 'Girlfriend as a Service'
 summary: 'A playful date-invitation app with personalized links, multilingual copy, GIF reactions, and a configurable WhatsApp contact.'
 role: 'Frontend Developer'
@@ -15,10 +16,10 @@ tags:
   - 'Vite'
   - 'Firebase Hosting'
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/girlfriend-as-a-service/thumbnail.jpg'
+  src: 'assets/project-images/girlfriend-as-a-service/thumbnail.jpg'
   alt: 'Girlfriend as a Service project thumbnail'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/girlfriend-as-a-service/artwork.jpg'
+  src: 'assets/project-images/girlfriend-as-a-service/artwork.jpg'
   alt: 'Girlfriend as a Service project artwork'
 links:
   - label: 'GitHub repository'

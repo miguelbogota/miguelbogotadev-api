@@ -4,6 +4,7 @@ startedAt: '2020-09-12'
 endedAt: '2020-09-29'
 isCurrent: false
 isArchived: true
+type: 'personal'
 displayName: 'NVC Movies'
 summary: 'NVC Movies is a comprehensive movie discovery and curation platform that aggregates detailed film information and enables users to discover, explore, and rank movies based on personalized preferences. The platform combines rich data visualization with an intuitive rating system.'
 role: 'Full Stack Developer'
@@ -20,10 +21,10 @@ tags:
   - 'Babel'
   - 'Web Performance'
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-movies/thumbnail.jpg'
+  src: 'assets/project-images/nvc-movies/thumbnail.jpg'
   alt: 'NVC Movies project thumbnail'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc-movies/artwork.jpg'
+  src: 'assets/project-images/nvc-movies/artwork.jpg'
   alt: 'NVC Movies project artwork'
 links:
   - label: 'GitHub repository'

@@ -4,6 +4,7 @@ startedAt: '2026-08-18'
 endedAt: '2026-11-01'
 isCurrent: false
 isArchived: false
+type: 'personal'
 displayName: 'LINE53 Platform'
 summary: 'A backend platform for an alternative-fashion marketplace, organized into product, order, and payment service modules with shared authentication.'
 role: 'Backend Developer'
@@ -20,10 +21,10 @@ tags:
   - 'Better Auth'
   - 'Turborepo'
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/line53-platform/thumbnail.jpg'
+  src: 'assets/project-images/line53-platform/thumbnail.jpg'
   alt: 'LINE53 Platform project thumbnail'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/line53-platform/artwork.jpg'
+  src: 'assets/project-images/line53-platform/artwork.jpg'
   alt: 'LINE53 Platform project artwork'
 links:
   - label: 'GitHub repository'

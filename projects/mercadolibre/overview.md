@@ -4,6 +4,7 @@ startedAt: '2022-08-16'
 endedAt: null
 isCurrent: true
 isArchived: false
+type: 'professional'
 displayName: 'Mercado Libre'
 summary: 'Building seller-facing platforms at Latin American scale, from unified sales and reputation systems to a personalized, server-driven command center. My work combines product ownership, cross-team architecture, progressive delivery, and production reliability across business-critical experiences.'
 role: 'Senior Software Engineer'
@@ -21,10 +22,10 @@ tags:
   - 'Cross-Team Collaboration'
   - 'Progressive Delivery'
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/thumbnail.jpg'
+  src: 'assets/project-images/mercadolibre/thumbnail.jpg'
   alt: 'Mercado Libre seller platform experience preview'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/artwork.jpg'
+  src: 'assets/project-images/mercadolibre/artwork.jpg'
   alt: 'Mercado Libre seller platform experience artwork'
 links: []
 ---

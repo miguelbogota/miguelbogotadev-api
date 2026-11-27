@@ -1,5 +1,9 @@
+/** Date in format yyyy-mm-dd. */
+export type ProjectDate =
+  `${number}${number}${number}${number}-${number}${number}-${number}${number}`;
+
 /** Image asset used by a portfolio project. */
-type ProjectMedia = {
+export type ProjectMedia = {
   /** Image file path or URL. */
   src: string;
   /** Accessible text describing the image. */
@@ -7,7 +11,7 @@ type ProjectMedia = {
 };
 
 /** External resource associated with a project or initiative. */
-type ProjectLink = {
+export type ProjectLink = {
   /** Display text and accessible name for the link. */
   label: string;
   /** Boxicons class names for the external resource. */
@@ -17,13 +21,15 @@ type ProjectLink = {
 };
 
 /** A focused body of work completed within a larger experience. */
-type ProjectInitiative = {
+export type ProjectInitiative = {
   /** Identifier matching the initiative Markdown filename. */
   id: string;
   /** User-facing initiative title. */
   displayName: string;
   /** Short preview shown before expanding the initiative. */
   summary: string;
+  /** Detailed project description in Markdown format. */
+  content: string;
   /** Position held while contributing to the initiative. */
   role: string;
   /** Initiative industry or product domain. */
@@ -38,25 +44,25 @@ type ProjectInitiative = {
  * Represents a portfolio project with comprehensive details about
  * its scope, implementation, and resources.
  */
-type Project = {
+export type Project = {
   /** Unique identifier for the project. */
   id: string;
   /** Project start date in format yyyy-mm-dd. */
-  startedAt: `${number}${number}${number}${number}-${number}${number}-${number}${number}`;
+  startedAt: ProjectDate;
   /** Project end date in format yyyy-mm-dd. */
-  endedAt:
-    | `${number}${number}${number}${number}-${number}${number}-${number}${number}`
-    | null;
+  endedAt: ProjectDate | null;
   /** Indicates if I'm currently working at that place. */
   isCurrent: boolean;
   /** Indicates if the project is archived. */
   isArchived: boolean;
-  /** Published Markdown layout derived from the project source structure. */
-  contentLayout: 'standalone' | 'overview';
+  /** Project type, e.g., personal, professional, or open-source. */
+  type: 'personal' | 'professional' | 'open-source';
   /** Project title. */
   displayName: string;
   /** Brief overview of what the project does. */
   summary: string;
+  /** Detailed project description in Markdown format. */
+  content: string;
   /** User's role or position in the project. */
   role: string;
   /** Organization or company associated with the project. */
@@ -74,6 +80,3 @@ type Project = {
   /** Initiative previews loaded from the project's folder. */
   initiatives: ProjectInitiative[];
 };
-
-/** Metadata emitted for each project in index.json. */
-declare type ProjectMetadata = Project;

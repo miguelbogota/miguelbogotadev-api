@@ -33,10 +33,10 @@ That decision preserved independent evolution. A payment rule could change insid
 
 The resulting page presents marketplace orders and their payment context as one journey, even though the underlying domains remain independently owned.
 
-![Mercado Libre Sales - Unified Seller Dashboard](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/sales-01.png)
+![Mercado Libre Sales - Unified Seller Dashboard](assets/project-images/mercadolibre/sales-01.png)
 
 The interaction below captures the essential outcome: sellers can move through a single sales workflow without needing to understand which platform supplied each piece of information.
 
-![Mercado Libre Sales - Unified Seller Experience](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/sales-02.gif)
+![Mercado Libre Sales - Unified Seller Experience](assets/project-images/mercadolibre/sales-02.gif)
 
 The project was a useful reminder that a high-impact integration does not need to become a new platform. Sometimes the strongest architecture is the one that respects existing ownership, adds one explicit seam, and removes complexity from the user instead of moving it into another engineering layer.

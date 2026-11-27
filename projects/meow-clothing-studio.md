@@ -4,6 +4,7 @@ startedAt: '2026-04-23'
 endedAt: '2026-05-23'
 isCurrent: false
 isArchived: false
+type: 'personal'
 displayName: 'Meow Clothing Studio'
 summary: 'A clothing storefront that separates product discovery and checkout into independent Next.js applications with shared UI and cart functionality.'
 role: 'Frontend Developer'
@@ -18,10 +19,10 @@ tags:
   - 'Vercel Microfrontends'
   - 'Vitest'
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/meow-clothing-studio/thumbnail.jpg'
+  src: 'assets/project-images/meow-clothing-studio/thumbnail.jpg'
   alt: 'Meow Clothing Studio project thumbnail'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/meow-clothing-studio/artwork.jpg'
+  src: 'assets/project-images/meow-clothing-studio/artwork.jpg'
   alt: 'Meow Clothing Studio project artwork'
 links:
   - label: 'GitHub repository'

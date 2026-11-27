@@ -4,6 +4,7 @@ startedAt: '2020-07-11'
 endedAt: '2020-09-11'
 isCurrent: false
 isArchived: true
+type: 'personal'
 displayName: 'Rey Writer'
 summary: 'Rey Writer is a sophisticated personal blogging platform designed to showcase compelling narratives and literary content with an emphasis on visual elegance and readability. The platform combines a responsive frontend experience with robust backend infrastructure to deliver stories in a minimalist, distraction-free environment.'
 role: 'Full Stack Developer'
@@ -19,10 +20,10 @@ tags:
   - 'Babel'
   - 'Web Performance'
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/rey-writer/thumbnail.jpg'
+  src: 'assets/project-images/rey-writer/thumbnail.jpg'
   alt: 'Rey Writer project thumbnail'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/rey-writer/artwork.jpg'
+  src: 'assets/project-images/rey-writer/artwork.jpg'
   alt: 'Rey Writer project artwork'
 links: []
 ---

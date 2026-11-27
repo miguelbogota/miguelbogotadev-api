@@ -56,7 +56,7 @@ The model introduced an important tradeoff. Distributed ownership required clear
 
 The frontend was particularly challenging because the experience was entirely card-based. Sellers could rearrange cards, create custom views, and filter information according to how they managed their business. The interface needed to remain predictable while supporting layouts that could differ significantly from one seller to another.
 
-![Mercado Libre Summary - Personalized Seller Dashboard](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/summary-01.png)
+![Mercado Libre Summary - Personalized Seller Dashboard](assets/project-images/mercadolibre/summary-01.png)
 
 We persisted those preferences through a backend service so a seller's organization followed them across devices. Implementing that behavior required careful state management, reusable React components, and coordination between the rendering layer, preference storage, and the services providing each card.
 
@@ -64,7 +64,7 @@ The brick architecture also gave us a path toward more intelligent experiences. 
 
 The following interaction shows that architecture from the seller's perspective: cards remain coherent while their order and composition adapt to the current business context.
 
-![Mercado Libre Summary - Server-Driven Card Architecture](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/summary-02.gif)
+![Mercado Libre Summary - Server-Driven Card Architecture](assets/project-images/mercadolibre/summary-02.gif)
 
 ### Testing and rollout
 

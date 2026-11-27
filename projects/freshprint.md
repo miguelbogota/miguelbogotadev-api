@@ -4,6 +4,7 @@ startedAt: '2026-09-15'
 endedAt: '2026-09-25'
 isCurrent: false
 isArchived: false
+type: 'personal'
 displayName: 'Freshprint'
 summary: 'A template-update review demo that identifies outdated working files and presents readable change summaries with Apply or Decline decisions.'
 role: 'Java / Angular Developer'
@@ -15,10 +16,10 @@ tags:
   - 'TypeScript'
   - 'Maven'
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/freshprint/thumbnail.jpg'
+  src: 'assets/project-images/freshprint/thumbnail.jpg'
   alt: 'Freshprint project thumbnail'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/freshprint/artwork.jpg'
+  src: 'assets/project-images/freshprint/artwork.jpg'
   alt: 'Freshprint project artwork'
 links:
   - label: 'GitHub repository'

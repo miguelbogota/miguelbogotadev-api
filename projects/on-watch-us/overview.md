@@ -4,6 +4,7 @@ startedAt: '2017-02-15'
 endedAt: '2020-05-20'
 isCurrent: false
 isArchived: false
+type: 'professional'
 displayName: 'On Watch Us'
 summary: 'Led full-stack delivery of a maritime coordination platform that helped pilots guide vessels through complex port operations in Galveston, connecting a cross-platform mobile experience to authoritative backend workflows.'
 role: 'Node.js & Flutter Senior Developer'
@@ -20,10 +21,10 @@ tags:
   - 'Real-time Communication'
   - 'Safety Critical Systems'
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/on-watch-us/thumbnail.jpg'
+  src: 'assets/project-images/on-watch-us/thumbnail.jpg'
   alt: 'On Watch Us project thumbnail'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/on-watch-us/artwork.jpg'
+  src: 'assets/project-images/on-watch-us/artwork.jpg'
   alt: 'On Watch Us project artwork'
 links: []
 ---

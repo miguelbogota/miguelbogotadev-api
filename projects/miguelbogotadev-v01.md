@@ -4,6 +4,7 @@ startedAt: '2021-01-11'
 endedAt: '2023-06-14'
 isCurrent: false
 isArchived: true
+type: 'personal'
 displayName: 'Miguel Bogota Dev V1'
 summary: 'Miguel Bogota Dev V1 is the first iteration of a personal portfolio website designed to showcase professional work and projects. Built with Angular and Firebase, the platform emphasizes minimalist design principles and smooth visual interactions to create an engaging user experience.'
 role: 'Full Stack Developer'
@@ -20,10 +21,10 @@ tags:
   - 'Web Development'
   - 'Portfolio Website'
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v01/thumbnail.jpg'
+  src: 'assets/project-images/miguelbogotadev-v01/thumbnail.jpg'
   alt: 'Miguel Bogota Dev V1 project thumbnail'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v01/artwork.jpg'
+  src: 'assets/project-images/miguelbogotadev-v01/artwork.jpg'
   alt: 'Miguel Bogota Dev V1 project artwork'
 links:
   - label: 'GitHub repository'
@@ -44,7 +45,7 @@ Transitions explained where content entered, what changed, and what the visitor 
 
 Firebase provided hosting and the original content infrastructure, allowing the project to stay focused on presentation rather than server operations.
 
-![Miguel Bogota Dev V1 - Minimalist Portfolio](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v01/01.png)
+![Miguel Bogota Dev V1 - Minimalist Portfolio](assets/project-images/miguelbogotadev-v01/01.png)
 
 ## What this version established
 

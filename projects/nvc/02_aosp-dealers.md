@@ -27,13 +27,13 @@ AOSP Dealers replaced outdated operational workflows with a greenfield Angular a
 
 I organized the experience around what a dealer needed to do next. Angular Reactive Forms modeled long, conditional workflows as typed groups with explicit validation and progress. Reusable field sections kept repeated business rules consistent without turning every screen into one universal form component.
 
-![AOSP Dealers - Dealer Operations Dashboard](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc/aosp-dealers-01.png)
+![AOSP Dealers - Dealer Operations Dashboard](assets/project-images/nvc/aosp-dealers-01.png)
 
 ## Validation where the decision happens
 
 The workflow interface made requirements, progress, and errors visible in context. Dealers could correct information while they still understood the step instead of recovering from a large failed submission at the end.
 
-![AOSP Dealers - Workflow Management Interface](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc/aosp-dealers-02.png)
+![AOSP Dealers - Workflow Management Interface](assets/project-images/nvc/aosp-dealers-02.png)
 
 ## Performance as operational time
 

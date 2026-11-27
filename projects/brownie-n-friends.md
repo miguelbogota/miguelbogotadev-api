@@ -4,6 +4,7 @@ startedAt: '2026-07-08'
 endedAt: '2026-07-30'
 isCurrent: false
 isArchived: false
+type: 'personal'
 displayName: "Brownie N' Friends"
 summary: 'A browser party game with swipeable cards, challenges, mini-games, rules, and secret missions for groups of friends.'
 role: 'Frontend Developer'
@@ -17,11 +18,11 @@ tags:
   - 'Vitest'
   - 'Testing Library'
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/brownie-n-friends/thumbnail.jpg'
-  alt: 'Brownie N'' Friends project thumbnail'
+  src: 'assets/project-images/brownie-n-friends/thumbnail.jpg'
+  alt: "Brownie N' Friends project thumbnail"
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/brownie-n-friends/artwork.jpg'
-  alt: 'Brownie N'' Friends project artwork'
+  src: 'assets/project-images/brownie-n-friends/artwork.jpg'
+  alt: "Brownie N' Friends project artwork"
 links:
   - label: 'GitHub repository'
     icon: 'bxl bx-github'

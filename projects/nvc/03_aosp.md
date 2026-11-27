@@ -30,6 +30,6 @@ That work expanded into technical leadership. I helped guide the Angular archite
 
 The public experience made the team's standards visible. Semantic structure, accessible interaction, discoverable content, and faster delivery improved the first contact prospective customers had with AmeriCasa.
 
-![AOSP - Enterprise Business Transformation Platform](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/nvc/aosp-01.png)
+![AOSP - Enterprise Business Transformation Platform](assets/project-images/nvc/aosp-01.png)
 
 The accessibility and SEO improvements contributed to stronger customer reviews and a 5% sales increase. The important lesson was organizational as much as technical: standards create business value when they change the work engineers do every day, not when they live in a checklist nobody owns.
