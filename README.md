@@ -77,6 +77,8 @@ Use existing projects as a reference when creating new ones. The schemas in `typ
 - Current projects appear first, followed by the most recent projects.
 - Initiative filenames follow the `01_initiative-name.md` format, where the numeric prefix defines their order.
 - The `content` and `initiatives` properties are generated automatically.
+- `metadata.assistantContext` is a concise, factual retrieval summary covering the problem, Miguel's ownership, architecture, and strongest outcomes.
+- Tags should be broad enough for discovery but remain supported by the project source; name cloud providers only when the project identifies them.
 
 ## Images
 

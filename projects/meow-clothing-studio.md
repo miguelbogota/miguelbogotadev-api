@@ -18,6 +18,20 @@ tags:
   - 'Turborepo'
   - 'Vercel Microfrontends'
   - 'Vitest'
+  - 'Vercel'
+  - 'Microfrontends'
+  - 'Monorepo'
+  - 'Shared UI Library'
+  - 'Shared Packages'
+  - 'Local Storage'
+  - 'Browser Events'
+  - 'Cross-Application State'
+  - 'Shopping Cart'
+  - 'E-commerce'
+  - 'Independent Deployments'
+metadata:
+  assistantContext: >-
+    Meow Clothing Studio is an e-commerce microfrontend experiment Miguel built as independent Next.js marketplace and checkout applications. A shared cart package defines item identity, quantity, persistence, and change events without owning pages or navigation. Local storage preserves the cart across application boundaries, storage events synchronize browser tabs, and custom events update the active document immediately. A shared UI package prevents visual drift while each application retains route and deployment ownership. Turborepo coordinates the workspace, Vitest protects shared behavior, and Vercel hosts the independently deployable applications.
 thumbnail:
   src: 'assets/project-images/meow-clothing-studio/thumbnail.jpg'
   alt: 'Meow Clothing Studio project thumbnail'

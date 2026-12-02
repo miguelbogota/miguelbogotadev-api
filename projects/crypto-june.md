@@ -26,6 +26,19 @@ tags:
   - 'Prettier'
   - 'Babel'
   - 'Cross-platform Development'
+  - 'iOS'
+  - 'Android'
+  - 'Remote State Management'
+  - 'Client State Management'
+  - 'Request Caching'
+  - 'API Integration'
+  - 'Portfolio Tracking'
+  - 'Fintech'
+  - 'Mobile UI'
+  - 'Performance Optimization'
+metadata:
+  assistantContext: >-
+    Crypto June is a cross-platform cryptocurrency tracker Miguel built with React Native, Expo, and TypeScript for iOS and Android. CoinGecko provides live market data, SWR handles remote-data caching, freshness, and request deduplication, and Redux Toolkit owns the user's portfolio and application decisions. Miguel deliberately separated frequently changing market responses from durable client state so price updates would not rewrite holdings or trigger unnecessary screen updates. The portfolio view combines locally managed positions with current valuations while remaining useful during temporary provider failures. RNUILib supplies mobile UI primitives within the shared codebase.
 thumbnail:
   src: 'assets/project-images/crypto-june/thumbnail.jpg'
   alt: 'Crypto June project thumbnail'

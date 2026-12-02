@@ -20,6 +20,23 @@ tags:
   - 'Prettier'
   - 'Babel'
   - 'Web Performance'
+  - 'Firebase'
+  - 'Firebase Hosting'
+  - 'Google Cloud Platform (GCP)'
+  - 'Cloud Database'
+  - 'Firebase Database'
+  - 'NoSQL Database'
+  - 'Third-Party API'
+  - 'API Integration'
+  - 'Data Normalization'
+  - 'Search and Filtering'
+  - 'Personalized Rankings'
+  - 'State Persistence'
+  - 'Separation of Concerns'
+  - 'Entertainment Platform'
+metadata:
+  assistantContext: >-
+    NVC Movies is an Angular and TypeScript movie-discovery application Miguel built around a clear data-ownership boundary. External catalog data supplies movie details, artwork, and public ratings; Angular services normalize those provider responses for browsing, search, and filtering. Firebase persists only the smaller product-owned layer: movies selected by the user and their personal ranking order. This separation allows catalog data to refresh without losing user decisions or coupling components to a third-party response shape. Firebase Hosting delivers the application, while loading, empty, ranking, and persistence states make it a complete early full-stack exercise.
 thumbnail:
   src: 'assets/project-images/nvc-movies/thumbnail.jpg'
   alt: 'NVC Movies project thumbnail'

@@ -18,6 +18,20 @@ tags:
   - 'Prettier'
   - 'Babel'
   - 'Greenfield Development'
+  - 'Typed Forms'
+  - 'Conditional Forms'
+  - 'Form Validation'
+  - 'Reusable Components'
+  - 'Enterprise Applications'
+  - 'Operations Software'
+  - 'User Experience'
+  - 'Frontend Architecture'
+  - 'Code Quality'
+  - 'Accessibility'
+  - 'Microsoft Azure'
+  - 'Cloud Computing'
+  - 'Microsoft SQL Server'
+  - 'Relational Database'
 links: []
 ---
 

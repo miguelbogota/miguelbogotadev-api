@@ -14,6 +14,21 @@ tags:
   - 'Simple Architecture'
   - 'Cross-Team Collaboration'
   - 'Product Transformation'
+  - 'Mercado Pago'
+  - 'Marketplace Orders'
+  - 'Payment Data'
+  - 'Domain Ownership'
+  - 'API Contracts'
+  - 'Frontend Architecture'
+  - 'System Integration'
+  - 'Distributed Teams'
+  - 'Maintainability'
+  - 'E-commerce'
+  - 'Fintech'
+  - 'Seller Platforms'
+  - 'Amazon Web Services (AWS)'
+  - 'Google Cloud Platform (GCP)'
+  - 'PostgreSQL'
 links: []
 ---
 

@@ -17,6 +17,21 @@ tags:
   - 'Prettier'
   - 'Babel'
   - 'Team Leadership'
+  - 'Angular Architecture'
+  - 'Enterprise Applications'
+  - 'CI/CD'
+  - 'Automated Testing'
+  - 'Code Review'
+  - 'Engineering Standards'
+  - 'Semantic HTML'
+  - 'Technical SEO'
+  - 'Delivery Workflows'
+  - 'Business Transformation'
+  - 'Technical Leadership'
+  - 'Microsoft Azure'
+  - 'Cloud Computing'
+  - 'Microsoft SQL Server'
+  - 'Relational Database'
 links: []
 ---
 

@@ -18,6 +18,23 @@ tags:
   - 'Prettier'
   - 'Babel'
   - 'Team Leadership'
+  - 'Order Management'
+  - 'Enterprise Applications'
+  - 'Legacy Modernization'
+  - 'Web and Mobile'
+  - 'iOS'
+  - 'Android'
+  - 'Role-Based Access Control'
+  - 'Audit Trails'
+  - 'Encrypted Communication'
+  - 'Async Workflows'
+  - 'Error Handling'
+  - 'Technical Leadership'
+  - 'Quality Engineering'
+  - 'Microsoft Azure'
+  - 'Cloud Computing'
+  - 'Microsoft SQL Server'
+  - 'Relational Database'
 links: []
 ---
 

@@ -22,6 +22,20 @@ tags:
   - 'Prettier'
   - 'Babel'
   - 'Sass'
+  - 'Firebase Hosting'
+  - 'Google Cloud Platform (GCP)'
+  - 'Full-Stack Development'
+  - 'E-commerce Architecture'
+  - 'Payment Integration'
+  - 'Shopping Cart'
+  - 'Asynchronous Workflows'
+  - 'Relational Database'
+  - 'REST API'
+  - 'State Management'
+  - 'Code Quality'
+metadata:
+  assistantContext: >-
+    Clothing Park is a full-stack e-commerce project Miguel built to connect React storefront behavior with real backend and payment boundaries. React and Redux manage catalog, navigation, and durable shopping-cart state, while Redux Sagas coordinate asynchronous requests and checkout workflows. A Node.js service protects Stripe secrets and payment operations, and PostgreSQL stores durable order data. The project taught Miguel how frontend state, network side effects, relational persistence, and external payment providers interact across one complete order flow. TypeScript, Sass, ESLint, Prettier, and Firebase Hosting support the development and delivery workflow.
 thumbnail:
   src: 'assets/project-images/clothing-park/thumbnail.jpg'
   alt: 'Clothing Park project thumbnail'

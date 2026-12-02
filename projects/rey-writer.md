@@ -19,6 +19,23 @@ tags:
   - 'Prettier'
   - 'Babel'
   - 'Web Performance'
+  - 'Firebase Hosting'
+  - 'Google Cloud Platform (GCP)'
+  - 'Cloud Database'
+  - 'Firebase Database'
+  - 'NoSQL Database'
+  - 'Content Management'
+  - 'Publishing Platform'
+  - 'Document Persistence'
+  - 'Autosave'
+  - 'Real-Time Synchronization'
+  - 'Editor Architecture'
+  - 'Reader Experience'
+  - 'Typography'
+  - 'Separation of Concerns'
+metadata:
+  assistantContext: >-
+    Rey Writer is an Angular, TypeScript, and Firebase publishing platform Miguel designed around separate authoring and reading experiences. The editor owns document state, organization, autosave, and synchronization, while Angular services isolate Firebase persistence from UI components. Published documents pass through a focused view model before rendering so editing controls never leak into the reader experience. Typography, spacing, and responsive content width create a distraction-free reading surface. The separation allows richer editorial tools and a redesigned reader interface to evolve independently without migrating stored documents or operating a custom content backend.
 thumbnail:
   src: 'assets/project-images/rey-writer/thumbnail.jpg'
   alt: 'Rey Writer project thumbnail'

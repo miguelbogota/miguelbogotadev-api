@@ -79,4 +79,9 @@ export type Project = {
   links: ProjectLink[];
   /** Initiative previews loaded from the project's folder. */
   initiatives: ProjectInitiative[];
+  /** Additional metadata for the project. */
+  metadata: {
+    /** Contextual information for AI-powered features. */
+    assistantContext: string;
+  };
 };

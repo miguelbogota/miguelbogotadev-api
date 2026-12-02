@@ -14,12 +14,24 @@ tags:
   - 'Angular'
   - 'TypeScript'
   - 'Firebase'
+  - 'Google Cloud Platform (GCP)'
   - 'Angular Animation'
   - 'State Management'
   - 'Minimalist Design'
   - 'Responsive Design'
   - 'Web Development'
   - 'Portfolio Website'
+  - 'Firebase Hosting'
+  - 'Angular Animations'
+  - 'Component Architecture'
+  - 'Interaction Design'
+  - 'Typography'
+  - 'Minimalist UI'
+  - 'Single-Page Application'
+  - 'Frontend Development'
+metadata:
+  assistantContext: >-
+    Miguel Bogota Dev V1 was Miguel's first personal portfolio, built with Angular, TypeScript, Firebase, and Angular Animations. He designed it around minimalist presentation, strong typography, generous whitespace, and motion that clarified navigation rather than decorating loading states. Firebase supplied hosting and the original content infrastructure so the work could remain focused on frontend interaction. The project established visual principles that carried into later portfolio versions and revealed an architectural limitation: content and presentation were too tightly coupled, making every redesign risk another content migration.
 thumbnail:
   src: 'assets/project-images/miguelbogotadev-v01/thumbnail.jpg'
   alt: 'Miguel Bogota Dev V1 project thumbnail'

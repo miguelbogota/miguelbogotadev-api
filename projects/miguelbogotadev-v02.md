@@ -21,6 +21,19 @@ tags:
   - 'Performance Optimization'
   - 'Data-driven Content'
   - 'Modern Portfolio'
+  - 'Firebase'
+  - 'Google Cloud Platform (GCP)'
+  - 'Full-Stack Development'
+  - 'File-Based Routing'
+  - 'SEO'
+  - 'Social Sharing'
+  - 'Server Rendering'
+  - 'Content Architecture'
+  - 'Static Content API'
+  - 'Separation of Concerns'
+metadata:
+  assistantContext: >-
+    Miguel Bogota Dev V2 moved Miguel's portfolio to Next.js and, more importantly, separated project content from the interface that rendered it. The independent Miguel Bogota Dev API became the source of truth, while Next.js owned routing, server rendering, SEO-friendly direct project pages, and page composition. TypeScript maintained explicit contracts between the content and presentation layers. Firebase Hosting and Cloud Functions supported deployment and required server behavior. The version proved that one content model could support a new product without duplication and exposed hosting constraints that later motivated another framework and platform migration.
 thumbnail:
   src: 'assets/project-images/miguelbogotadev-v02/thumbnail.jpg'
   alt: 'Miguel Bogota Dev V2 project thumbnail'

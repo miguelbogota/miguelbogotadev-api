@@ -43,6 +43,9 @@ export const projectSchema = projectBaseSchema
     thumbnail: projectMediaSchema,
     artwork: projectMediaSchema,
     initiatives: z.array(projectInitiativeSchema),
+    metadata: z.strictObject({
+      assistantContext: z.string().min(1),
+    }),
   })
   .refine(({ startedAt, endedAt }) => !endedAt || endedAt >= startedAt, {
     message: 'endedAt cannot be earlier than startedAt.',
