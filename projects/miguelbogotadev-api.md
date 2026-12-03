@@ -4,29 +4,38 @@ startedAt: '2022-05-03'
 endedAt: null
 isCurrent: false
 isArchived: false
+type: 'personal'
 displayName: 'Miguel Bogota Dev API'
 summary: 'Miguel Bogota Dev API is a centralized data repository built with Next.js that serves as a single source of truth for portfolio, project, and experience data. The API provides structured endpoints for retrieving comprehensive information about professional work, enabling seamless integration across multiple portfolio frontends and applications.'
 role: 'Next.js Full Stack Developer'
 companyName: 'Personal Project'
 industry: 'Developer Infrastructure'
 tags:
-  - 'Next.js'
-  - 'React'
-  - 'Node.js'
-  - 'API Design'
-  - 'RESTful Architecture'
-  - 'Data Management'
   - 'TypeScript'
-  - 'Backend Infrastructure'
-  - 'Portfolio Management'
-  - 'ESLint'
-  - 'Prettier'
-  - 'Vercel'
+  - 'Node.js'
+  - 'Markdown'
+  - 'YAML Frontmatter'
+  - 'Zod'
+  - 'Vite'
+  - 'GitHub Pages'
+  - 'GitHub Actions'
+  - 'Static API'
+  - 'Static Site Generation'
+  - 'Content Pipeline'
+  - 'Schema Validation'
+  - 'Build Automation'
+  - 'Asset Management'
+  - 'API Design'
+  - 'Single Source of Truth'
+  - 'Developer Infrastructure'
+metadata:
+  assistantContext: >-
+    Miguel Bogota Dev API is the static content platform Miguel built as the source of truth for his portfolio projects and professional experience. Markdown files combine YAML metadata with long-form case studies, while TypeScript and Zod define and validate the published contract. A build pipeline compiles standalone projects and company experiences with initiatives into one projects.json document, resolves environment-specific asset URLs, and publishes the JSON and media through GitHub Pages. GitHub Actions handles deployment, Vite provides local previewing, and Git remains the editorial workflow. The architecture avoids a runtime CMS, database, credentials, and permanent application server.
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-api/thumbnail.jpg'
+  src: 'assets/project-images/miguelbogotadev-api/thumbnail.jpg'
   alt: 'Miguel Bogota Dev API project thumbnail'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-api/artwork.jpg'
+  src: 'assets/project-images/miguelbogotadev-api/artwork.jpg'
   alt: 'Miguel Bogota Dev API project artwork'
 links:
   - label: 'GitHub repository'
@@ -49,7 +58,7 @@ There is no database or runtime CMS. Git is the editorial workflow. The build re
 
 This changes the operating model: content updates are reviewed like code, public reads are cacheable static files, and portfolio clients do not need credentials or a backend connection pool.
 
-![Miguel Bogota Dev API - Data Infrastructure](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-api/01.png)
+![Miguel Bogota Dev API - Data Infrastructure](assets/project-images/miguelbogotadev-api/01.png)
 
 ## The contract evolved with the portfolio
 

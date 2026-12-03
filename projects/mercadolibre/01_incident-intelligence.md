@@ -15,6 +15,27 @@ tags:
   - 'Observability'
   - 'Infrastructure Automation'
   - 'Guardrails'
+  - 'Generative AI'
+  - 'Large Language Models'
+  - 'LLM Agents'
+  - 'On-Call Engineering'
+  - 'Production Reliability'
+  - 'Distributed Tracing'
+  - 'Telemetry'
+  - 'Event-Driven Architecture'
+  - 'Webhooks'
+  - 'Opsgenie'
+  - 'Horizontal Scaling'
+  - 'Auto Scaling'
+  - 'Policy Enforcement'
+  - 'Audit Logging'
+  - 'Circuit Breakers'
+  - 'Idempotency'
+  - 'Technical Leadership'
+  - 'End-to-End Ownership'
+  - 'Amazon Web Services (AWS)'
+  - 'Google Cloud Platform (GCP)'
+  - 'Cloud Infrastructure'
 links: []
 ---
 
@@ -55,7 +76,7 @@ The platform listens for incident events through the existing alerting integrati
 5. asks the agent to produce hypotheses grounded only in the supplied evidence;
 6. maps the result to service ownership and approved operational playbooks.
 
-![Incident Intelligence architecture showing service telemetry, Redis context, AI investigation, engineer guidance, and guarded scaling](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/incident-intelligence-architecture.png)
+![Incident Intelligence architecture showing service telemetry, Redis context, AI investigation, engineer guidance, and guarded scaling](assets/project-images/mercadolibre/incident-intelligence-architecture.png)
 
 The agent does not receive unrestricted infrastructure access. It receives a narrow incident context, a catalog of explicitly available actions, and the policy that governs each action.
 

@@ -12,14 +12,18 @@
     "url": "git+https://github.com/miguelbogota/miguelbogotadev-api.git"
   },
   "scripts": {
-    "prepare": "husky",
-    "build": "node scripts/build.js",
-    "dev": "node scripts/server.js",
-    "test": "node --test scripts/*.test.js"
+    "dev": "tsx scripts/build.ts --dev && vite",
+    "build": "tsx scripts/build.ts",
+    "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
     "@11ty/gray-matter": "^3.0.0",
-    "husky": "^9.1.7",
+    "@types/node": "^26.6.11",
+    "marked": "^18.3.0",
+    "prettier": "^3.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
     "zod": "^4.6.7"
   }
 }

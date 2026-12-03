@@ -4,6 +4,7 @@ startedAt: '2022-08-16'
 endedAt: null
 isCurrent: true
 isArchived: false
+type: 'professional'
 displayName: 'Mercado Libre'
 summary: 'Building seller-facing platforms at Latin American scale, from unified sales and reputation systems to a personalized, server-driven command center. My work combines product ownership, cross-team architecture, progressive delivery, and production reliability across business-critical experiences.'
 role: 'Senior Software Engineer'
@@ -20,11 +21,37 @@ tags:
   - 'Machine Learning'
   - 'Cross-Team Collaboration'
   - 'Progressive Delivery'
+  - 'E-commerce'
+  - 'Fintech'
+  - 'Distributed Systems'
+  - 'Microservices'
+  - 'High-Traffic Systems'
+  - 'Seller Platforms'
+  - 'Product Architecture'
+  - 'Technical Leadership'
+  - 'A/B Testing'
+  - 'Observability'
+  - 'Incident Response'
+  - 'Generative AI'
+  - 'Agentic Workflows'
+  - 'Redis'
+  - 'Java'
+  - 'Production Reliability'
+  - 'Multi-Country Rollouts'
+  - 'Amazon Web Services (AWS)'
+  - 'Google Cloud Platform (GCP)'
+  - 'Cloud Infrastructure'
+  - 'PostgreSQL'
+  - 'SQLite'
+  - 'Relational Databases'
+metadata:
+  assistantContext: >-
+    Miguel is a Senior Software Engineer at Mercado Libre building business-critical seller platforms at Latin American scale across AWS and Google Cloud Platform, with PostgreSQL, SQLite, and Redis supporting different data needs. He translates product requirements into system architecture, coordinates teams and domain owners, leads progressive multi-country delivery, and supports systems in production. His work includes the personalized Seller Summary platform using Go, Node.js, React, TypeScript, SSR, and server-driven UI; phased modernization of seller reputation and trust workflows using machine-learning signals; a simple integration unifying Mercado Libre orders with Mercado Pago payment context; and Incident Intelligence, an AI-assisted on-call platform he proposed, implemented, and deployed end to end with guarded workflows and reversible infrastructure automation.
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/thumbnail.jpg'
+  src: 'assets/project-images/mercadolibre/thumbnail.jpg'
   alt: 'Mercado Libre seller platform experience preview'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/artwork.jpg'
+  src: 'assets/project-images/mercadolibre/artwork.jpg'
   alt: 'Mercado Libre seller platform experience artwork'
 links: []
 ---

@@ -4,6 +4,7 @@ startedAt: '2026-07-08'
 endedAt: '2026-07-30'
 isCurrent: false
 isArchived: false
+type: 'personal'
 displayName: "Brownie N' Friends"
 summary: 'A browser party game with swipeable cards, challenges, mini-games, rules, and secret missions for groups of friends.'
 role: 'Frontend Developer'
@@ -16,12 +17,24 @@ tags:
   - 'Sass'
   - 'Vitest'
   - 'Testing Library'
+  - 'Firebase Hosting'
+  - 'Google Cloud Platform (GCP)'
+  - 'Local-First Architecture'
+  - 'Browser Storage'
+  - 'Game State Management'
+  - 'Touch Gestures'
+  - 'Accessible Interactions'
+  - 'Responsive Design'
+  - 'Frontend Architecture'
+metadata:
+  assistantContext: >-
+    Brownie N' Friends is a local-first browser party game Miguel built with React, TypeScript, Vite, and Sass. He designed a shared card contract for challenges, mini-games, temporary rules, and secret missions, allowing content categories to grow without changing the interaction model. A small game controller manages turns while browser storage preserves player count and progress across refreshes. Swipe gestures provide playful feedback, but explicit controls keep the experience accessible. Vitest and Testing Library cover turn progression, persistence, and key UI states. The static application is deployed with Firebase Hosting and intentionally avoids accounts, databases, and server infrastructure.
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/brownie-n-friends/thumbnail.jpg'
-  alt: 'Brownie N'' Friends project thumbnail'
+  src: 'assets/project-images/brownie-n-friends/thumbnail.jpg'
+  alt: "Brownie N' Friends project thumbnail"
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/brownie-n-friends/artwork.jpg'
-  alt: 'Brownie N'' Friends project artwork'
+  src: 'assets/project-images/brownie-n-friends/artwork.jpg'
+  alt: "Brownie N' Friends project artwork"
 links:
   - label: 'GitHub repository'
     icon: 'bxl bx-github'

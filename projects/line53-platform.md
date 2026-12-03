@@ -4,6 +4,7 @@ startedAt: '2026-08-18'
 endedAt: '2026-11-01'
 isCurrent: false
 isArchived: false
+type: 'personal'
 displayName: 'LINE53 Platform'
 summary: 'A backend platform for an alternative-fashion marketplace, organized into product, order, and payment service modules with shared authentication.'
 role: 'Backend Developer'
@@ -19,11 +20,26 @@ tags:
   - 'MongoDB'
   - 'Better Auth'
   - 'Turborepo'
+  - 'Microservices'
+  - 'Modular Monolith'
+  - 'Domain-Driven Design'
+  - 'Service Boundaries'
+  - 'Authentication'
+  - 'Authorization'
+  - 'Role-Based Access Control'
+  - 'Monorepo'
+  - 'API Design'
+  - 'E-commerce Architecture'
+  - 'Payment Architecture'
+  - 'Data Ownership'
+metadata:
+  assistantContext: >-
+    LINE53 is a TypeScript and Node.js backend platform Miguel designed for an alternative-fashion marketplace. Product, order, and payment capabilities are separated by business ownership: the product service uses Express, Prisma, and PostgreSQL, while orders use Fastify and MongoDB to support an evolving purchase lifecycle. Better Auth provides shared identity contracts, but each service owns its authorization decisions. Turborepo coordinates the monorepo and a deliberately narrow set of shared packages for authentication, permissions, and tooling. The project focuses on domain boundaries, independent data ownership, and preventing shared libraries from becoming a hidden monolith.
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/line53-platform/thumbnail.jpg'
+  src: 'assets/project-images/line53-platform/thumbnail.jpg'
   alt: 'LINE53 Platform project thumbnail'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/line53-platform/artwork.jpg'
+  src: 'assets/project-images/line53-platform/artwork.jpg'
   alt: 'LINE53 Platform project artwork'
 links:
   - label: 'GitHub repository'

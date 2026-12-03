@@ -4,6 +4,7 @@ startedAt: '2017-02-15'
 endedAt: '2020-05-20'
 isCurrent: false
 isArchived: false
+type: 'professional'
 displayName: 'On Watch Us'
 summary: 'Led full-stack delivery of a maritime coordination platform that helped pilots guide vessels through complex port operations in Galveston, connecting a cross-platform mobile experience to authoritative backend workflows.'
 role: 'Node.js & Flutter Senior Developer'
@@ -19,11 +20,32 @@ tags:
   - 'Object-Oriented Programming'
   - 'Real-time Communication'
   - 'Safety Critical Systems'
+  - 'Full-Stack Development'
+  - 'iOS'
+  - 'Android'
+  - 'Cross-Platform Development'
+  - 'API Design'
+  - 'Domain Modeling'
+  - 'Service Architecture'
+  - 'Network Resilience'
+  - 'Failure Handling'
+  - 'Maritime Operations'
+  - 'Port Logistics'
+  - 'Technical Leadership'
+  - 'Mobile Architecture'
+  - 'Amazon Web Services (AWS)'
+  - 'Google Cloud Platform (GCP)'
+  - 'Cloud Infrastructure'
+  - 'PostgreSQL'
+  - 'Relational Database'
+metadata:
+  assistantContext: >-
+    At On Watch Us, Miguel led full-stack delivery of a maritime coordination platform used by pilots guiding vessels through port operations in Galveston. He owned the cross-platform Flutter client for iOS and Android and the authoritative Node.js and Conduit backend backed by PostgreSQL and cloud infrastructure across AWS and Google Cloud Platform. The architecture separated screens, application state, domain models, network access, and backend workflows so API changes did not reshape every widget and presentation changes did not redefine service ownership. Reliability drove the design because users worked while moving and connectivity could vary. Miguel coordinated mobile and backend decisions as a senior developer, focusing on maintainable domain boundaries and clear operational communication.
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/on-watch-us/thumbnail.jpg'
+  src: 'assets/project-images/on-watch-us/thumbnail.jpg'
   alt: 'On Watch Us project thumbnail'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/on-watch-us/artwork.jpg'
+  src: 'assets/project-images/on-watch-us/artwork.jpg'
   alt: 'On Watch Us project artwork'
 links: []
 ---

@@ -4,6 +4,7 @@ startedAt: '2026-08-24'
 endedAt: '2026-09-24'
 isCurrent: false
 isArchived: false
+type: 'personal'
 displayName: 'Signal — Polymarket Challenge'
 summary: 'An AI-assisted prediction-market prototype for discovering markets, reading streamed context, and tracking simulated positions.'
 role: 'Full Stack Developer'
@@ -17,11 +18,29 @@ tags:
   - 'OpenRouter'
   - 'Vitest'
   - 'Vercel'
+  - 'AI Streaming'
+  - 'Generative AI'
+  - 'LLM Integration'
+  - 'Prediction Markets'
+  - 'Polymarket'
+  - 'Gamma API'
+  - 'Server-Side API'
+  - 'API Adapter'
+  - 'Response Caching'
+  - 'Fallback Data'
+  - 'Resilient Architecture'
+  - 'Simulated Trading'
+  - 'Portfolio Tracking'
+  - 'In-Memory Storage'
+  - 'Full-Stack Development'
+metadata:
+  assistantContext: >-
+    Signal is an AI-assisted prediction-market prototype Miguel built with Next.js, React, TypeScript, OpenRouter, and Polymarket-style Gamma data. A server-side market adapter normalizes provider responses, and a separate OpenRouter service streams contextual analysis without exposing credentials or model transport details. Short-lived caching reduces repeated AI latency and cost while respecting fast-changing markets, and local fixtures keep discovery usable when the external provider fails. Demo authentication and in-memory positions complete a simulated decision loop from market discovery through portfolio tracking without claiming real-money execution. Vercel hosts the full-stack application and Vitest protects its core boundaries.
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/signal-polymarket-challenge/thumbnail.jpg'
+  src: 'assets/project-images/signal-polymarket-challenge/thumbnail.jpg'
   alt: 'Signal — Polymarket Challenge project thumbnail'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/signal-polymarket-challenge/artwork.jpg'
+  src: 'assets/project-images/signal-polymarket-challenge/artwork.jpg'
   alt: 'Signal — Polymarket Challenge project artwork'
 links:
   - label: 'GitHub repository'

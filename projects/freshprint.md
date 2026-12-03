@@ -4,6 +4,7 @@ startedAt: '2026-09-15'
 endedAt: '2026-09-25'
 isCurrent: false
 isArchived: false
+type: 'personal'
 displayName: 'Freshprint'
 summary: 'A template-update review demo that identifies outdated working files and presents readable change summaries with Apply or Decline decisions.'
 role: 'Java / Angular Developer'
@@ -14,11 +15,24 @@ tags:
   - 'Angular'
   - 'TypeScript'
   - 'Maven'
+  - 'Template Versioning'
+  - 'Change Detection'
+  - 'Diff Aggregation'
+  - 'Backend Architecture'
+  - 'Frontend Architecture'
+  - 'API Contracts'
+  - 'Decision Workflows'
+  - 'Developer Tools'
+  - 'Performance Optimization'
+  - 'Separation of Concerns'
+metadata:
+  assistantContext: >-
+    Freshprint is a Java and Angular prototype for reviewing updates to working files created from evolving templates. Miguel placed expensive version traversal and diff aggregation in the Java backend, which walks template history and returns one accumulated review contract describing meaningful changes. Angular renders that contract as a focused Apply-or-Decline decision instead of duplicating backend version rules. The project demonstrates clear responsibility boundaries, API contract design, and moving expensive analysis out of the user's critical path. Maven supports the Java build, while the repository intentionally exposes the frontend/backend seam for architectural review.
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/freshprint/thumbnail.jpg'
+  src: 'assets/project-images/freshprint/thumbnail.jpg'
   alt: 'Freshprint project thumbnail'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/freshprint/artwork.jpg'
+  src: 'assets/project-images/freshprint/artwork.jpg'
   alt: 'Freshprint project artwork'
 links:
   - label: 'GitHub repository'

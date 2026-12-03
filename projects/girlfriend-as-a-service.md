@@ -4,6 +4,7 @@ startedAt: '2026-05-25'
 endedAt: '2026-06-12'
 isCurrent: false
 isArchived: false
+type: 'personal'
 displayName: 'Girlfriend as a Service'
 summary: 'A playful date-invitation app with personalized links, multilingual copy, GIF reactions, and a configurable WhatsApp contact.'
 role: 'Frontend Developer'
@@ -14,11 +15,25 @@ tags:
   - 'JavaScript'
   - 'Vite'
   - 'Firebase Hosting'
+  - 'Google Cloud Platform (GCP)'
+  - 'Static Web Application'
+  - 'Internationalization'
+  - 'Multilingual UI'
+  - 'URL Configuration'
+  - 'Query Parameters'
+  - 'WhatsApp Integration'
+  - 'Privacy by Design'
+  - 'Responsive Design'
+  - 'Interactive UX'
+  - 'Frontend Architecture'
+metadata:
+  assistantContext: >-
+    Girlfriend as a Service is a playful static date-invitation application Miguel built with React, JavaScript, and Vite. One deployment produces personalized invitations from an allowlisted set of URL parameters for the recipient name, language, and WhatsApp destination. Translation maps support English, Spanish, Italian, and French with an English fallback. The Yes action opens WhatsApp, while the No path cycles through GIF reactions as part of the interaction. The application stores no contact data, needs no account or backend, and is deployed through Firebase Hosting, demonstrating privacy-aware personalization with minimal infrastructure.
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/girlfriend-as-a-service/thumbnail.jpg'
+  src: 'assets/project-images/girlfriend-as-a-service/thumbnail.jpg'
   alt: 'Girlfriend as a Service project thumbnail'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/girlfriend-as-a-service/artwork.jpg'
+  src: 'assets/project-images/girlfriend-as-a-service/artwork.jpg'
   alt: 'Girlfriend as a Service project artwork'
 links:
   - label: 'GitHub repository'

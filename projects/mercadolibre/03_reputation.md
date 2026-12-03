@@ -15,6 +15,22 @@ tags:
   - 'Backend Systems'
   - 'Process Optimization'
   - 'Revenue Growth'
+  - 'Seller Reputation'
+  - 'Buyer Trust'
+  - 'Fraud Prevention'
+  - 'Risk Management'
+  - 'Human-in-the-Loop'
+  - 'Data Migration'
+  - 'Legacy Modernization'
+  - 'Progressive Rollout'
+  - 'Real-Time Monitoring'
+  - 'Explainable Systems'
+  - 'Operational Tooling'
+  - 'Marketplace'
+  - 'Technical Leadership'
+  - 'Amazon Web Services (AWS)'
+  - 'Google Cloud Platform (GCP)'
+  - 'PostgreSQL'
 links:
   - label: 'GitHub repository'
     icon: 'bxl bx-github'
@@ -38,32 +54,32 @@ The product goal was understandable on both sides of the marketplace: buyers nee
 
 The buyer-facing reputation treatment translated internal signals into information people could use while deciding whether to purchase from a seller.
 
-![Mercado Libre Reputation - AI-powered Trust System](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/reputation-01.png)
+![Mercado Libre Reputation - AI-powered Trust System](assets/project-images/mercadolibre/reputation-01.png)
 
 ## Automate the repeatable, preserve the exception
 
 Behind that interface, automated workflows reduced repeated manual decisions while preserving explicit paths for cases that still required human judgment.
 
-![Mercado Libre Reputation - Automated Trust Workflows](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/reputation-02.png)
+![Mercado Libre Reputation - Automated Trust Workflows](assets/project-images/mercadolibre/reputation-02.png)
 
 ## Every country was a new validation stage
 
 We treated each rollout as evidence rather than assuming one market's behavior would transfer unchanged.
 
-![Mercado Libre Reputation - Global Trust Standards](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/reputation-03.gif)
+![Mercado Libre Reputation - Global Trust Standards](assets/project-images/mercadolibre/reputation-03.gif)
 
 Operational views made the system explainable to the teams responsible for its outcomes, exposing the signals needed to investigate changes and tune the experience.
 
-![Mercado Libre Reputation - Data-Driven Insights](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/reputation-04.png)
+![Mercado Libre Reputation - Data-Driven Insights](assets/project-images/mercadolibre/reputation-04.png)
 
 Real-time monitoring completed the rollout loop: release, observe, compare results, and expand only when the evidence supported it.
 
-![Mercado Libre Reputation - Real-Time Monitoring](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/reputation-05.png)
+![Mercado Libre Reputation - Real-Time Monitoring](assets/project-images/mercadolibre/reputation-05.png)
 
 ## One trust language across the journey
 
 The same reputation language remained understandable on compact screens, where sellers and buyers often encounter it in the middle of a transaction.
 
-![Mercado Libre Reputation - Mobile Optimization](https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/mercadolibre/reputation-06.gif)
+![Mercado Libre Reputation - Mobile Optimization](assets/project-images/mercadolibre/reputation-06.gif)
 
 The result was not simply a new score. It was a migration model, an operational system, and a clearer product language for trust that could expand across countries without hiding uncertainty from the teams responsible for it.

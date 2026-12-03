@@ -4,6 +4,7 @@ startedAt: '2026-01-01'
 endedAt: null
 isCurrent: false
 isArchived: false
+type: 'personal'
 displayName: 'Miguel Bogota Dev V3'
 summary: 'Miguel Bogota Dev V3 is the latest iteration of the personal portfolio, leveraging TanStack Start for cutting-edge fullstack framework capabilities. Deployed on Firebase App Hosting, the portfolio consumes data from the Miguel Bogota Dev API, representing the evolution toward modern, composable web architecture.'
 role: 'Full Stack Developer'
@@ -20,11 +21,32 @@ tags:
   - 'Isomorphic JavaScript'
   - 'Modern Web Architecture'
   - 'Performance'
+  - 'Next.js 16'
+  - 'Cache Components'
+  - 'React 19'
+  - 'Firebase'
+  - 'Google Cloud Platform (GCP)'
+  - 'Server-Side Rendering'
+  - 'Static Generation'
+  - 'Modular Architecture'
+  - 'Sass'
+  - 'Vitest'
+  - 'Firebase Analytics'
+  - 'Cloud Firestore'
+  - 'NoSQL Database'
+  - 'OpenRouter'
+  - 'Model Context Protocol'
+  - 'AI Assistant'
+  - 'SEO'
+  - 'Accessibility'
+metadata:
+  assistantContext: >-
+    Miguel Bogota Dev V3 is Miguel's current engineering portfolio and a practical framework evaluation. It began with TanStack Start, then migrated to a root-level Next.js 16 and React 19 architecture when production hosting, caching, and rendering requirements showed platform fit mattered more than local framework convenience. The application consumes the independent static portfolio API, caches complete project records with Cache Components, supports shareable project routes and drawer navigation, and includes SEO, accessibility, Firebase Analytics, an OpenRouter-based assistant with Firestore conversation history, and a read-only MCP endpoint. Firebase App Hosting provides the Google Cloud production platform, while strict TypeScript, Sass, Vitest, and CI protect delivery.
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v03/thumbnail.jpg'
+  src: 'assets/project-images/miguelbogotadev-v03/thumbnail.jpg'
   alt: 'Miguel Bogota Dev V3 project thumbnail'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v03/artwork.jpg'
+  src: 'assets/project-images/miguelbogotadev-v03/artwork.jpg'
   alt: 'Miguel Bogota Dev V3 project artwork'
 links:
   - label: 'GitHub repository'

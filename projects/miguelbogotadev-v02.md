@@ -4,6 +4,7 @@ startedAt: '2023-06-15'
 endedAt: '2025-12-31'
 isCurrent: false
 isArchived: true
+type: 'personal'
 displayName: 'Miguel Bogota Dev V2'
 summary: 'Miguel Bogota Dev V2 is the second iteration of the personal portfolio, built with Next.js for improved performance and server-side rendering capabilities. The portfolio integrates with the Miguel Bogota Dev API to fetch project and experience data, creating a dynamic, data-driven experience with modern fullstack architecture.'
 role: 'Full Stack Developer'
@@ -20,11 +21,24 @@ tags:
   - 'Performance Optimization'
   - 'Data-driven Content'
   - 'Modern Portfolio'
+  - 'Firebase'
+  - 'Google Cloud Platform (GCP)'
+  - 'Full-Stack Development'
+  - 'File-Based Routing'
+  - 'SEO'
+  - 'Social Sharing'
+  - 'Server Rendering'
+  - 'Content Architecture'
+  - 'Static Content API'
+  - 'Separation of Concerns'
+metadata:
+  assistantContext: >-
+    Miguel Bogota Dev V2 moved Miguel's portfolio to Next.js and, more importantly, separated project content from the interface that rendered it. The independent Miguel Bogota Dev API became the source of truth, while Next.js owned routing, server rendering, SEO-friendly direct project pages, and page composition. TypeScript maintained explicit contracts between the content and presentation layers. Firebase Hosting and Cloud Functions supported deployment and required server behavior. The version proved that one content model could support a new product without duplication and exposed hosting constraints that later motivated another framework and platform migration.
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v02/thumbnail.jpg'
+  src: 'assets/project-images/miguelbogotadev-v02/thumbnail.jpg'
   alt: 'Miguel Bogota Dev V2 project thumbnail'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/miguelbogotadev-v02/artwork.jpg'
+  src: 'assets/project-images/miguelbogotadev-v02/artwork.jpg'
   alt: 'Miguel Bogota Dev V2 project artwork'
 links:
   - label: 'GitHub repository'

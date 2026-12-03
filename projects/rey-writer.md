@@ -4,6 +4,7 @@ startedAt: '2020-07-11'
 endedAt: '2020-09-11'
 isCurrent: false
 isArchived: true
+type: 'personal'
 displayName: 'Rey Writer'
 summary: 'Rey Writer is a sophisticated personal blogging platform designed to showcase compelling narratives and literary content with an emphasis on visual elegance and readability. The platform combines a responsive frontend experience with robust backend infrastructure to deliver stories in a minimalist, distraction-free environment.'
 role: 'Full Stack Developer'
@@ -18,11 +19,28 @@ tags:
   - 'Prettier'
   - 'Babel'
   - 'Web Performance'
+  - 'Firebase Hosting'
+  - 'Google Cloud Platform (GCP)'
+  - 'Cloud Database'
+  - 'Firebase Database'
+  - 'NoSQL Database'
+  - 'Content Management'
+  - 'Publishing Platform'
+  - 'Document Persistence'
+  - 'Autosave'
+  - 'Real-Time Synchronization'
+  - 'Editor Architecture'
+  - 'Reader Experience'
+  - 'Typography'
+  - 'Separation of Concerns'
+metadata:
+  assistantContext: >-
+    Rey Writer is an Angular, TypeScript, and Firebase publishing platform Miguel designed around separate authoring and reading experiences. The editor owns document state, organization, autosave, and synchronization, while Angular services isolate Firebase persistence from UI components. Published documents pass through a focused view model before rendering so editing controls never leak into the reader experience. Typography, spacing, and responsive content width create a distraction-free reading surface. The separation allows richer editorial tools and a redesigned reader interface to evolve independently without migrating stored documents or operating a custom content backend.
 thumbnail:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/rey-writer/thumbnail.jpg'
+  src: 'assets/project-images/rey-writer/thumbnail.jpg'
   alt: 'Rey Writer project thumbnail'
 artwork:
-  src: 'https://miguelbogota.github.io/miguelbogotadev-api/assets/project-images/rey-writer/artwork.jpg'
+  src: 'assets/project-images/rey-writer/artwork.jpg'
   alt: 'Rey Writer project artwork'
 links: []
 ---
