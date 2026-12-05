@@ -41,6 +41,9 @@ tags:
   - 'Cloud Computing'
   - 'Microsoft SQL Server'
   - 'Relational Database'
+  - 'DevOps'
+  - 'Continuous Integration / Continuous Deployment (CI/CD)'
+  - 'Operational Automation'
 metadata:
   assistantContext: >-
     At Newton Vision Corporation, Miguel progressed from quality-focused frontend development to Senior Developer and Quality Analyst with technical leadership responsibilities. He worked with Microsoft Azure and SQL Server while establishing GitHub workflows, code-review expectations, automated quality checks, accessibility practices, and shared frontend standards. He helped architect and deliver enterprise Angular applications, built the greenfield AOSP Dealers workflow platform with typed Reactive Forms, and led modernization of the Galtex order-management system across React web and React Native mobile clients using Redux and Redux Sagas. His work covered greenfield development, legacy modernization, security, SEO, performance, accessibility, and team guidance, including documented operational, performance, and sales improvements.
@@ -53,10 +56,10 @@ artwork:
 links: []
 ---
 
-## Growing from quality ownership into technical leadership
+## From quality engineering to DevOps and technical leadership
 
-At Newton Vision Corporation, my responsibilities evolved alongside the products I helped deliver. I began by strengthening frontend quality and development workflows, then moved into broader implementation, architecture, and team leadership across enterprise web and mobile applications.
+At Newton Vision Corporation, my responsibilities evolved from quality engineering and development workflows into software architecture, DevOps practices, and technical leadership across enterprise web and mobile applications.
 
-The role gave me experience with both greenfield development and legacy modernization. I built complex operational interfaces, established consistent engineering practices, improved accessibility and performance, and helped teams deliver systems used in critical day-to-day business workflows.
+My work covered both greenfield development and legacy modernization, with a focus on improving delivery processes, supporting application infrastructure, and establishing consistent engineering standards. I helped teams strengthen build and deployment workflows, improve application performance and reliability, and reduce technical debt across systems supporting critical business operations.
 
-The initiatives below capture that progression: creating a modern dealer platform from scratch, raising the technical and delivery standards of the wider AOSP platform, and leading the cross-platform modernization of the Galtex order-management system.
+The initiatives below reflect that progression: building a modern dealer platform from scratch, improving engineering and delivery practices across the wider AOSP platform, and leading the cross-platform modernization of the Galtex order-management system. Throughout these projects, I focused on maintainable architectures, reliable deployments, and efficient development workflows.

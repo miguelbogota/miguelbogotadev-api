@@ -38,6 +38,9 @@ tags:
   - 'Cloud Infrastructure'
   - 'PostgreSQL'
   - 'Relational Database'
+  - 'DevOps'
+  - 'Continuous Integration / Continuous Deployment (CI/CD)'
+  - 'Operational Automation'
 metadata:
   assistantContext: >-
     At On Watch Us, Miguel led full-stack delivery of a maritime coordination platform used by pilots guiding vessels through port operations in Galveston. He owned the cross-platform Flutter client for iOS and Android and the authoritative Node.js and Conduit backend backed by PostgreSQL and cloud infrastructure across AWS and Google Cloud Platform. The architecture separated screens, application state, domain models, network access, and backend workflows so API changes did not reshape every widget and presentation changes did not redefine service ownership. Reliability drove the design because users worked while moving and connectivity could vary. Miguel coordinated mobile and backend decisions as a senior developer, focusing on maintainable domain boundaries and clear operational communication.

@@ -44,6 +44,9 @@ tags:
   - 'PostgreSQL'
   - 'SQLite'
   - 'Relational Databases'
+  - 'DevOps'
+  - 'Continuous Integration / Continuous Deployment (CI/CD)'
+  - 'Operational Automation'
 metadata:
   assistantContext: >-
     Miguel is a Senior Software Engineer at Mercado Libre building business-critical seller platforms at Latin American scale across AWS and Google Cloud Platform, with PostgreSQL, SQLite, and Redis supporting different data needs. He translates product requirements into system architecture, coordinates teams and domain owners, leads progressive multi-country delivery, and supports systems in production. His work includes the personalized Seller Summary platform using Go, Node.js, React, TypeScript, SSR, and server-driven UI; phased modernization of seller reputation and trust workflows using machine-learning signals; a simple integration unifying Mercado Libre orders with Mercado Pago payment context; and Incident Intelligence, an AI-assisted on-call platform he proposed, implemented, and deployed end to end with guarded workflows and reversible infrastructure automation.
@@ -56,10 +59,12 @@ artwork:
 links: []
 ---
 
-## Building seller platforms at Latin American scale
+## Building and operating scalable platforms across Latin America
 
-At Mercado Libre, I work on high-traffic products that help sellers understand, operate, and grow their businesses. My responsibilities extend beyond implementing individual features: I translate product needs into durable technical systems, coordinate work across teams and domains, guide delivery from architecture through rollout, and continue supporting the resulting platforms in production.
+At Mercado Libre, I work on the development and operation of high-traffic platforms that support millions of sellers across Latin America. My responsibilities span software engineering, infrastructure, and DevOps practices, with a focus on system reliability, scalability, deployment automation, and operational efficiency.
 
-The work spans seller journeys and the systems that keep them reliable, including sales, reputation, the business summary experience, and AI-assisted incident response. Each initiative has different product constraints, but they share the same engineering priorities: absorb organizational and technical complexity inside the platform, preserve clear ownership, release changes safely across countries, and give people a coherent experience regardless of the systems behind it.
+I collaborate with engineering and infrastructure teams to support distributed services, improve CI/CD workflows, coordinate production deployments, and ensure applications can handle changing traffic demands. My work also involves production monitoring, performance optimization, incident troubleshooting, and identifying opportunities to reduce operational overhead through automation.
 
-These selected initiatives show the range of that work—from deliberately simple cross-platform integration to extensible server-driven architecture, AI-assisted trust systems, and guarded operational automation.
+The platforms I support span critical business domains, including sales, seller reputation, business management, and AI-assisted incident response. Each initiative requires careful consideration of service dependencies, infrastructure capacity, fault tolerance, observability, and deployment strategies across multiple countries.
+
+These selected initiatives demonstrate my experience in distributed systems, cloud-native architecture, production operations, progressive rollouts, and AI-assisted operational automation, with an emphasis on building reliable, maintainable, and scalable platforms.
